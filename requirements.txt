@@ -1,0 +1,9 @@
+numpy
+torch
+pandas
+scikit-learn
+matplotlib
+flask
+flask-socketio
+eventlet
+scipy

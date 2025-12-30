@@ -1,0 +1,1383 @@
+[2025-10-21 14:01:55.695] ==================================================
+[2025-10-21 14:01:55.696] [Start Log Recording Session] Time: 2025-10-21 14:01:55.695
+[2025-10-21 14:01:55.696] Device: BCL603A81D
+[2025-10-21 14:01:55.697] MAC: ED:AB:CF:DF:A8:1D
+[2025-10-21 14:01:55.697] ==================================================
+[2025-10-21 14:01:57.935] [Start Online Measurement] Time: 30 seconds
+[2025-10-21 14:01:57.937] Send device command: 001B3C001E191414140101
+[2025-10-21 14:01:57.938] [Measurement Started]
+[2025-10-21 14:01:57.939] [NH] [Start Active Measurement] Green: 7.84mA, IR: 7.84mA, Red: 7.84mA, Duration: 30 seconds
+[2025-10-21 14:01:59.083] Received data: Time Response (Frame ID: 27):
+UNIX Timestamp: 1761026518002 ms
+Formatted Time: 2025.10.21.14:01:58.002
+Timezone: 8
+[2025-10-21 14:01:59.085] Received custom command response: 001B3C01F22B5C059A01000008
+[2025-10-21 14:01:59.088] Response parsing: FrameType=0x00, FrameID=0x1B, Cmd=0x3C, Subcmd=0x01
+[2025-10-21 14:01:59.257] [NH] Realtime data point: Green=11181994, Red=8709898, IR=8872316, AccX=480, AccY=25, AccZ=150, GyroX=-1000, GyroY=-1000, GyroZ=-1000, Temp0=3378, Temp1=3373, Temp2=3425
+[2025-10-21 14:01:59.262] [NH] Realtime data point: Green=11181296, Red=8710708, IR=8873693, AccX=487, AccY=27, AccZ=147, GyroX=-1000, GyroY=-1000, GyroZ=-1000, Temp0=3378, Temp1=3373, Temp2=3425
+[2025-10-21 14:01:59.266] [NH] Realtime data point: Green=11181271, Red=8713350, IR=8878653, AccX=495, AccY=40, AccZ=138, GyroX=-41, GyroY=2, GyroZ=11, Temp0=3378, Temp1=3373, Temp2=3425
+[2025-10-21 14:01:59.270] [NH] Realtime data point: Green=11180265, Red=8719722, IR=8891890, AccX=502, AccY=50, AccZ=136, GyroX=-42, GyroY=3, GyroZ=4, Temp0=3378, Temp1=3373, Temp2=3425
+[2025-10-21 14:01:59.274] [NH] Realtime data point: Green=11179444, Red=8724168, IR=8903286, AccX=3, AccY=-357, AccZ=-285, GyroX=-42, GyroY=3, GyroZ=4, Temp0=3378, Temp1=3373, Temp2=3425
+[2025-10-21 14:01:59.275] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:01:58.004
+Processed 5 standard waveform points
+[2025-10-21 14:01:59.491] [NH] Realtime data point: Green=11178164, Red=8723208, IR=8900388, AccX=416, AccY=6, AccZ=192, GyroX=-111, GyroY=17, GyroZ=-61, Temp0=3378, Temp1=3373, Temp2=3425
+[2025-10-21 14:01:59.497] [NH] Realtime data point: Green=11182737, Red=8717351, IR=8887274, AccX=449, AccY=40, AccZ=171, GyroX=-34, GyroY=0, GyroZ=12, Temp0=3378, Temp1=3373, Temp2=3425
+[2025-10-21 14:01:59.501] [NH] Realtime data point: Green=11184120, Red=8720141, IR=8891022, AccX=458, AccY=35, AccZ=164, GyroX=-34, GyroY=0, GyroZ=12, Temp0=3378, Temp1=3373, Temp2=3425
+[2025-10-21 14:01:59.505] [NH] Realtime data point: Green=11185135, Red=8721851, IR=8895717, AccX=546, AccY=72, AccZ=102, GyroX=15, GyroY=8, GyroZ=78, Temp0=3378, Temp1=3373, Temp2=3425
+[2025-10-21 14:01:59.510] [NH] Realtime data point: Green=11185655, Red=8720867, IR=8894914, AccX=490, AccY=45, AccZ=152, GyroX=15, GyroY=8, GyroZ=78, Temp0=3378, Temp1=3373, Temp2=3425
+[2025-10-21 14:01:59.511] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:01:58.006
+Processed 5 standard waveform points
+[2025-10-21 14:01:59.710] [NH] Realtime data point: Green=11187062, Red=8719410, IR=8892381, AccX=420, AccY=18, AccZ=193, GyroX=-123, GyroY=19, GyroZ=-81, Temp0=3378, Temp1=3373, Temp2=3425
+[2025-10-21 14:01:59.712] [NH] Realtime data point: Green=11188659, Red=8716367, IR=8886053, AccX=436, AccY=21, AccZ=169, GyroX=-14, GyroY=10, GyroZ=42, Temp0=3378, Temp1=3373, Temp2=3425
+[2025-10-21 14:01:59.714] [NH] Realtime data point: Green=11189077, Red=8720166, IR=8892231, AccX=494, AccY=43, AccZ=145, GyroX=-14, GyroY=10, GyroZ=42, Temp0=3378, Temp1=3373, Temp2=3425
+[2025-10-21 14:01:59.715] [NH] Realtime data point: Green=11188384, Red=8723411, IR=8899309, AccX=587, AccY=86, AccZ=76, GyroX=-56, GyroY=10, GyroZ=-2, Temp0=3378, Temp1=3373, Temp2=3425
+[2025-10-21 14:01:59.717] [NH] Realtime data point: Green=11186083, Red=8722858, IR=8898859, AccX=460, AccY=31, AccZ=197, GyroX=-56, GyroY=10, GyroZ=-2, Temp0=3378, Temp1=3373, Temp2=3425
+[2025-10-21 14:01:59.718] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:01:58.007
+Processed 5 standard waveform points
+[2025-10-21 14:01:59.867] [NH] Realtime data point: Green=11185023, Red=8720153, IR=8893624, AccX=426, AccY=19, AccZ=207, GyroX=-53, GyroY=24, GyroZ=16, Temp0=3378, Temp1=3373, Temp2=3425
+[2025-10-21 14:01:59.869] [NH] Realtime data point: Green=11183975, Red=8713140, IR=8881546, AccX=402, AccY=-5, AccZ=204, GyroX=-53, GyroY=24, GyroZ=16, Temp0=3378, Temp1=3373, Temp2=3425
+[2025-10-21 14:01:59.871] [NH] Realtime data point: Green=11181809, Red=8717118, IR=8888121, AccX=498, AccY=28, AccZ=155, GyroX=16, GyroY=3, GyroZ=84, Temp0=3378, Temp1=3373, Temp2=3425
+[2025-10-21 14:01:59.872] [NH] Realtime data point: Green=11180691, Red=8720966, IR=8896442, AccX=619, AccY=100, AccZ=60, GyroX=16, GyroY=3, GyroZ=84, Temp0=3378, Temp1=3373, Temp2=3425
+[2025-10-21 14:01:59.873] [NH] Realtime data point: Green=11180707, Red=8718897, IR=8893352, AccX=412, AccY=2, AccZ=247, GyroX=-112, GyroY=12, GyroZ=-90, Temp0=3378, Temp1=3373, Temp2=3425
+[2025-10-21 14:01:59.874] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:01:59.001
+Processed 5 standard waveform points
+[2025-10-21 14:02:00.079] [NH] Realtime data point: Green=11180937, Red=8716344, IR=8888569, AccX=407, AccY=6, AccZ=221, GyroX=-112, GyroY=12, GyroZ=-90, Temp0=3378, Temp1=3373, Temp2=3425
+[2025-10-21 14:02:00.081] [NH] Realtime data point: Green=11180280, Red=8714990, IR=8884978, AccX=438, AccY=25, AccZ=184, GyroX=6, GyroY=-16, GyroZ=44, Temp0=3378, Temp1=3373, Temp2=3425
+[2025-10-21 14:02:00.082] [NH] Realtime data point: Green=11179189, Red=8720035, IR=8892090, AccX=499, AccY=41, AccZ=138, GyroX=6, GyroY=-16, GyroZ=44, Temp0=3378, Temp1=3373, Temp2=3425
+[2025-10-21 14:02:00.084] [NH] Realtime data point: Green=11179163, Red=8723004, IR=8898042, AccX=536, AccY=56, AccZ=135, GyroX=-74, GyroY=19, GyroZ=-23, Temp0=3378, Temp1=3373, Temp2=3425
+[2025-10-21 14:02:00.085] [NH] Realtime data point: Green=11179949, Red=8724839, IR=8902091, AccX=453, AccY=20, AccZ=217, GyroX=-74, GyroY=19, GyroZ=-23, Temp0=3378, Temp1=3373, Temp2=3425
+[2025-10-21 14:02:00.086] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:01:59.002
+Processed 5 standard waveform points
+[2025-10-21 14:02:00.269] [NH] Realtime data point: Green=11181542, Red=8726569, IR=8905055, AccX=438, AccY=13, AccZ=210, GyroX=-45, GyroY=21, GyroZ=16, Temp0=3377, Temp1=3374, Temp2=3428
+[2025-10-21 14:02:00.270] [NH] Realtime data point: Green=11184461, Red=8722369, IR=8896631, AccX=411, AccY=3, AccZ=193, GyroX=-45, GyroY=21, GyroZ=16, Temp0=3377, Temp1=3374, Temp2=3428
+[2025-10-21 14:02:00.271] [NH] Realtime data point: Green=11184725, Red=8720139, IR=8890814, AccX=470, AccY=-1, AccZ=187, GyroX=17, GyroY=-19, GyroZ=70, Temp0=3377, Temp1=3374, Temp2=3428
+[2025-10-21 14:02:00.272] [NH] Realtime data point: Green=11184810, Red=8724404, IR=8899161, AccX=545, AccY=50, AccZ=120, GyroX=17, GyroY=-19, GyroZ=70, Temp0=3377, Temp1=3374, Temp2=3428
+[2025-10-21 14:02:00.273] [NH] Realtime data point: Green=11185161, Red=8724350, IR=8901476, AccX=478, AccY=36, AccZ=202, GyroX=-123, GyroY=13, GyroZ=-96, Temp0=3377, Temp1=3374, Temp2=3428
+[2025-10-21 14:02:00.274] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:01:59.004
+Processed 5 standard waveform points
+[2025-10-21 14:02:00.459] [NH] Realtime data point: Green=11185390, Red=8726237, IR=8904720, AccX=412, AccY=2, AccZ=233, GyroX=-123, GyroY=13, GyroZ=-96, Temp0=3377, Temp1=3374, Temp2=3428
+[2025-10-21 14:02:00.461] [NH] Realtime data point: Green=11187106, Red=8725997, IR=8903151, AccX=422, AccY=2, AccZ=202, GyroX=-34, GyroY=26, GyroZ=36, Temp0=3377, Temp1=3374, Temp2=3428
+[2025-10-21 14:02:00.463] [NH] Realtime data point: Green=11188223, Red=8721741, IR=8894524, AccX=406, AccY=-25, AccZ=204, GyroX=-34, GyroY=26, GyroZ=36, Temp0=3377, Temp1=3374, Temp2=3428
+[2025-10-21 14:02:00.465] [NH] Realtime data point: Green=11187857, Red=8727196, IR=8903237, AccX=577, AccY=49, AccZ=130, GyroX=-2, GyroY=35, GyroZ=81, Temp0=3377, Temp1=3374, Temp2=3428
+[2025-10-21 14:02:00.468] [NH] Realtime data point: Green=11187115, Red=8728868, IR=8907676, AccX=502, AccY=26, AccZ=182, GyroX=-2, GyroY=35, GyroZ=81, Temp0=3377, Temp1=3374, Temp2=3428
+[2025-10-21 14:02:00.469] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:01:59.006
+Processed 5 standard waveform points
+[2025-10-21 14:02:00.674] [NH] Realtime data point: Green=11184215, Red=8727989, IR=8905833, AccX=414, AccY=-14, AccZ=247, GyroX=-65, GyroY=25, GyroZ=-9, Temp0=3377, Temp1=3374, Temp2=3428
+[2025-10-21 14:02:00.676] [NH] Realtime data point: Green=11181458, Red=8729134, IR=8906530, AccX=448, AccY=10, AccZ=216, GyroX=-65, GyroY=25, GyroZ=-9, Temp0=3377, Temp1=3374, Temp2=3428
+[2025-10-21 14:02:00.677] [NH] Realtime data point: Green=11180417, Red=8728728, IR=8905293, AccX=406, AccY=-24, AccZ=220, GyroX=-22, GyroY=9, GyroZ=33, Temp0=3377, Temp1=3374, Temp2=3428
+[2025-10-21 14:02:00.679] [NH] Realtime data point: Green=11178959, Red=8725868, IR=8898311, AccX=498, AccY=-10, AccZ=236, GyroX=-22, GyroY=9, GyroZ=33, Temp0=3377, Temp1=3374, Temp2=3428
+[2025-10-21 14:02:00.681] [NH] Realtime data point: Green=11177626, Red=8728186, IR=8903507, AccX=547, AccY=44, AccZ=135, GyroX=-78, GyroY=40, GyroZ=-17, Temp0=3377, Temp1=3374, Temp2=3428
+[2025-10-21 14:02:00.682] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:01:59.007
+Processed 5 standard waveform points
+[2025-10-21 14:02:00.864] [NH] Realtime data point: Green=11177208, Red=8727463, IR=8904101, AccX=446, AccY=-5, AccZ=264, GyroX=-78, GyroY=40, GyroZ=-17, Temp0=3377, Temp1=3374, Temp2=3428
+[2025-10-21 14:02:00.866] [NH] Realtime data point: Green=11176809, Red=8728421, IR=8906189, AccX=406, AccY=-22, AccZ=258, GyroX=-57, GyroY=26, GyroZ=10, Temp0=3377, Temp1=3374, Temp2=3428
+[2025-10-21 14:02:00.867] [NH] Realtime data point: Green=11176586, Red=8729323, IR=8906888, AccX=422, AccY=-16, AccZ=219, GyroX=-57, GyroY=26, GyroZ=10, Temp0=3377, Temp1=3374, Temp2=3428
+[2025-10-21 14:02:00.869] [NH] Realtime data point: Green=11176134, Red=8728809, IR=8905144, AccX=474, AccY=-4, AccZ=218, GyroX=3, GyroY=-33, GyroZ=44, Temp0=3377, Temp1=3374, Temp2=3428
+[2025-10-21 14:02:00.870] [NH] Realtime data point: Green=11175476, Red=8730578, IR=8910725, AccX=535, AccY=51, AccZ=175, GyroX=3, GyroY=-33, GyroZ=44, Temp0=3377, Temp1=3374, Temp2=3428
+[2025-10-21 14:02:00.871] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:00.001
+Processed 5 standard waveform points
+[2025-10-21 14:02:01.091] [NH] Realtime data point: Green=11175280, Red=8733470, IR=8919261, AccX=420, AccY=-10, AccZ=272, GyroX=-74, GyroY=1, GyroZ=-53, Temp0=3377, Temp1=3374, Temp2=3428
+[2025-10-21 14:02:01.092] [NH] Realtime data point: Green=11175401, Red=8737676, IR=8927919, AccX=416, AccY=-13, AccZ=252, GyroX=-74, GyroY=1, GyroZ=-53, Temp0=3377, Temp1=3374, Temp2=3428
+[2025-10-21 14:02:01.094] [NH] Realtime data point: Green=11177012, Red=8740793, IR=8933899, AccX=411, AccY=-4, AccZ=205, GyroX=-3, GyroY=-8, GyroZ=41, Temp0=3377, Temp1=3374, Temp2=3428
+[2025-10-21 14:02:01.096] [NH] Realtime data point: Green=11180612, Red=8739904, IR=8931158, AccX=453, AccY=-11, AccZ=218, GyroX=-3, GyroY=-8, GyroZ=41, Temp0=3377, Temp1=3374, Temp2=3428
+[2025-10-21 14:02:01.097] [NH] Realtime data point: Green=11181134, Red=8743479, IR=8937868, AccX=564, AccY=59, AccZ=121, GyroX=-35, GyroY=22, GyroZ=20, Temp0=3377, Temp1=3374, Temp2=3428
+[2025-10-21 14:02:01.098] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:00.002
+Processed 5 standard waveform points
+[2025-10-21 14:02:01.292] [NH] Realtime data point: Green=11181483, Red=8743908, IR=8941047, AccX=458, AccY=21, AccZ=218, GyroX=-35, GyroY=22, GyroZ=20, Temp0=3377, Temp1=3374, Temp2=3427
+[2025-10-21 14:02:01.294] [NH] Realtime data point: Green=11182661, Red=8743450, IR=8941069, AccX=397, AccY=-24, AccZ=260, GyroX=-55, GyroY=-5, GyroZ=-18, Temp0=3377, Temp1=3374, Temp2=3427
+[2025-10-21 14:02:01.296] [NH] Realtime data point: Green=11186364, Red=8741679, IR=8937145, AccX=417, AccY=-2, AccZ=216, GyroX=-55, GyroY=-5, GyroZ=-18, Temp0=3377, Temp1=3374, Temp2=3427
+[2025-10-21 14:02:01.298] [NH] Realtime data point: Green=11191464, Red=8735684, IR=8923810, AccX=442, AccY=-8, AccZ=208, GyroX=16, GyroY=-19, GyroZ=72, Temp0=3377, Temp1=3374, Temp2=3427
+[2025-10-21 14:02:01.299] [NH] Realtime data point: Green=11192454, Red=8736151, IR=8924282, AccX=553, AccY=53, AccZ=123, GyroX=16, GyroY=-19, GyroZ=72, Temp0=3377, Temp1=3374, Temp2=3427
+[2025-10-21 14:02:01.300] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:00.004
+Processed 5 standard waveform points
+[2025-10-21 14:02:01.459] [NH] Realtime data point: Green=11192010, Red=8734772, IR=8922553, AccX=503, AccY=35, AccZ=188, GyroX=-96, GyroY=-7, GyroZ=-74, Temp0=3377, Temp1=3374, Temp2=3427
+[2025-10-21 14:02:01.461] [NH] Realtime data point: Green=11192029, Red=8730964, IR=8915911, AccX=417, AccY=-5, AccZ=233, GyroX=-96, GyroY=-7, GyroZ=-74, Temp0=3377, Temp1=3374, Temp2=3427
+[2025-10-21 14:02:01.463] [NH] Realtime data point: Green=11191464, Red=8725192, IR=8904927, AccX=434, AccY=5, AccZ=204, GyroX=-25, GyroY=5, GyroZ=33, Temp0=3377, Temp1=3374, Temp2=3427
+[2025-10-21 14:02:01.465] [NH] Realtime data point: Green=11190066, Red=8718777, IR=8892008, AccX=473, AccY=10, AccZ=177, GyroX=-25, GyroY=5, GyroZ=33, Temp0=3377, Temp1=3374, Temp2=3427
+[2025-10-21 14:02:01.466] [NH] Realtime data point: Green=11188094, Red=8719404, IR=8892838, AccX=545, AccY=52, AccZ=110, GyroX=-41, GyroY=-9, GyroZ=2, Temp0=3377, Temp1=3374, Temp2=3427
+[2025-10-21 14:02:01.467] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:00.006
+Processed 5 standard waveform points
+[2025-10-21 14:02:01.671] [NH] Realtime data point: Green=11186235, Red=8718376, IR=8896142, AccX=561, AccY=97, AccZ=117, GyroX=-41, GyroY=-9, GyroZ=2, Temp0=3377, Temp1=3374, Temp2=3427
+[2025-10-21 14:02:01.674] [NH] Realtime data point: Green=11186080, Red=8711212, IR=8889080, AccX=364, AccY=-21, AccZ=268, GyroX=-78, GyroY=0, GyroZ=-65, Temp0=3377, Temp1=3374, Temp2=3427
+[2025-10-21 14:02:01.675] [NH] Realtime data point: Green=11186432, Red=8708851, IR=8884709, AccX=440, AccY=52, AccZ=202, GyroX=-78, GyroY=0, GyroZ=-65, Temp0=3377, Temp1=3374, Temp2=3427
+[2025-10-21 14:02:01.677] [NH] Realtime data point: Green=11186226, Red=8708795, IR=8881539, AccX=416, AccY=47, AccZ=174, GyroX=34, GyroY=18, GyroZ=103, Temp0=3377, Temp1=3374, Temp2=3427
+[2025-10-21 14:02:01.679] [NH] Realtime data point: Green=11184691, Red=8714404, IR=8885843, AccX=416, AccY=47, AccZ=174, GyroX=34, GyroY=18, GyroZ=103, Temp0=3377, Temp1=3374, Temp2=3427
+[2025-10-21 14:02:01.679] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:00.007
+Processed 5 standard waveform points
+[2025-10-21 14:02:01.861] [NH] Realtime data point: Green=11183097, Red=8720807, IR=8895922, AccX=476, AccY=24, AccZ=144, GyroX=34, GyroY=18, GyroZ=103, Temp0=3377, Temp1=3374, Temp2=3427
+[2025-10-21 14:02:01.862] [NH] Realtime data point: Green=11183557, Red=8720990, IR=8898320, AccX=615, AccY=120, AccZ=62, GyroX=-73, GyroY=-8, GyroZ=-35, Temp0=3377, Temp1=3374, Temp2=3427
+[2025-10-21 14:02:01.864] [NH] Realtime data point: Green=11184034, Red=8720869, IR=8898161, AccX=436, AccY=14, AccZ=232, GyroX=-73, GyroY=-8, GyroZ=-35, Temp0=3377, Temp1=3374, Temp2=3427
+[2025-10-21 14:02:01.865] [NH] Realtime data point: Green=11185109, Red=8718086, IR=8892008, AccX=431, AccY=13, AccZ=202, GyroX=-33, GyroY=16, GyroZ=38, Temp0=3377, Temp1=3374, Temp2=3427
+[2025-10-21 14:02:01.867] [NH] Realtime data point: Green=11184316, Red=8719823, IR=8893296, AccX=446, AccY=14, AccZ=172, GyroX=-33, GyroY=16, GyroZ=38, Temp0=3377, Temp1=3374, Temp2=3427
+[2025-10-21 14:02:01.867] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:01.001
+Processed 5 standard waveform points
+[2025-10-21 14:02:02.087] [NH] Realtime data point: Green=11184085, Red=8720313, IR=8896447, AccX=537, AccY=51, AccZ=105, GyroX=-11, GyroY=9, GyroZ=49, Temp0=3377, Temp1=3374, Temp2=3427
+[2025-10-21 14:02:02.089] [NH] Realtime data point: Green=11184222, Red=8715589, IR=8891378, AccX=535, AccY=63, AccZ=146, GyroX=-11, GyroY=9, GyroZ=49, Temp0=3377, Temp1=3374, Temp2=3427
+[2025-10-21 14:02:02.090] [NH] Realtime data point: Green=11184683, Red=8713960, IR=8888893, AccX=381, AccY=-21, AccZ=247, GyroX=-71, GyroY=10, GyroZ=-24, Temp0=3377, Temp1=3374, Temp2=3427
+[2025-10-21 14:02:02.092] [NH] Realtime data point: Green=11184017, Red=8711162, IR=8882978, AccX=437, AccY=22, AccZ=194, GyroX=-71, GyroY=10, GyroZ=-24, Temp0=3377, Temp1=3374, Temp2=3427
+[2025-10-21 14:02:02.093] [NH] Realtime data point: Green=11180040, Red=8715584, IR=8887257, AccX=468, AccY=43, AccZ=151, GyroX=23, GyroY=8, GyroZ=83, Temp0=3377, Temp1=3374, Temp2=3427
+[2025-10-21 14:02:02.094] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:01.002
+Processed 5 standard waveform points
+[2025-10-21 14:02:02.290] [NH] Realtime data point: Green=11175077, Red=8716753, IR=8889845, AccX=546, AccY=61, AccZ=88, GyroX=23, GyroY=8, GyroZ=83, Temp0=3378, Temp1=3373, Temp2=3431
+[2025-10-21 14:02:02.292] [NH] Realtime data point: Green=11172166, Red=8713827, IR=8886738, AccX=526, AccY=53, AccZ=174, GyroX=-138, GyroY=4, GyroZ=-121, Temp0=3378, Temp1=3373, Temp2=3431
+[2025-10-21 14:02:02.294] [NH] Realtime data point: Green=11170588, Red=8713525, IR=8886396, AccX=407, AccY=0, AccZ=231, GyroX=-138, GyroY=4, GyroZ=-121, Temp0=3378, Temp1=3373, Temp2=3431
+[2025-10-21 14:02:02.295] [NH] Realtime data point: Green=11170197, Red=8713512, IR=8885290, AccX=455, AccY=36, AccZ=170, GyroX=-14, GyroY=10, GyroZ=41, Temp0=3378, Temp1=3373, Temp2=3431
+[2025-10-21 14:02:02.297] [NH] Realtime data point: Green=11169659, Red=8713829, IR=8883660, AccX=432, AccY=16, AccZ=176, GyroX=-14, GyroY=10, GyroZ=41, Temp0=3378, Temp1=3373, Temp2=3431
+[2025-10-21 14:02:02.298] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:01.004
+Processed 5 standard waveform points
+[2025-10-21 14:02:02.479] [NH] Realtime data point: Green=11167467, Red=8715611, IR=8885161, AccX=458, AccY=2, AccZ=158, GyroX=22, GyroY=21, GyroZ=100, Temp0=3378, Temp1=3373, Temp2=3431
+[2025-10-21 14:02:02.481] [NH] Realtime data point: Green=11166435, Red=8716639, IR=8889600, AccX=674, AccY=133, AccZ=29, GyroX=22, GyroY=21, GyroZ=100, Temp0=3378, Temp1=3373, Temp2=3431
+[2025-10-21 14:02:02.482] [NH] Realtime data point: Green=11165358, Red=8714344, IR=8886993, AccX=442, AccY=9, AccZ=235, GyroX=-151, GyroY=13, GyroZ=-134, Temp0=3378, Temp1=3373, Temp2=3431
+[2025-10-21 14:02:02.484] [NH] Realtime data point: Green=11164643, Red=8714431, IR=8887027, AccX=407, AccY=-3, AccZ=222, GyroX=-151, GyroY=13, GyroZ=-134, Temp0=3378, Temp1=3373, Temp2=3431
+[2025-10-21 14:02:02.486] [NH] Realtime data point: Green=11165248, Red=8716624, IR=8889462, AccX=464, AccY=35, AccZ=155, GyroX=-7, GyroY=3, GyroZ=42, Temp0=3378, Temp1=3373, Temp2=3431
+[2025-10-21 14:02:02.486] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:01.005
+Processed 5 standard waveform points
+[2025-10-21 14:02:02.694] [NH] Realtime data point: Green=11165956, Red=8717336, IR=8888704, AccX=422, AccY=-7, AccZ=188, GyroX=-7, GyroY=3, GyroZ=42, Temp0=3378, Temp1=3373, Temp2=3431
+[2025-10-21 14:02:02.695] [NH] Realtime data point: Green=11165539, Red=8713607, IR=8884009, AccX=532, AccY=31, AccZ=97, GyroX=0, GyroY=-2, GyroZ=62, Temp0=3378, Temp1=3373, Temp2=3431
+[2025-10-21 14:02:02.697] [NH] Realtime data point: Green=11165905, Red=8706814, IR=8876645, AccX=560, AccY=105, AccZ=142, GyroX=0, GyroY=-2, GyroZ=62, Temp0=3378, Temp1=3373, Temp2=3431
+[2025-10-21 14:02:02.699] [NH] Realtime data point: Green=11165426, Red=8704295, IR=8873094, AccX=391, AccY=1, AccZ=244, GyroX=-72, GyroY=8, GyroZ=-26, Temp0=3378, Temp1=3373, Temp2=3431
+[2025-10-21 14:02:02.701] [NH] Realtime data point: Green=11164609, Red=8705387, IR=8873687, AccX=482, AccY=51, AccZ=165, GyroX=-72, GyroY=8, GyroZ=-26, Temp0=3378, Temp1=3373, Temp2=3431
+[2025-10-21 14:02:02.702] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:01.007
+Processed 5 standard waveform points
+[2025-10-21 14:02:02.858] [NH] Realtime data point: Green=11164420, Red=8708263, IR=8876688, AccX=448, AccY=22, AccZ=151, GyroX=-10, GyroY=15, GyroZ=53, Temp0=3378, Temp1=3373, Temp2=3431
+[2025-10-21 14:02:02.860] [NH] Realtime data point: Green=11164217, Red=8708453, IR=8876888, AccX=505, AccY=35, AccZ=121, GyroX=-10, GyroY=15, GyroZ=53, Temp0=3378, Temp1=3373, Temp2=3431
+[2025-10-21 14:02:02.861] [NH] Realtime data point: Green=11164643, Red=8709708, IR=8879277, AccX=469, AccY=17, AccZ=167, GyroX=-53, GyroY=1, GyroZ=-8, Temp0=3378, Temp1=3373, Temp2=3431
+[2025-10-21 14:02:02.863] [NH] Realtime data point: Green=11164259, Red=8711553, IR=8883755, AccX=506, AccY=49, AccZ=149, GyroX=-53, GyroY=1, GyroZ=-8, Temp0=3378, Temp1=3373, Temp2=3431
+[2025-10-21 14:02:02.864] [NH] Realtime data point: Green=11161615, Red=8711054, IR=8883780, AccX=463, AccY=35, AccZ=191, GyroX=-92, GyroY=21, GyroZ=-41, Temp0=3378, Temp1=3373, Temp2=3431
+[2025-10-21 14:02:02.865] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:02.001
+Processed 5 standard waveform points
+[2025-10-21 14:02:03.074] [NH] Realtime data point: Green=11157647, Red=8710510, IR=8882419, AccX=413, AccY=14, AccZ=201, GyroX=-92, GyroY=21, GyroZ=-41, Temp0=3378, Temp1=3373, Temp2=3431
+[2025-10-21 14:02:03.075] [NH] Realtime data point: Green=11153850, Red=8713848, IR=8886754, AccX=445, AccY=25, AccZ=164, GyroX=20, GyroY=2, GyroZ=88, Temp0=3378, Temp1=3373, Temp2=3431
+[2025-10-21 14:02:03.077] [NH] Realtime data point: Green=11152784, Red=8719878, IR=8897506, AccX=593, AccY=95, AccZ=62, GyroX=20, GyroY=2, GyroZ=88, Temp0=3378, Temp1=3373, Temp2=3431
+[2025-10-21 14:02:03.079] [NH] Realtime data point: Green=11153015, Red=8721242, IR=8901138, AccX=448, AccY=2, AccZ=228, GyroX=-105, GyroY=11, GyroZ=-69, Temp0=3378, Temp1=3373, Temp2=3431
+[2025-10-21 14:02:03.080] [NH] Realtime data point: Green=11153757, Red=8723562, IR=8905381, AccX=442, AccY=7, AccZ=213, GyroX=-105, GyroY=11, GyroZ=-69, Temp0=3378, Temp1=3373, Temp2=3431
+[2025-10-21 14:02:03.081] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:02.002
+Processed 5 standard waveform points
+[2025-10-21 14:02:03.286] [NH] Realtime data point: Green=11154968, Red=8724966, IR=8909002, AccX=471, AccY=40, AccZ=169, GyroX=-63, GyroY=25, GyroZ=-10, Temp0=3378, Temp1=3374, Temp2=3430
+[2025-10-21 14:02:03.287] [NH] Realtime data point: Green=11158046, Red=8722632, IR=8905485, AccX=415, AccY=-3, AccZ=232, GyroX=-63, GyroY=25, GyroZ=-10, Temp0=3378, Temp1=3374, Temp2=3430
+[2025-10-21 14:02:03.288] [NH] Realtime data point: Green=11159771, Red=8711316, IR=8887881, AccX=409, AccY=-3, AccZ=190, GyroX=-35, GyroY=-19, GyroZ=0, Temp0=3378, Temp1=3374, Temp2=3430
+[2025-10-21 14:02:03.289] [NH] Realtime data point: Green=11158720, Red=8711037, IR=8888013, AccX=612, AccY=128, AccZ=108, GyroX=-35, GyroY=-19, GyroZ=0, Temp0=3378, Temp1=3374, Temp2=3430
+[2025-10-21 14:02:03.290] [NH] Realtime data point: Green=11158015, Red=8711827, IR=8890778, AccX=481, AccY=74, AccZ=168, GyroX=-113, GyroY=3, GyroZ=-83, Temp0=3378, Temp1=3374, Temp2=3430
+[2025-10-21 14:02:03.291] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:02.004
+Processed 5 standard waveform points
+[2025-10-21 14:02:03.455] [NH] Realtime data point: Green=11159344, Red=8710538, IR=8888421, AccX=404, AccY=-11, AccZ=240, GyroX=-113, GyroY=3, GyroZ=-83, Temp0=3378, Temp1=3374, Temp2=3430
+[2025-10-21 14:02:03.457] [NH] Realtime data point: Green=11160215, Red=8708617, IR=8884425, AccX=428, AccY=18, AccZ=195, GyroX=11, GyroY=-14, GyroZ=57, Temp0=3378, Temp1=3374, Temp2=3430
+[2025-10-21 14:02:03.459] [NH] Realtime data point: Green=11160658, Red=8714554, IR=8892758, AccX=495, AccY=83, AccZ=151, GyroX=11, GyroY=-14, GyroZ=57, Temp0=3378, Temp1=3374, Temp2=3430
+[2025-10-21 14:02:03.461] [NH] Realtime data point: Green=11160700, Red=8718573, IR=8898552, AccX=533, AccY=70, AccZ=117, GyroX=-30, GyroY=6, GyroZ=24, Temp0=3378, Temp1=3374, Temp2=3430
+[2025-10-21 14:02:03.462] [NH] Realtime data point: Green=11161675, Red=8720172, IR=8901930, AccX=462, AccY=27, AccZ=218, GyroX=-30, GyroY=6, GyroZ=24, Temp0=3378, Temp1=3374, Temp2=3430
+[2025-10-21 14:02:03.463] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:02.005
+Processed 5 standard waveform points
+[2025-10-21 14:02:03.667] [NH] Realtime data point: Green=11162895, Red=8721104, IR=8903903, AccX=444, AccY=26, AccZ=210, GyroX=-62, GyroY=13, GyroZ=-6, Temp0=3378, Temp1=3374, Temp2=3430
+[2025-10-21 14:02:03.669] [NH] Realtime data point: Green=11165606, Red=8720516, IR=8902655, AccX=435, AccY=26, AccZ=206, GyroX=-62, GyroY=13, GyroZ=-6, Temp0=3378, Temp1=3374, Temp2=3430
+[2025-10-21 14:02:03.671] [NH] Realtime data point: Green=11168149, Red=8719000, IR=8899204, AccX=425, AccY=13, AccZ=202, GyroX=-13, GyroY=0, GyroZ=43, Temp0=3378, Temp1=3374, Temp2=3430
+[2025-10-21 14:02:03.673] [NH] Realtime data point: Green=11168482, Red=8715332, IR=8891659, AccX=441, AccY=4, AccZ=185, GyroX=-13, GyroY=0, GyroZ=43, Temp0=3378, Temp1=3374, Temp2=3430
+[2025-10-21 14:02:03.674] [NH] Realtime data point: Green=11167901, Red=8716296, IR=8894193, AccX=469, AccY=10, AccZ=174, GyroX=-97, GyroY=-9, GyroZ=-65, Temp0=3378, Temp1=3374, Temp2=3430
+[2025-10-21 14:02:03.675] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:02.007
+Processed 5 standard waveform points
+[2025-10-21 14:02:03.895] [NH] Realtime data point: Green=11165786, Red=8712788, IR=8889922, AccX=597, AccY=120, AccZ=76, GyroX=-97, GyroY=-9, GyroZ=-65, Temp0=3378, Temp1=3374, Temp2=3430
+[2025-10-21 14:02:03.897] [NH] Realtime data point: Green=11161819, Red=8709903, IR=8887155, AccX=419, AccY=-10, AccZ=248, GyroX=-66, GyroY=-15, GyroZ=-36, Temp0=3378, Temp1=3374, Temp2=3430
+[2025-10-21 14:02:03.899] [NH] Realtime data point: Green=11160650, Red=8707206, IR=8883318, AccX=481, AccY=74, AccZ=170, GyroX=-66, GyroY=-15, GyroZ=-36, Temp0=3378, Temp1=3374, Temp2=3430
+[2025-10-21 14:02:03.901] [NH] Realtime data point: Green=11160419, Red=8703664, IR=8876636, AccX=425, AccY=40, AccZ=192, GyroX=0, GyroY=4, GyroZ=60, Temp0=3378, Temp1=3374, Temp2=3430
+[2025-10-21 14:02:03.902] [NH] Realtime data point: Green=11158448, Red=8701307, IR=8872976, AccX=417, AccY=16, AccZ=195, GyroX=0, GyroY=4, GyroZ=60, Temp0=3378, Temp1=3374, Temp2=3430
+[2025-10-21 14:02:03.903] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:03.001
+Processed 5 standard waveform points
+[2025-10-21 14:02:04.072] [NH] Realtime data point: Green=11158501, Red=8699741, IR=8872011, AccX=548, AccY=123, AccZ=49, GyroX=-83, GyroY=1, GyroZ=-58, Temp0=3378, Temp1=3374, Temp2=3430
+[2025-10-21 14:02:04.074] [NH] Realtime data point: Green=11157597, Red=8699401, IR=8871320, AccX=499, AccY=80, AccZ=185, GyroX=-83, GyroY=1, GyroZ=-58, Temp0=3378, Temp1=3374, Temp2=3430
+[2025-10-21 14:02:04.076] [NH] Realtime data point: Green=11156504, Red=8699133, IR=8871203, AccX=449, AccY=38, AccZ=190, GyroX=-69, GyroY=0, GyroZ=-29, Temp0=3378, Temp1=3374, Temp2=3430
+[2025-10-21 14:02:04.078] [NH] Realtime data point: Green=11156444, Red=8697435, IR=8868955, AccX=506, AccY=96, AccZ=138, GyroX=-69, GyroY=0, GyroZ=-29, Temp0=3378, Temp1=3374, Temp2=3430
+[2025-10-21 14:02:04.080] [NH] Realtime data point: Green=11156189, Red=8698000, IR=8869616, AccX=420, AccY=44, AccZ=178, GyroX=-25, GyroY=15, GyroZ=47, Temp0=3378, Temp1=3374, Temp2=3430
+[2025-10-21 14:02:04.080] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:03.002
+Processed 5 standard waveform points
+[2025-10-21 14:02:04.261] [NH] Realtime data point: Green=11155232, Red=8701758, IR=8873880, AccX=430, AccY=55, AccZ=175, GyroX=-25, GyroY=15, GyroZ=47, Temp0=3378, Temp1=3375, Temp2=3432
+[2025-10-21 14:02:04.263] [NH] Realtime data point: Green=11153636, Red=8703595, IR=8874096, AccX=457, AccY=32, AccZ=165, GyroX=5, GyroY=-9, GyroZ=53, Temp0=3378, Temp1=3375, Temp2=3432
+[2025-10-21 14:02:04.264] [NH] Realtime data point: Green=11154106, Red=8700963, IR=8871508, AccX=578, AccY=93, AccZ=39, GyroX=5, GyroY=-9, GyroZ=53, Temp0=3378, Temp1=3375, Temp2=3432
+[2025-10-21 14:02:04.266] [NH] Realtime data point: Green=11154550, Red=8699122, IR=8869696, AccX=510, AccY=65, AccZ=170, GyroX=-56, GyroY=8, GyroZ=-7, Temp0=3378, Temp1=3375, Temp2=3432
+[2025-10-21 14:02:04.267] [NH] Realtime data point: Green=11155300, Red=8699503, IR=8870472, AccX=445, AccY=33, AccZ=178, GyroX=-56, GyroY=8, GyroZ=-7, Temp0=3378, Temp1=3375, Temp2=3432
+[2025-10-21 14:02:04.268] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:03.004
+Processed 5 standard waveform points
+[2025-10-21 14:02:04.454] [NH] Realtime data point: Green=11155718, Red=8700629, IR=8871600, AccX=457, AccY=48, AccZ=161, GyroX=-1, GyroY=20, GyroZ=71, Temp0=3378, Temp1=3375, Temp2=3432
+[2025-10-21 14:02:04.455] [NH] Realtime data point: Green=11155010, Red=8703344, IR=8873604, AccX=423, AccY=20, AccZ=172, GyroX=-1, GyroY=20, GyroZ=71, Temp0=3378, Temp1=3375, Temp2=3432
+[2025-10-21 14:02:04.457] [NH] Realtime data point: Green=11153194, Red=8702303, IR=8872113, AccX=475, AccY=36, AccZ=135, GyroX=-83, GyroY=-27, GyroZ=-52, Temp0=3378, Temp1=3375, Temp2=3432
+[2025-10-21 14:02:04.459] [NH] Realtime data point: Green=11154133, Red=8700096, IR=8870446, AccX=604, AccY=127, AccZ=49, GyroX=-83, GyroY=-27, GyroZ=-52, Temp0=3378, Temp1=3375, Temp2=3432
+[2025-10-21 14:02:04.460] [NH] Realtime data point: Green=11154584, Red=8700227, IR=8870472, AccX=435, AccY=8, AccZ=218, GyroX=-22, GyroY=15, GyroZ=49, Temp0=3378, Temp1=3375, Temp2=3432
+[2025-10-21 14:02:04.461] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:03.005
+Processed 5 standard waveform points
+[2025-10-21 14:02:04.699] [NH] Realtime data point: Green=11154900, Red=8701632, IR=8872906, AccX=447, AccY=10, AccZ=180, GyroX=-22, GyroY=15, GyroZ=49, Temp0=3378, Temp1=3375, Temp2=3432
+[2025-10-21 14:02:04.701] [NH] Realtime data point: Green=11155695, Red=8702083, IR=8874291, AccX=561, AccY=136, AccZ=55, GyroX=-65, GyroY=13, GyroZ=-23, Temp0=3378, Temp1=3375, Temp2=3432
+[2025-10-21 14:02:04.702] [NH] Realtime data point: Green=11152247, Red=8701199, IR=8871989, AccX=411, AccY=-3, AccZ=191, GyroX=-65, GyroY=13, GyroZ=-23, Temp0=3378, Temp1=3375, Temp2=3432
+[2025-10-21 14:02:04.704] [NH] Realtime data point: Green=11147562, Red=8700260, IR=8868928, AccX=437, AccY=4, AccZ=194, GyroX=33, GyroY=6, GyroZ=92, Temp0=3378, Temp1=3375, Temp2=3432
+[2025-10-21 14:02:04.706] [NH] Realtime data point: Green=11144586, Red=8700929, IR=8870379, AccX=515, AccY=54, AccZ=122, GyroX=33, GyroY=6, GyroZ=92, Temp0=3378, Temp1=3375, Temp2=3432
+[2025-10-21 14:02:04.706] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:03.007
+Processed 5 standard waveform points
+[2025-10-21 14:02:04.854] [NH] Realtime data point: Green=11145277, Red=8699928, IR=8871161, AccX=604, AccY=141, AccZ=61, GyroX=-106, GyroY=18, GyroZ=-65, Temp0=3378, Temp1=3375, Temp2=3432
+[2025-10-21 14:02:04.856] [NH] Realtime data point: Green=11145857, Red=8699742, IR=8871238, AccX=388, AccY=-21, AccZ=235, GyroX=-106, GyroY=18, GyroZ=-65, Temp0=3378, Temp1=3375, Temp2=3432
+[2025-10-21 14:02:04.858] [NH] Realtime data point: Green=11146471, Red=8699994, IR=8870560, AccX=443, AccY=23, AccZ=181, GyroX=4, GyroY=7, GyroZ=55, Temp0=3378, Temp1=3375, Temp2=3432
+[2025-10-21 14:02:04.859] [NH] Realtime data point: Green=11146240, Red=8702575, IR=8872497, AccX=449, AccY=49, AccZ=146, GyroX=4, GyroY=7, GyroZ=55, Temp0=3378, Temp1=3375, Temp2=3432
+[2025-10-21 14:02:04.861] [NH] Realtime data point: Green=11143860, Red=8704885, IR=8874475, AccX=443, AccY=3, AccZ=161, GyroX=33, GyroY=6, GyroZ=92, Temp0=3378, Temp1=3375, Temp2=3432
+[2025-10-21 14:02:04.862] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:04.001
+Processed 5 standard waveform points
+[2025-10-21 14:02:05.102] [NH] Realtime data point: Green=11143111, Red=8706736, IR=8879538, AccX=613, AccY=106, AccZ=51, GyroX=-29, GyroY=-4, GyroZ=29, Temp0=3378, Temp1=3375, Temp2=3432
+[2025-10-21 14:02:05.104] [NH] Realtime data point: Green=11144783, Red=8705483, IR=8880476, AccX=558, AccY=91, AccZ=121, GyroX=-29, GyroY=-4, GyroZ=29, Temp0=3378, Temp1=3375, Temp2=3432
+[2025-10-21 14:02:05.106] [NH] Realtime data point: Green=11146684, Red=8705924, IR=8881361, AccX=384, AccY=-24, AccZ=243, GyroX=-85, GyroY=17, GyroZ=-36, Temp0=3378, Temp1=3375, Temp2=3432
+[2025-10-21 14:02:05.107] [NH] Realtime data point: Green=11148621, Red=8705364, IR=8879085, AccX=417, AccY=12, AccZ=188, GyroX=-85, GyroY=17, GyroZ=-36, Temp0=3378, Temp1=3375, Temp2=3432
+[2025-10-21 14:02:05.109] [NH] Realtime data point: Green=11149303, Red=8708638, IR=8881512, AccX=441, AccY=37, AccZ=152, GyroX=33, GyroY=-2, GyroZ=94, Temp0=3378, Temp1=3375, Temp2=3432
+[2025-10-21 14:02:05.110] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:04.002
+Processed 5 standard waveform points
+[2025-10-21 14:02:05.460] [NH] Realtime data point: Green=11148954, Red=8707254, IR=8880370, AccX=572, AccY=53, AccZ=45, GyroX=33, GyroY=-2, GyroZ=94, Temp0=3379, Temp1=3376, Temp2=3432
+[2025-10-21 14:02:05.462] [NH] Realtime data point: Green=11150993, Red=8701551, IR=8874736, AccX=550, AccY=91, AccZ=164, GyroX=-187, GyroY=-4, GyroZ=-189, Temp0=3379, Temp1=3376, Temp2=3432
+[2025-10-21 14:02:05.463] [NH] Realtime data point: Green=11151658, Red=8700168, IR=8872459, AccX=376, AccY=-14, AccZ=232, GyroX=-187, GyroY=-4, GyroZ=-189, Temp0=3379, Temp1=3376, Temp2=3432
+[2025-10-21 14:02:05.466] [NH] Realtime data point: Green=11152443, Red=8703366, IR=8875534, AccX=485, AccY=76, AccZ=141, GyroX=10, GyroY=6, GyroZ=56, Temp0=3379, Temp1=3376, Temp2=3432
+[2025-10-21 14:02:05.468] [NH] Realtime data point: Green=11152988, Red=8707574, IR=8879525, AccX=426, AccY=20, AccZ=153, GyroX=10, GyroY=6, GyroZ=56, Temp0=3379, Temp1=3376, Temp2=3432
+[2025-10-21 14:02:05.469] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:04.004
+Processed 5 standard waveform points
+[2025-10-21 14:02:05.471] [NH] Realtime data point: Green=11153049, Red=8709084, IR=8880225, AccX=481, AccY=19, AccZ=125, GyroX=30, GyroY=6, GyroZ=101, Temp0=3379, Temp1=3376, Temp2=3432
+[2025-10-21 14:02:05.473] [NH] Realtime data point: Green=11152868, Red=8705857, IR=8877830, AccX=481, AccY=19, AccZ=125, GyroX=30, GyroY=6, GyroZ=101, Temp0=3379, Temp1=3376, Temp2=3432
+[2025-10-21 14:02:05.475] [NH] Realtime data point: Green=11149670, Red=8702911, IR=8874801, AccX=594, AccY=84, AccZ=78, GyroX=-122, GyroY=7, GyroZ=-98, Temp0=3379, Temp1=3376, Temp2=3432
+[2025-10-21 14:02:05.477] [NH] Realtime data point: Green=11146165, Red=8701638, IR=8871966, AccX=472, AccY=17, AccZ=205, GyroX=-122, GyroY=7, GyroZ=-98, Temp0=3379, Temp1=3376, Temp2=3432
+[2025-10-21 14:02:05.478] [NH] Realtime data point: Green=11143477, Red=8703216, IR=8872347, AccX=432, AccY=19, AccZ=189, GyroX=10, GyroY=6, GyroZ=56, Temp0=3379, Temp1=3376, Temp2=3432
+[2025-10-21 14:02:05.479] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:04.005
+Processed 5 standard waveform points
+[2025-10-21 14:02:05.674] [NH] Realtime data point: Green=11142008, Red=8706161, IR=8875767, AccX=454, AccY=43, AccZ=128, GyroX=1, GyroY=16, GyroZ=60, Temp0=3379, Temp1=3376, Temp2=3432
+[2025-10-21 14:02:05.676] [NH] Realtime data point: Green=11142290, Red=8704601, IR=8874934, AccX=475, AccY=24, AccZ=125, GyroX=1, GyroY=16, GyroZ=60, Temp0=3379, Temp1=3376, Temp2=3432
+[2025-10-21 14:02:05.678] [NH] Realtime data point: Green=11143170, Red=8705165, IR=8876769, AccX=588, AccY=110, AccZ=43, GyroX=-80, GyroY=-26, GyroZ=-49, Temp0=3379, Temp1=3376, Temp2=3432
+[2025-10-21 14:02:05.679] [NH] Realtime data point: Green=11143434, Red=8707607, IR=8880310, AccX=450, AccY=9, AccZ=221, GyroX=-80, GyroY=-26, GyroZ=-49, Temp0=3379, Temp1=3376, Temp2=3432
+[2025-10-21 14:02:05.681] [NH] Realtime data point: Green=11144039, Red=8711162, IR=8885610, AccX=467, AccY=30, AccZ=164, GyroX=-28, GyroY=8, GyroZ=31, Temp0=3379, Temp1=3376, Temp2=3432
+[2025-10-21 14:02:05.682] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:04.007
+Processed 5 standard waveform points
+[2025-10-21 14:02:05.877] [NH] Realtime data point: Green=11144952, Red=8712384, IR=8886606, AccX=460, AccY=43, AccZ=132, GyroX=-28, GyroY=8, GyroZ=31, Temp0=3379, Temp1=3376, Temp2=3432
+[2025-10-21 14:02:05.879] [NH] Realtime data point: Green=11143988, Red=8707054, IR=8879136, AccX=435, AccY=4, AccZ=167, GyroX=-19, GyroY=20, GyroZ=49, Temp0=3379, Temp1=3376, Temp2=3432
+[2025-10-21 14:02:05.881] [NH] Realtime data point: Green=11146642, Red=8696842, IR=8870070, AccX=497, AccY=18, AccZ=105, GyroX=-19, GyroY=20, GyroZ=49, Temp0=3379, Temp1=3376, Temp2=3432
+[2025-10-21 14:02:05.883] [NH] Realtime data point: Green=11148989, Red=8693364, IR=8867274, AccX=650, AccY=198, AccZ=59, GyroX=-217, GyroY=-32, GyroZ=-227, Temp0=3379, Temp1=3376, Temp2=3432
+[2025-10-21 14:02:05.884] [NH] Realtime data point: Green=11150139, Red=8694422, IR=8868107, AccX=321, AccY=-40, AccZ=256, GyroX=-217, GyroY=-32, GyroZ=-227, Temp0=3379, Temp1=3376, Temp2=3432
+[2025-10-21 14:02:05.885] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:05.001
+Processed 5 standard waveform points
+[2025-10-21 14:02:06.045] [NH] Realtime data point: Green=11150232, Red=8700757, IR=8874021, AccX=474, AccY=61, AccZ=183, GyroX=-10, GyroY=12, GyroZ=66, Temp0=3379, Temp1=3376, Temp2=3432
+[2025-10-21 14:02:06.051] [NH] Realtime data point: Green=11149833, Red=8704637, IR=8875988, AccX=438, AccY=59, AccZ=128, GyroX=-10, GyroY=12, GyroZ=66, Temp0=3379, Temp1=3376, Temp2=3432
+[2025-10-21 14:02:06.054] [NH] Realtime data point: Green=11149731, Red=8705420, IR=8877182, AccX=493, AccY=37, AccZ=111, GyroX=35, GyroY=7, GyroZ=109, Temp0=3379, Temp1=3376, Temp2=3432
+[2025-10-21 14:02:06.057] [NH] Realtime data point: Green=11150455, Red=8707553, IR=8881502, AccX=549, AccY=62, AccZ=114, GyroX=35, GyroY=7, GyroZ=109, Temp0=3379, Temp1=3376, Temp2=3432
+[2025-10-21 14:02:06.059] [NH] Realtime data point: Green=11151240, Red=8709699, IR=8885187, AccX=523, AccY=67, AccZ=139, GyroX=-78, GyroY=2, GyroZ=-40, Temp0=3379, Temp1=3376, Temp2=3432
+[2025-10-21 14:02:06.059] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:05.002
+Processed 5 standard waveform points
+[2025-10-21 14:02:06.270] [NH] Realtime data point: Green=11152332, Red=8712018, IR=8889713, AccX=451, AccY=23, AccZ=171, GyroX=-78, GyroY=2, GyroZ=-40, Temp0=3381, Temp1=3377, Temp2=3432
+[2025-10-21 14:02:06.272] [NH] Realtime data point: Green=11154909, Red=8708946, IR=8886633, AccX=502, AccY=38, AccZ=94, GyroX=-47, GyroY=16, GyroZ=8, Temp0=3381, Temp1=3377, Temp2=3432
+[2025-10-21 14:02:06.274] [NH] Realtime data point: Green=11156870, Red=8709789, IR=8887320, AccX=444, AccY=40, AccZ=176, GyroX=-47, GyroY=16, GyroZ=8, Temp0=3381, Temp1=3377, Temp2=3432
+[2025-10-21 14:02:06.275] [NH] Realtime data point: Green=11158211, Red=8713179, IR=8890579, AccX=438, AccY=47, AccZ=172, GyroX=-19, GyroY=-16, GyroZ=20, Temp0=3381, Temp1=3377, Temp2=3432
+[2025-10-21 14:02:06.277] [NH] Realtime data point: Green=11155760, Red=8717038, IR=8896057, AccX=465, AccY=56, AccZ=154, GyroX=-19, GyroY=-16, GyroZ=20, Temp0=3381, Temp1=3377, Temp2=3432
+[2025-10-21 14:02:06.278] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:05.004
+Processed 5 standard waveform points
+[2025-10-21 14:02:06.447] [NH] Realtime data point: Green=11153636, Red=8718041, IR=8897133, AccX=507, AccY=64, AccZ=116, GyroX=-2, GyroY=5, GyroZ=55, Temp0=3381, Temp1=3377, Temp2=3432
+[2025-10-21 14:02:06.450] [NH] Realtime data point: Green=11152715, Red=8717825, IR=8897667, AccX=500, AccY=52, AccZ=120, GyroX=-2, GyroY=5, GyroZ=55, Temp0=3381, Temp1=3377, Temp2=3432
+[2025-10-21 14:02:06.451] [NH] Realtime data point: Green=11152674, Red=8716902, IR=8897653, AccX=514, AccY=53, AccZ=119, GyroX=-75, GyroY=5, GyroZ=-21, Temp0=3381, Temp1=3377, Temp2=3432
+[2025-10-21 14:02:06.453] [NH] Realtime data point: Green=11153791, Red=8716880, IR=8897864, AccX=453, AccY=38, AccZ=153, GyroX=-75, GyroY=5, GyroZ=-21, Temp0=3381, Temp1=3377, Temp2=3432
+[2025-10-21 14:02:06.455] [NH] Realtime data point: Green=11155249, Red=8716450, IR=8896479, AccX=454, AccY=51, AccZ=154, GyroX=-49, GyroY=12, GyroZ=5, Temp0=3381, Temp1=3377, Temp2=3432
+[2025-10-21 14:02:06.456] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:05.005
+Processed 5 standard waveform points
+[2025-10-21 14:02:06.665] [NH] Realtime data point: Green=11156016, Red=8714585, IR=8891729, AccX=458, AccY=56, AccZ=140, GyroX=-49, GyroY=12, GyroZ=5, Temp0=3381, Temp1=3377, Temp2=3432
+[2025-10-21 14:02:06.667] [NH] Realtime data point: Green=11155250, Red=8716352, IR=8893315, AccX=451, AccY=39, AccZ=158, GyroX=-9, GyroY=2, GyroZ=46, Temp0=3381, Temp1=3377, Temp2=3432
+[2025-10-21 14:02:06.669] [NH] Realtime data point: Green=11154295, Red=8714888, IR=8893020, AccX=520, AccY=63, AccZ=104, GyroX=-9, GyroY=2, GyroZ=46, Temp0=3381, Temp1=3377, Temp2=3432
+[2025-10-21 14:02:06.670] [NH] Realtime data point: Green=11154637, Red=8708189, IR=8884882, AccX=546, AccY=80, AccZ=82, GyroX=-102, GyroY=2, GyroZ=-62, Temp0=3381, Temp1=3377, Temp2=3432
+[2025-10-21 14:02:06.672] [NH] Realtime data point: Green=11155386, Red=8707285, IR=8884846, AccX=454, AccY=34, AccZ=191, GyroX=-102, GyroY=2, GyroZ=-62, Temp0=3381, Temp1=3377, Temp2=3432
+[2025-10-21 14:02:06.673] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:05.007
+Processed 5 standard waveform points
+[2025-10-21 14:02:06.851] [NH] Realtime data point: Green=11157008, Red=8709557, IR=8888177, AccX=460, AccY=79, AccZ=151, GyroX=-54, GyroY=14, GyroZ=7, Temp0=3381, Temp1=3377, Temp2=3432
+[2025-10-21 14:02:06.853] [NH] Realtime data point: Green=11158969, Red=8712293, IR=8890981, AccX=433, AccY=49, AccZ=153, GyroX=-54, GyroY=14, GyroZ=7, Temp0=3381, Temp1=3377, Temp2=3432
+[2025-10-21 14:02:06.855] [NH] Realtime data point: Green=11159395, Red=8716055, IR=8893878, AccX=423, AccY=35, AccZ=166, GyroX=18, GyroY=12, GyroZ=93, Temp0=3381, Temp1=3377, Temp2=3432
+[2025-10-21 14:02:06.856] [NH] Realtime data point: Green=11159736, Red=8716810, IR=8895300, AccX=511, AccY=52, AccZ=110, GyroX=18, GyroY=12, GyroZ=93, Temp0=3381, Temp1=3377, Temp2=3432
+[2025-10-21 14:02:06.858] [NH] Realtime data point: Green=11159864, Red=8712600, IR=8891372, AccX=615, AccY=113, AccZ=59, GyroX=-66, GyroY=4, GyroZ=-16, Temp0=3381, Temp1=3377, Temp2=3432
+[2025-10-21 14:02:06.859] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:06.001
+Processed 5 standard waveform points
+[2025-10-21 14:02:07.040] [NH] Realtime data point: Green=11160607, Red=8708128, IR=8888208, AccX=502, AccY=46, AccZ=136, GyroX=-66, GyroY=4, GyroZ=-16, Temp0=3381, Temp1=3377, Temp2=3432
+[2025-10-21 14:02:07.043] [NH] Realtime data point: Green=11161920, Red=8707331, IR=8889319, AccX=456, AccY=51, AccZ=162, GyroX=-102, GyroY=10, GyroZ=-64, Temp0=3381, Temp1=3377, Temp2=3432
+[2025-10-21 14:02:07.045] [NH] Realtime data point: Green=11163916, Red=8711048, IR=8892918, AccX=418, AccY=37, AccZ=195, GyroX=-102, GyroY=10, GyroZ=-64, Temp0=3381, Temp1=3377, Temp2=3432
+[2025-10-21 14:02:07.047] [NH] Realtime data point: Green=11166194, Red=8715222, IR=8895063, AccX=413, AccY=53, AccZ=162, GyroX=23, GyroY=10, GyroZ=91, Temp0=3381, Temp1=3377, Temp2=3432
+[2025-10-21 14:02:07.048] [NH] Realtime data point: Green=11167679, Red=8716942, IR=8899669, AccX=509, AccY=45, AccZ=110, GyroX=23, GyroY=10, GyroZ=91, Temp0=3381, Temp1=3377, Temp2=3432
+[2025-10-21 14:02:07.049] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:06.002
+Processed 5 standard waveform points
+[2025-10-21 14:02:07.277] [NH] Realtime data point: Green=11169914, Red=8712599, IR=8894832, AccX=622, AccY=133, AccZ=57, GyroX=-99, GyroY=10, GyroZ=-60, Temp0=3380, Temp1=3378, Temp2=3435
+[2025-10-21 14:02:07.279] [NH] Realtime data point: Green=11170445, Red=8712585, IR=8894417, AccX=426, AccY=19, AccZ=220, GyroX=-99, GyroY=10, GyroZ=-60, Temp0=3380, Temp1=3378, Temp2=3435
+[2025-10-21 14:02:07.281] [NH] Realtime data point: Green=11168039, Red=8714163, IR=8896757, AccX=463, AccY=55, AccZ=168, GyroX=-22, GyroY=12, GyroZ=48, Temp0=3380, Temp1=3378, Temp2=3435
+[2025-10-21 14:02:07.283] [NH] Realtime data point: Green=11166544, Red=8713762, IR=8895451, AccX=455, AccY=67, AccZ=133, GyroX=-22, GyroY=12, GyroZ=48, Temp0=3380, Temp1=3378, Temp2=3435
+[2025-10-21 14:02:07.285] [NH] Realtime data point: Green=11166076, Red=8712720, IR=8891793, AccX=437, AccY=40, AccZ=160, GyroX=-35, GyroY=7, GyroZ=23, Temp0=3380, Temp1=3378, Temp2=3435
+[2025-10-21 14:02:07.286] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:06.004
+Processed 5 standard waveform points
+[2025-10-21 14:02:07.467] [NH] Realtime data point: Green=11165750, Red=8710416, IR=8890516, AccX=471, AccY=43, AccZ=168, GyroX=-35, GyroY=7, GyroZ=23, Temp0=3380, Temp1=3378, Temp2=3435
+[2025-10-21 14:02:07.470] [NH] Realtime data point: Green=11168917, Red=8700380, IR=8880669, AccX=616, AccY=144, AccZ=49, GyroX=-165, GyroY=-1, GyroZ=-145, Temp0=3380, Temp1=3378, Temp2=3435
+[2025-10-21 14:02:07.471] [NH] Realtime data point: Green=11170316, Red=8700485, IR=8881472, AccX=393, AccY=19, AccZ=226, GyroX=-165, GyroY=-1, GyroZ=-145, Temp0=3380, Temp1=3378, Temp2=3435
+[2025-10-21 14:02:07.473] [NH] Realtime data point: Green=11170178, Red=8704995, IR=8887895, AccX=484, AccY=107, AccZ=169, GyroX=-26, GyroY=10, GyroZ=38, Temp0=3380, Temp1=3378, Temp2=3435
+[2025-10-21 14:02:07.475] [NH] Realtime data point: Green=11171032, Red=8707134, IR=8890126, AccX=432, AccY=78, AccZ=138, GyroX=-26, GyroY=10, GyroZ=38, Temp0=3380, Temp1=3378, Temp2=3435
+[2025-10-21 14:02:07.476] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:06.005
+Processed 5 standard waveform points
+[2025-10-21 14:02:07.663] [NH] Realtime data point: Green=11170682, Red=8709132, IR=8889736, AccX=436, AccY=62, AccZ=166, GyroX=-3, GyroY=10, GyroZ=58, Temp0=3380, Temp1=3378, Temp2=3435
+[2025-10-21 14:02:07.665] [NH] Realtime data point: Green=11169548, Red=8712159, IR=8893011, AccX=477, AccY=72, AccZ=149, GyroX=-3, GyroY=10, GyroZ=58, Temp0=3380, Temp1=3378, Temp2=3435
+[2025-10-21 14:02:07.667] [NH] Realtime data point: Green=11170536, Red=8708964, IR=8889792, AccX=597, AccY=154, AccZ=73, GyroX=-75, GyroY=-6, GyroZ=-30, Temp0=3380, Temp1=3378, Temp2=3435
+[2025-10-21 14:02:07.669] [NH] Realtime data point: Green=11171254, Red=8708260, IR=8888772, AccX=424, AccY=26, AccZ=204, GyroX=-75, GyroY=-6, GyroZ=-30, Temp0=3380, Temp1=3378, Temp2=3435
+[2025-10-21 14:02:07.671] [NH] Realtime data point: Green=11172117, Red=8709470, IR=8890437, AccX=469, AccY=57, AccZ=155, GyroX=-25, GyroY=12, GyroZ=32, Temp0=3380, Temp1=3378, Temp2=3435
+[2025-10-21 14:02:07.672] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:06.007
+Processed 5 standard waveform points
+[2025-10-21 14:02:07.872] [NH] Realtime data point: Green=11173183, Red=8710293, IR=8890140, AccX=448, AccY=64, AccZ=143, GyroX=-25, GyroY=12, GyroZ=32, Temp0=3380, Temp1=3378, Temp2=3435
+[2025-10-21 14:02:07.876] [NH] Realtime data point: Green=11173429, Red=8709032, IR=8885534, AccX=433, AccY=35, AccZ=162, GyroX=-8, GyroY=9, GyroZ=55, Temp0=3380, Temp1=3378, Temp2=3435
+[2025-10-21 14:02:07.878] [NH] Realtime data point: Green=11172679, Red=8710369, IR=8885729, AccX=492, AccY=65, AccZ=118, GyroX=-8, GyroY=9, GyroZ=55, Temp0=3380, Temp1=3378, Temp2=3435
+[2025-10-21 14:02:07.880] [NH] Realtime data point: Green=11172560, Red=8709231, IR=8886359, AccX=596, AccY=125, AccZ=56, GyroX=-59, GyroY=-9, GyroZ=-25, Temp0=3380, Temp1=3378, Temp2=3435
+[2025-10-21 14:02:07.882] [NH] Realtime data point: Green=11173028, Red=8708580, IR=8886060, AccX=454, AccY=42, AccZ=183, GyroX=-59, GyroY=-9, GyroZ=-25, Temp0=3380, Temp1=3378, Temp2=3435
+[2025-10-21 14:02:07.883] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:07.001
+Processed 5 standard waveform points
+[2025-10-21 14:02:08.039] [NH] Realtime data point: Green=11173456, Red=8711492, IR=8890490, AccX=457, AccY=45, AccZ=155, GyroX=-38, GyroY=9, GyroZ=15, Temp0=3380, Temp1=3378, Temp2=3435
+[2025-10-21 14:02:08.041] [NH] Realtime data point: Green=11175299, Red=8712963, IR=8891884, AccX=445, AccY=52, AccZ=141, GyroX=-38, GyroY=9, GyroZ=15, Temp0=3380, Temp1=3378, Temp2=3435
+[2025-10-21 14:02:08.043] [NH] Realtime data point: Green=11175119, Red=8710507, IR=8886125, AccX=423, AccY=-2, AccZ=173, GyroX=-12, GyroY=22, GyroZ=62, Temp0=3380, Temp1=3378, Temp2=3435
+[2025-10-21 14:02:08.044] [NH] Realtime data point: Green=11171100, Red=8711364, IR=8884803, AccX=511, AccY=48, AccZ=104, GyroX=-12, GyroY=22, GyroZ=62, Temp0=3380, Temp1=3378, Temp2=3435
+[2025-10-21 14:02:08.046] [NH] Realtime data point: Green=11166758, Red=8711116, IR=8886189, AccX=612, AccY=96, AccZ=29, GyroX=-35, GyroY=-9, GyroZ=0, Temp0=3380, Temp1=3378, Temp2=3435
+[2025-10-21 14:02:08.047] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:07.002
+Processed 5 standard waveform points
+[2025-10-21 14:02:08.251] [NH] Realtime data point: Green=11163466, Red=8710173, IR=8886561, AccX=502, AccY=61, AccZ=161, GyroX=-35, GyroY=-9, GyroZ=0, Temp0=3382, Temp1=3378, Temp2=3433
+[2025-10-21 14:02:08.254] [NH] Realtime data point: Green=11162288, Red=8711680, IR=8891339, AccX=447, AccY=35, AccZ=150, GyroX=-87, GyroY=24, GyroZ=-18, Temp0=3382, Temp1=3378, Temp2=3433
+[2025-10-21 14:02:08.255] [NH] Realtime data point: Green=11163346, Red=8711306, IR=8892158, AccX=449, AccY=40, AccZ=159, GyroX=-87, GyroY=24, GyroZ=-18, Temp0=3382, Temp1=3378, Temp2=3433
+[2025-10-21 14:02:08.257] [NH] Realtime data point: Green=11165061, Red=8708574, IR=8887560, AccX=418, AccY=19, AccZ=166, GyroX=-40, GyroY=9, GyroZ=16, Temp0=3382, Temp1=3378, Temp2=3433
+[2025-10-21 14:02:08.259] [NH] Realtime data point: Green=11164165, Red=8706380, IR=8882572, AccX=450, AccY=34, AccZ=154, GyroX=-40, GyroY=9, GyroZ=16, Temp0=3382, Temp1=3378, Temp2=3433
+[2025-10-21 14:02:08.260] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:07.004
+Processed 5 standard waveform points
+[2025-10-21 14:02:08.463] [NH] Realtime data point: Green=11162297, Red=8707206, IR=8882351, AccX=547, AccY=100, AccZ=92, GyroX=17, GyroY=1, GyroZ=75, Temp0=3382, Temp1=3378, Temp2=3433
+[2025-10-21 14:02:08.465] [NH] Realtime data point: Green=11160674, Red=8705007, IR=8880420, AccX=564, AccY=117, AccZ=86, GyroX=17, GyroY=1, GyroZ=75, Temp0=3382, Temp1=3378, Temp2=3433
+[2025-10-21 14:02:08.467] [NH] Realtime data point: Green=11159882, Red=8702291, IR=8878176, AccX=471, AccY=65, AccZ=152, GyroX=-107, GyroY=12, GyroZ=-66, Temp0=3382, Temp1=3378, Temp2=3433
+[2025-10-21 14:02:08.469] [NH] Realtime data point: Green=11160617, Red=8701242, IR=8877011, AccX=467, AccY=72, AccZ=154, GyroX=-107, GyroY=12, GyroZ=-66, Temp0=3382, Temp1=3378, Temp2=3433
+[2025-10-21 14:02:08.471] [NH] Realtime data point: Green=11161837, Red=8701127, IR=8876686, AccX=426, AccY=39, AccZ=156, GyroX=-39, GyroY=9, GyroZ=10, Temp0=3382, Temp1=3378, Temp2=3433
+[2025-10-21 14:02:08.472] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:07.005
+Processed 5 standard waveform points
+[2025-10-21 14:02:08.655] [NH] Realtime data point: Green=11162518, Red=8703869, IR=8878899, AccX=441, AccY=56, AccZ=141, GyroX=-39, GyroY=9, GyroZ=10, Temp0=3382, Temp1=3378, Temp2=3433
+[2025-10-21 14:02:08.657] [NH] Realtime data point: Green=11162476, Red=8709593, IR=8886369, AccX=485, AccY=57, AccZ=128, GyroX=36, GyroY=12, GyroZ=104, Temp0=3382, Temp1=3378, Temp2=3433
+[2025-10-21 14:02:08.659] [NH] Realtime data point: Green=11163295, Red=8712644, IR=8891518, AccX=544, AccY=93, AccZ=116, GyroX=36, GyroY=12, GyroZ=104, Temp0=3382, Temp1=3378, Temp2=3433
+[2025-10-21 14:02:08.661] [NH] Realtime data point: Green=11163916, Red=8714736, IR=8895579, AccX=493, AccY=47, AccZ=140, GyroX=-57, GyroY=15, GyroZ=-1, Temp0=3382, Temp1=3378, Temp2=3433
+[2025-10-21 14:02:08.662] [NH] Realtime data point: Green=11164932, Red=8715513, IR=8897300, AccX=480, AccY=46, AccZ=149, GyroX=-57, GyroY=15, GyroZ=-1, Temp0=3382, Temp1=3378, Temp2=3433
+[2025-10-21 14:02:08.663] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:07.007
+Processed 5 standard waveform points
+[2025-10-21 14:02:08.848] [NH] Realtime data point: Green=11166272, Red=8713263, IR=8892903, AccX=430, AccY=6, AccZ=158, GyroX=-38, GyroY=14, GyroZ=20, Temp0=3382, Temp1=3378, Temp2=3433
+[2025-10-21 14:02:08.850] [NH] Realtime data point: Green=11166306, Red=8713290, IR=8892749, AccX=490, AccY=35, AccZ=124, GyroX=-38, GyroY=14, GyroZ=20, Temp0=3382, Temp1=3378, Temp2=3433
+[2025-10-21 14:02:08.852] [NH] Realtime data point: Green=11166450, Red=8714912, IR=8896030, AccX=537, AccY=89, AccZ=102, GyroX=-45, GyroY=3, GyroZ=-2, Temp0=3382, Temp1=3378, Temp2=3433
+[2025-10-21 14:02:08.853] [NH] Realtime data point: Green=11167892, Red=8712189, IR=8893618, AccX=522, AccY=82, AccZ=126, GyroX=-45, GyroY=3, GyroZ=-2, Temp0=3382, Temp1=3378, Temp2=3433
+[2025-10-21 14:02:08.855] [NH] Realtime data point: Green=11168900, Red=8711336, IR=8893191, AccX=439, AccY=47, AccZ=194, GyroX=-71, GyroY=11, GyroZ=-19, Temp0=3382, Temp1=3378, Temp2=3433
+[2025-10-21 14:02:08.856] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:08.000
+Processed 5 standard waveform points
+[2025-10-21 14:02:09.056] [NH] Realtime data point: Green=11168235, Red=8710038, IR=8890257, AccX=434, AccY=23, AccZ=173, GyroX=-71, GyroY=11, GyroZ=-19, Temp0=3382, Temp1=3378, Temp2=3433
+[2025-10-21 14:02:09.058] [NH] Realtime data point: Green=11164139, Red=8709210, IR=8886420, AccX=423, AccY=-3, AccZ=167, GyroX=24, GyroY=12, GyroZ=90, Temp0=3382, Temp1=3378, Temp2=3433
+[2025-10-21 14:02:09.059] [NH] Realtime data point: Green=11159754, Red=8716065, IR=8895804, AccX=423, AccY=-3, AccZ=167, GyroX=24, GyroY=12, GyroZ=90, Temp0=3382, Temp1=3378, Temp2=3433
+[2025-10-21 14:02:09.060] [NH] Realtime data point: Green=11158636, Red=8714391, IR=8893895, AccX=544, AccY=71, AccZ=85, GyroX=24, GyroY=12, GyroZ=90, Temp0=3382, Temp1=3378, Temp2=3433
+[2025-10-21 14:02:09.061] [NH] Realtime data point: Green=11157426, Red=8712720, IR=8891983, AccX=548, AccY=69, AccZ=103, GyroX=-115, GyroY=2, GyroZ=-79, Temp0=3382, Temp1=3378, Temp2=3433
+[2025-10-21 14:02:09.061] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:08.002
+Processed 5 standard waveform points
+[2025-10-21 14:02:09.252] [NH] Realtime data point: Green=11157119, Red=8714304, IR=8895324, AccX=434, AccY=4, AccZ=206, GyroX=-115, GyroY=2, GyroZ=-79, Temp0=3382, Temp1=3377, Temp2=3434
+[2025-10-21 14:02:09.254] [NH] Realtime data point: Green=11158279, Red=8714226, IR=8894916, AccX=477, AccY=64, AccZ=149, GyroX=-55, GyroY=9, GyroZ=-9, Temp0=3382, Temp1=3377, Temp2=3434
+[2025-10-21 14:02:09.256] [NH] Realtime data point: Green=11157597, Red=8712005, IR=8889961, AccX=420, AccY=14, AccZ=163, GyroX=-55, GyroY=9, GyroZ=-9, Temp0=3382, Temp1=3377, Temp2=3434
+[2025-10-21 14:02:09.258] [NH] Realtime data point: Green=11155497, Red=8716010, IR=8894524, AccX=420, AccY=-17, AccZ=181, GyroX=12, GyroY=13, GyroZ=86, Temp0=3382, Temp1=3377, Temp2=3434
+[2025-10-21 14:02:09.259] [NH] Realtime data point: Green=11154584, Red=8716236, IR=8895298, AccX=554, AccY=81, AccZ=91, GyroX=12, GyroY=13, GyroZ=86, Temp0=3382, Temp1=3377, Temp2=3434
+[2025-10-21 14:02:09.260] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:08.004
+Processed 5 standard waveform points
+[2025-10-21 14:02:09.441] [NH] Realtime data point: Green=11154277, Red=8712518, IR=8891416, AccX=594, AccY=87, AccZ=61, GyroX=-81, GyroY=-13, GyroZ=-54, Temp0=3382, Temp1=3377, Temp2=3434
+[2025-10-21 14:02:09.443] [NH] Realtime data point: Green=11154346, Red=8708091, IR=8887946, AccX=484, AccY=33, AccZ=156, GyroX=-81, GyroY=-13, GyroZ=-54, Temp0=3382, Temp1=3377, Temp2=3434
+[2025-10-21 14:02:09.445] [NH] Realtime data point: Green=11156708, Red=8705408, IR=8886023, AccX=483, AccY=56, AccZ=149, GyroX=-137, GyroY=3, GyroZ=-108, Temp0=3382, Temp1=3377, Temp2=3434
+[2025-10-21 14:02:09.447] [NH] Realtime data point: Green=11158936, Red=8703059, IR=8881711, AccX=413, AccY=24, AccZ=170, GyroX=-137, GyroY=3, GyroZ=-108, Temp0=3382, Temp1=3377, Temp2=3434
+[2025-10-21 14:02:09.449] [NH] Realtime data point: Green=11159822, Red=8702911, IR=8880301, AccX=421, AccY=40, AccZ=167, GyroX=-20, GyroY=10, GyroZ=33, Temp0=3382, Temp1=3377, Temp2=3434
+[2025-10-21 14:02:09.449] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:08.005
+Processed 5 standard waveform points
+[2025-10-21 14:02:09.677] [NH] Realtime data point: Green=11158840, Red=8706912, IR=8884484, AccX=435, AccY=42, AccZ=155, GyroX=-20, GyroY=10, GyroZ=33, Temp0=3382, Temp1=3377, Temp2=3434
+[2025-10-21 14:02:09.679] [NH] Realtime data point: Green=11159096, Red=8705471, IR=8882944, AccX=560, AccY=117, AccZ=61, GyroX=30, GyroY=-4, GyroZ=89, Temp0=3382, Temp1=3377, Temp2=3434
+[2025-10-21 14:02:09.681] [NH] Realtime data point: Green=11159260, Red=8702881, IR=8879603, AccX=552, AccY=94, AccZ=121, GyroX=30, GyroY=-4, GyroZ=89, Temp0=3382, Temp1=3377, Temp2=3434
+[2025-10-21 14:02:09.683] [NH] Realtime data point: Green=11160225, Red=8702007, IR=8878959, AccX=457, AccY=46, AccZ=172, GyroX=-75, GyroY=3, GyroZ=-26, Temp0=3382, Temp1=3377, Temp2=3434
+[2025-10-21 14:02:09.685] [NH] Realtime data point: Green=11161280, Red=8701361, IR=8877786, AccX=478, AccY=66, AccZ=143, GyroX=-75, GyroY=3, GyroZ=-26, Temp0=3382, Temp1=3377, Temp2=3434
+[2025-10-21 14:02:09.686] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:08.007
+Processed 5 standard waveform points
+[2025-10-21 14:02:09.867] [NH] Realtime data point: Green=11161980, Red=8700341, IR=8875827, AccX=415, AccY=20, AccZ=152, GyroX=-36, GyroY=15, GyroZ=27, Temp0=3382, Temp1=3377, Temp2=3434
+[2025-10-21 14:02:09.869] [NH] Realtime data point: Green=11161512, Red=8704607, IR=8881143, AccX=434, AccY=36, AccZ=141, GyroX=-36, GyroY=15, GyroZ=27, Temp0=3382, Temp1=3377, Temp2=3434
+[2025-10-21 14:02:09.871] [NH] Realtime data point: Green=11161358, Red=8705891, IR=8885521, AccX=488, AccY=68, AccZ=113, GyroX=31, GyroY=12, GyroZ=105, Temp0=3382, Temp1=3377, Temp2=3434
+[2025-10-21 14:02:09.873] [NH] Realtime data point: Green=11161001, Red=8702661, IR=8882076, AccX=625, AccY=146, AccZ=33, GyroX=31, GyroY=12, GyroZ=105, Temp0=3382, Temp1=3377, Temp2=3434
+[2025-10-21 14:02:09.874] [NH] Realtime data point: Green=11157203, Red=8701172, IR=8878937, AccX=403, AccY=-8, AccZ=231, GyroX=-109, GyroY=3, GyroZ=-77, Temp0=3382, Temp1=3377, Temp2=3434
+[2025-10-21 14:02:09.875] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:09.000
+Processed 5 standard waveform points
+[2025-10-21 14:02:10.034] [NH] Realtime data point: Green=11154072, Red=8703605, IR=8881361, AccX=459, AccY=35, AccZ=167, GyroX=-109, GyroY=3, GyroZ=-77, Temp0=3382, Temp1=3377, Temp2=3434
+[2025-10-21 14:02:10.036] [NH] Realtime data point: Green=11152827, Red=8704174, IR=8882320, AccX=491, AccY=71, AccZ=78, GyroX=-12, GyroY=6, GyroZ=41, Temp0=3382, Temp1=3377, Temp2=3434
+[2025-10-21 14:02:10.038] [NH] Realtime data point: Green=11152604, Red=8703885, IR=8881518, AccX=473, AccY=37, AccZ=132, GyroX=-12, GyroY=6, GyroZ=41, Temp0=3382, Temp1=3377, Temp2=3434
+[2025-10-21 14:02:10.040] [NH] Realtime data point: Green=11152058, Red=8705540, IR=8885007, AccX=478, AccY=41, AccZ=142, GyroX=-31, GyroY=13, GyroZ=26, Temp0=3382, Temp1=3377, Temp2=3434
+[2025-10-21 14:02:10.041] [NH] Realtime data point: Green=11153519, Red=8704357, IR=8885067, AccX=559, AccY=131, AccZ=78, GyroX=-31, GyroY=13, GyroZ=26, Temp0=3382, Temp1=3377, Temp2=3434
+[2025-10-21 14:02:10.042] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:09.002
+Processed 5 standard waveform points
+[2025-10-21 14:02:10.248] [NH] Realtime data point: Green=11153945, Red=8702758, IR=8882448, AccX=438, AccY=35, AccZ=184, GyroX=-72, GyroY=15, GyroZ=-26, Temp0=3380, Temp1=3380, Temp2=3437
+[2025-10-21 14:02:10.250] [NH] Realtime data point: Green=11153338, Red=8702179, IR=8880187, AccX=465, AccY=6, AccZ=189, GyroX=-72, GyroY=15, GyroZ=-26, Temp0=3380, Temp1=3380, Temp2=3437
+[2025-10-21 14:02:10.252] [NH] Realtime data point: Green=11151155, Red=8705884, IR=8883216, AccX=455, AccY=25, AccZ=158, GyroX=37, GyroY=30, GyroZ=99, Temp0=3380, Temp1=3380, Temp2=3437
+[2025-10-21 14:02:10.254] [NH] Realtime data point: Green=11150506, Red=8708067, IR=8888229, AccX=505, AccY=62, AccZ=72, GyroX=37, GyroY=30, GyroZ=99, Temp0=3380, Temp1=3380, Temp2=3437
+[2025-10-21 14:02:10.256] [NH] Realtime data point: Green=11151445, Red=8705941, IR=8886270, AccX=539, AccY=114, AccZ=108, GyroX=-115, GyroY=5, GyroZ=-85, Temp0=3380, Temp1=3380, Temp2=3437
+[2025-10-21 14:02:10.257] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:09.004
+Processed 5 standard waveform points
+[2025-10-21 14:02:10.438] [NH] Realtime data point: Green=11152298, Red=8705918, IR=8886267, AccX=419, AccY=23, AccZ=209, GyroX=-115, GyroY=5, GyroZ=-85, Temp0=3380, Temp1=3380, Temp2=3437
+[2025-10-21 14:02:10.441] [NH] Realtime data point: Green=11153801, Red=8705681, IR=8885346, AccX=456, AccY=46, AccZ=181, GyroX=-38, GyroY=5, GyroZ=17, Temp0=3380, Temp1=3380, Temp2=3437
+[2025-10-21 14:02:10.443] [NH] Realtime data point: Green=11154883, Red=8705418, IR=8883990, AccX=428, AccY=20, AccZ=171, GyroX=-38, GyroY=5, GyroZ=17, Temp0=3380, Temp1=3380, Temp2=3437
+[2025-10-21 14:02:10.444] [NH] Realtime data point: Green=11154261, Red=8708933, IR=8886985, AccX=441, AccY=3, AccZ=156, GyroX=16, GyroY=11, GyroZ=89, Temp0=3380, Temp1=3380, Temp2=3437
+[2025-10-21 14:02:10.446] [NH] Realtime data point: Green=11153884, Red=8709736, IR=8886913, AccX=516, AccY=30, AccZ=122, GyroX=16, GyroY=11, GyroZ=89, Temp0=3380, Temp1=3380, Temp2=3437
+[2025-10-21 14:02:10.447] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:09.005
+Processed 5 standard waveform points
+[2025-10-21 14:02:10.628] [NH] Realtime data point: Green=11154577, Red=8704644, IR=8882593, AccX=589, AccY=73, AccZ=68, GyroX=-76, GyroY=-15, GyroZ=-47, Temp0=3380, Temp1=3380, Temp2=3437
+[2025-10-21 14:02:10.630] [NH] Realtime data point: Green=11155361, Red=8701142, IR=8878967, AccX=493, AccY=38, AccZ=191, GyroX=-76, GyroY=-15, GyroZ=-47, Temp0=3380, Temp1=3380, Temp2=3437
+[2025-10-21 14:02:10.632] [NH] Realtime data point: Green=11156110, Red=8700182, IR=8877071, AccX=401, AccY=3, AccZ=202, GyroX=-54, GyroY=13, GyroZ=3, Temp0=3380, Temp1=3380, Temp2=3437
+[2025-10-21 14:02:10.634] [NH] Realtime data point: Green=11156717, Red=8700229, IR=8876328, AccX=434, AccY=14, AccZ=163, GyroX=-54, GyroY=13, GyroZ=3, Temp0=3380, Temp1=3380, Temp2=3437
+[2025-10-21 14:02:10.635] [NH] Realtime data point: Green=11155838, Red=8702662, IR=8877913, AccX=453, AccY=14, AccZ=147, GyroX=21, GyroY=24, GyroZ=101, Temp0=3380, Temp1=3380, Temp2=3437
+[2025-10-21 14:02:10.636] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:09.007
+Processed 5 standard waveform points
+[2025-10-21 14:02:10.837] [NH] Realtime data point: Green=11152578, Red=8701373, IR=8876004, AccX=545, AccY=16, AccZ=103, GyroX=21, GyroY=24, GyroZ=101, Temp0=3380, Temp1=3380, Temp2=3437
+[2025-10-21 14:02:10.838] [NH] Realtime data point: Green=11149440, Red=8696921, IR=8871923, AccX=607, AccY=61, AccZ=91, GyroX=-107, GyroY=-4, GyroZ=-110, Temp0=3380, Temp1=3380, Temp2=3437
+[2025-10-21 14:02:10.840] [NH] Realtime data point: Green=11147137, Red=8696180, IR=8872134, AccX=450, AccY=34, AccZ=206, GyroX=-107, GyroY=-4, GyroZ=-110, Temp0=3380, Temp1=3380, Temp2=3437
+[2025-10-21 14:02:10.841] [NH] Realtime data point: Green=11146437, Red=8696855, IR=8873710, AccX=444, AccY=59, AccZ=153, GyroX=-55, GyroY=12, GyroZ=-11, Temp0=3380, Temp1=3380, Temp2=3437
+[2025-10-21 14:02:10.842] [NH] Realtime data point: Green=11147042, Red=8698150, IR=8875003, AccX=403, AccY=36, AccZ=169, GyroX=-55, GyroY=12, GyroZ=-11, Temp0=3380, Temp1=3380, Temp2=3437
+[2025-10-21 14:02:10.842] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:10.000
+Processed 5 standard waveform points
+[2025-10-21 14:02:11.032] [NH] Realtime data point: Green=11146821, Red=8699859, IR=8875791, AccX=407, AccY=28, AccZ=172, GyroX=-11, GyroY=11, GyroZ=61, Temp0=3380, Temp1=3380, Temp2=3437
+[2025-10-21 14:02:11.034] [NH] Realtime data point: Green=11145891, Red=8706213, IR=8884174, AccX=488, AccY=61, AccZ=141, GyroX=-11, GyroY=11, GyroZ=61, Temp0=3380, Temp1=3380, Temp2=3437
+[2025-10-21 14:02:11.037] [NH] Realtime data point: Green=11145823, Red=8706515, IR=8886024, AccX=612, AccY=104, AccZ=64, GyroX=-64, GyroY=-7, GyroZ=-20, Temp0=3380, Temp1=3380, Temp2=3437
+[2025-10-21 14:02:11.039] [NH] Realtime data point: Green=11145823, Red=8704675, IR=8884248, AccX=468, AccY=21, AccZ=211, GyroX=-64, GyroY=-7, GyroZ=-20, Temp0=3380, Temp1=3380, Temp2=3437
+[2025-10-21 14:02:11.041] [NH] Realtime data point: Green=11146003, Red=8706808, IR=8887809, AccX=444, AccY=25, AccZ=178, GyroX=-50, GyroY=14, GyroZ=13, Temp0=3380, Temp1=3380, Temp2=3437
+[2025-10-21 14:02:11.041] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:10.002
+Processed 5 standard waveform points
+[2025-10-21 14:02:11.247] [NH] Realtime data point: Green=11147094, Red=8710870, IR=8893989, AccX=458, AccY=53, AccZ=141, GyroX=-50, GyroY=14, GyroZ=13, Temp0=3382, Temp1=3378, Temp2=3438
+[2025-10-21 14:02:11.250] [NH] Realtime data point: Green=11149244, Red=8711290, IR=8893556, AccX=422, AccY=7, AccZ=176, GyroX=-23, GyroY=22, GyroZ=47, Temp0=3382, Temp1=3378, Temp2=3438
+[2025-10-21 14:02:11.252] [NH] Realtime data point: Green=11149755, Red=8710634, IR=8891036, AccX=442, AccY=20, AccZ=170, GyroX=-23, GyroY=22, GyroZ=47, Temp0=3382, Temp1=3378, Temp2=3438
+[2025-10-21 14:02:11.254] [NH] Realtime data point: Green=11150431, Red=8710744, IR=8891782, AccX=584, AccY=84, AccZ=89, GyroX=-16, GyroY=-8, GyroZ=33, Temp0=3382, Temp1=3378, Temp2=3438
+[2025-10-21 14:02:11.255] [NH] Realtime data point: Green=11151787, Red=8703830, IR=8883495, AccX=535, AccY=71, AccZ=132, GyroX=-16, GyroY=-8, GyroZ=33, Temp0=3382, Temp1=3378, Temp2=3438
+[2025-10-21 14:02:11.256] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:10.004
+Processed 5 standard waveform points
+[2025-10-21 14:02:11.433] [NH] Realtime data point: Green=11152152, Red=8700389, IR=8878899, AccX=420, AccY=-6, AccZ=215, GyroX=-86, GyroY=21, GyroZ=-30, Temp0=3382, Temp1=3378, Temp2=3438
+[2025-10-21 14:02:11.435] [NH] Realtime data point: Green=11152827, Red=8701133, IR=8880800, AccX=484, AccY=61, AccZ=145, GyroX=-86, GyroY=21, GyroZ=-30, Temp0=3382, Temp1=3378, Temp2=3438
+[2025-10-21 14:02:11.437] [NH] Realtime data point: Green=11153654, Red=8701875, IR=8881696, AccX=447, AccY=35, AccZ=153, GyroX=-42, GyroY=4, GyroZ=2, Temp0=3382, Temp1=3378, Temp2=3438
+[2025-10-21 14:02:11.439] [NH] Realtime data point: Green=11154652, Red=8701635, IR=8880461, AccX=438, AccY=31, AccZ=171, GyroX=-42, GyroY=4, GyroZ=2, Temp0=3382, Temp1=3378, Temp2=3438
+[2025-10-21 14:02:11.441] [NH] Realtime data point: Green=11155079, Red=8704179, IR=8883343, AccX=496, AccY=58, AccZ=146, GyroX=4, GyroY=-1, GyroZ=61, Temp0=3382, Temp1=3378, Temp2=3438
+[2025-10-21 14:02:11.442] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:10.005
+Processed 5 standard waveform points
+[2025-10-21 14:02:11.626] [NH] Realtime data point: Green=11154345, Red=8703869, IR=8883187, AccX=522, AccY=75, AccZ=128, GyroX=4, GyroY=-1, GyroZ=61, Temp0=3382, Temp1=3378, Temp2=3438
+[2025-10-21 14:02:11.628] [NH] Realtime data point: Green=11150907, Red=8702349, IR=8880538, AccX=465, AccY=30, AccZ=180, GyroX=-64, GyroY=6, GyroZ=-20, Temp0=3382, Temp1=3378, Temp2=3438
+[2025-10-21 14:02:11.630] [NH] Realtime data point: Green=11147682, Red=8701593, IR=8879094, AccX=471, AccY=41, AccZ=146, GyroX=-64, GyroY=6, GyroZ=-20, Temp0=3382, Temp1=3378, Temp2=3438
+[2025-10-21 14:02:11.632] [NH] Realtime data point: Green=11145608, Red=8700987, IR=8877530, AccX=448, AccY=24, AccZ=153, GyroX=-33, GyroY=7, GyroZ=18, Temp0=3382, Temp1=3378, Temp2=3438
+[2025-10-21 14:02:11.634] [NH] Realtime data point: Green=11144364, Red=8701217, IR=8876832, AccX=452, AccY=22, AccZ=165, GyroX=-33, GyroY=7, GyroZ=18, Temp0=3382, Temp1=3378, Temp2=3438
+[2025-10-21 14:02:11.635] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:10.007
+Processed 5 standard waveform points
+[2025-10-21 14:02:11.838] [NH] Realtime data point: Green=11142709, Red=8701261, IR=8877047, AccX=531, AccY=59, AccZ=94, GyroX=-4, GyroY=0, GyroZ=47, Temp0=3382, Temp1=3378, Temp2=3438
+[2025-10-21 14:02:11.841] [NH] Realtime data point: Green=11143427, Red=8696849, IR=8873715, AccX=549, AccY=104, AccZ=126, GyroX=-4, GyroY=0, GyroZ=47, Temp0=3382, Temp1=3378, Temp2=3438
+[2025-10-21 14:02:11.842] [NH] Realtime data point: Green=11143118, Red=8694553, IR=8871833, AccX=441, AccY=23, AccZ=180, GyroX=-86, GyroY=1, GyroZ=-47, Temp0=3382, Temp1=3378, Temp2=3438
+[2025-10-21 14:02:11.844] [NH] Realtime data point: Green=11143349, Red=8694527, IR=8873082, AccX=498, AccY=102, AccZ=140, GyroX=-86, GyroY=1, GyroZ=-47, Temp0=3382, Temp1=3378, Temp2=3438
+[2025-10-21 14:02:11.846] [NH] Realtime data point: Green=11144039, Red=8694473, IR=8872869, AccX=411, AccY=36, AccZ=171, GyroX=-54, GyroY=6, GyroZ=-6, Temp0=3382, Temp1=3378, Temp2=3438
+[2025-10-21 14:02:11.847] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:11.000
+Processed 5 standard waveform points
+[2025-10-21 14:02:12.028] [NH] Realtime data point: Green=11145242, Red=8693980, IR=8871581, AccX=428, AccY=44, AccZ=166, GyroX=-54, GyroY=6, GyroZ=-6, Temp0=3382, Temp1=3378, Temp2=3438
+[2025-10-21 14:02:12.030] [NH] Realtime data point: Green=11144952, Red=8698486, IR=8875290, AccX=462, AccY=65, AccZ=151, GyroX=53, GyroY=6, GyroZ=122, Temp0=3382, Temp1=3378, Temp2=3438
+[2025-10-21 14:02:12.032] [NH] Realtime data point: Green=11144328, Red=8705166, IR=8882659, AccX=524, AccY=62, AccZ=106, GyroX=53, GyroY=6, GyroZ=122, Temp0=3382, Temp1=3378, Temp2=3438
+[2025-10-21 14:02:12.034] [NH] Realtime data point: Green=11145371, Red=8706106, IR=8883546, AccX=553, AccY=74, AccZ=108, GyroX=-61, GyroY=-4, GyroZ=-26, Temp0=3382, Temp1=3378, Temp2=3438
+[2025-10-21 14:02:12.036] [NH] Realtime data point: Green=11145738, Red=8705597, IR=8882867, AccX=468, AccY=10, AccZ=161, GyroX=-61, GyroY=-4, GyroZ=-26, Temp0=3382, Temp1=3378, Temp2=3438
+[2025-10-21 14:02:12.037] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:11.002
+Processed 5 standard waveform points
+[2025-10-21 14:02:12.278] [NH] Realtime data point: Green=11146139, Red=8704279, IR=8882275, AccX=540, AccY=70, AccZ=89, GyroX=-81, GyroY=-1, GyroZ=-41, Temp0=3382, Temp1=3379, Temp2=3438
+[2025-10-21 14:02:12.281] [NH] Realtime data point: Green=11147632, Red=8700749, IR=8878872, AccX=426, AccY=7, AccZ=185, GyroX=-81, GyroY=-1, GyroZ=-41, Temp0=3382, Temp1=3379, Temp2=3438
+[2025-10-21 14:02:12.283] [NH] Realtime data point: Green=11148357, Red=8699054, IR=8876156, AccX=441, AccY=33, AccZ=168, GyroX=-29, GyroY=7, GyroZ=29, Temp0=3382, Temp1=3379, Temp2=3438
+[2025-10-21 14:02:12.285] [NH] Realtime data point: Green=11149261, Red=8700458, IR=8877620, AccX=461, AccY=60, AccZ=141, GyroX=-29, GyroY=7, GyroZ=29, Temp0=3382, Temp1=3379, Temp2=3438
+[2025-10-21 14:02:12.287] [NH] Realtime data point: Green=11149697, Red=8701354, IR=8878258, AccX=476, AccY=54, AccZ=139, GyroX=-9, GyroY=9, GyroZ=50, Temp0=3382, Temp1=3379, Temp2=3438
+[2025-10-21 14:02:12.287] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:11.004
+Processed 5 standard waveform points
+[2025-10-21 14:02:12.456] [NH] Realtime data point: Green=11149313, Red=8700879, IR=8877308, AccX=512, AccY=74, AccZ=107, GyroX=-9, GyroY=9, GyroZ=50, Temp0=3382, Temp1=3379, Temp2=3438
+[2025-10-21 14:02:12.458] [NH] Realtime data point: Green=11149117, Red=8697578, IR=8873914, AccX=575, AccY=105, AccZ=77, GyroX=-120, GyroY=-18, GyroZ=-95, Temp0=3382, Temp1=3379, Temp2=3438
+[2025-10-21 14:02:12.461] [NH] Realtime data point: Green=11146071, Red=8694802, IR=8870687, AccX=415, AccY=5, AccZ=195, GyroX=-120, GyroY=-18, GyroZ=-95, Temp0=3382, Temp1=3379, Temp2=3438
+[2025-10-21 14:02:12.462] [NH] Realtime data point: Green=11141669, Red=8695208, IR=8870895, AccX=479, AccY=57, AccZ=144, GyroX=-29, GyroY=6, GyroZ=22, Temp0=3382, Temp1=3379, Temp2=3438
+[2025-10-21 14:02:12.464] [NH] Realtime data point: Green=11139782, Red=8697506, IR=8873305, AccX=436, AccY=54, AccZ=139, GyroX=-29, GyroY=6, GyroZ=22, Temp0=3382, Temp1=3379, Temp2=3438
+[2025-10-21 14:02:12.465] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:11.005
+Processed 5 standard waveform points
+[2025-10-21 14:02:12.644] [NH] Realtime data point: Green=11138785, Red=8700210, IR=8875463, AccX=449, AccY=37, AccZ=153, GyroX=14, GyroY=18, GyroZ=91, Temp0=3382, Temp1=3379, Temp2=3438
+[2025-10-21 14:02:12.646] [NH] Realtime data point: Green=11137573, Red=8703308, IR=8879173, AccX=535, AccY=75, AccZ=73, GyroX=14, GyroY=18, GyroZ=91, Temp0=3382, Temp1=3379, Temp2=3438
+[2025-10-21 14:02:12.648] [NH] Realtime data point: Green=11137308, Red=8702724, IR=8878967, AccX=523, AccY=68, AccZ=126, GyroX=-79, GyroY=-3, GyroZ=-47, Temp0=3382, Temp1=3379, Temp2=3438
+[2025-10-21 14:02:12.650] [NH] Realtime data point: Green=11137214, Red=8700930, IR=8876988, AccX=523, AccY=68, AccZ=126, GyroX=-79, GyroY=-3, GyroZ=-47, Temp0=3382, Temp1=3379, Temp2=3438
+[2025-10-21 14:02:12.652] [NH] Realtime data point: Green=11136883, Red=8700589, IR=8876624, AccX=475, AccY=27, AccZ=170, GyroX=-79, GyroY=-3, GyroZ=-47, Temp0=3382, Temp1=3379, Temp2=3438
+[2025-10-21 14:02:12.653] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:11.007
+Processed 5 standard waveform points
+[2025-10-21 14:02:12.837] [NH] Realtime data point: Green=11136292, Red=8700561, IR=8876457, AccX=464, AccY=34, AccZ=137, GyroX=-49, GyroY=6, GyroZ=1, Temp0=3382, Temp1=3379, Temp2=3438
+[2025-10-21 14:02:12.839] [NH] Realtime data point: Green=11136301, Red=8700478, IR=8876081, AccX=452, AccY=36, AccZ=132, GyroX=-49, GyroY=6, GyroZ=1, Temp0=3382, Temp1=3379, Temp2=3438
+[2025-10-21 14:02:12.841] [NH] Realtime data point: Green=11136266, Red=8701170, IR=8877212, AccX=470, AccY=54, AccZ=127, GyroX=-23, GyroY=9, GyroZ=39, Temp0=3382, Temp1=3379, Temp2=3438
+[2025-10-21 14:02:12.843] [NH] Realtime data point: Green=11137147, Red=8696934, IR=8875071, AccX=529, AccY=84, AccZ=89, GyroX=-23, GyroY=9, GyroZ=39, Temp0=3382, Temp1=3379, Temp2=3438
+[2025-10-21 14:02:12.845] [NH] Realtime data point: Green=11140268, Red=8690708, IR=8870034, AccX=567, AccY=123, AccZ=111, GyroX=-173, GyroY=-14, GyroZ=-166, Temp0=3382, Temp1=3379, Temp2=3438
+[2025-10-21 14:02:12.846] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:12.000
+Processed 5 standard waveform points
+[2025-10-21 14:02:13.049] [NH] Realtime data point: Green=11142964, Red=8690553, IR=8870490, AccX=415, AccY=39, AccZ=189, GyroX=-173, GyroY=-14, GyroZ=-166, Temp0=3382, Temp1=3379, Temp2=3438
+[2025-10-21 14:02:13.051] [NH] Realtime data point: Green=11144527, Red=8693616, IR=8874360, AccX=464, AccY=70, AccZ=151, GyroX=-35, GyroY=12, GyroZ=20, Temp0=3382, Temp1=3379, Temp2=3438
+[2025-10-21 14:02:13.053] [NH] Realtime data point: Green=11145592, Red=8698280, IR=8878673, AccX=426, AccY=64, AccZ=136, GyroX=-35, GyroY=12, GyroZ=20, Temp0=3382, Temp1=3379, Temp2=3438
+[2025-10-21 14:02:13.055] [NH] Realtime data point: Green=11145898, Red=8701292, IR=8879655, AccX=474, AccY=74, AccZ=119, GyroX=28, GyroY=7, GyroZ=94, Temp0=3382, Temp1=3379, Temp2=3438
+[2025-10-21 14:02:13.057] [NH] Realtime data point: Green=11146794, Red=8702613, IR=8880787, AccX=524, AccY=84, AccZ=110, GyroX=28, GyroY=7, GyroZ=94, Temp0=3382, Temp1=3379, Temp2=3438
+[2025-10-21 14:02:13.058] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:12.002
+Processed 5 standard waveform points
+[2025-10-21 14:02:13.239] [NH] Realtime data point: Green=11147777, Red=8703380, IR=8881764, AccX=511, AccY=63, AccZ=133, GyroX=-40, GyroY=4, GyroZ=5, Temp0=3382, Temp1=3381, Temp2=3439
+[2025-10-21 14:02:13.242] [NH] Realtime data point: Green=11149396, Red=8703550, IR=8882525, AccX=496, AccY=62, AccZ=132, GyroX=-40, GyroY=4, GyroZ=5, Temp0=3382, Temp1=3381, Temp2=3439
+[2025-10-21 14:02:13.244] [NH] Realtime data point: Green=11151034, Red=8704047, IR=8883514, AccX=462, AccY=43, AccZ=128, GyroX=-58, GyroY=11, GyroZ=-10, Temp0=3382, Temp1=3381, Temp2=3439
+[2025-10-21 14:02:13.246] [NH] Realtime data point: Green=11152400, Red=8704019, IR=8884017, AccX=466, AccY=39, AccZ=131, GyroX=-58, GyroY=11, GyroZ=-10, Temp0=3382, Temp1=3381, Temp2=3439
+[2025-10-21 14:02:13.248] [NH] Realtime data point: Green=11149704, Red=8703112, IR=8883310, AccX=484, AccY=58, AccZ=115, GyroX=-51, GyroY=7, GyroZ=-8, Temp0=3382, Temp1=3381, Temp2=3439
+[2025-10-21 14:02:13.248] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:12.004
+Processed 5 standard waveform points
+[2025-10-21 14:02:13.455] [NH] Realtime data point: Green=11146010, Red=8704188, IR=8885468, AccX=505, AccY=83, AccZ=144, GyroX=-51, GyroY=7, GyroZ=-8, Temp0=3382, Temp1=3381, Temp2=3439
+[2025-10-21 14:02:13.458] [NH] Realtime data point: Green=11144551, Red=8706368, IR=8890768, AccX=486, AccY=82, AccZ=126, GyroX=-61, GyroY=14, GyroZ=-6, Temp0=3382, Temp1=3381, Temp2=3439
+[2025-10-21 14:02:13.460] [NH] Realtime data point: Green=11145977, Red=8707448, IR=8893787, AccX=483, AccY=95, AccZ=135, GyroX=-61, GyroY=14, GyroZ=-6, Temp0=3382, Temp1=3381, Temp2=3439
+[2025-10-21 14:02:13.462] [NH] Realtime data point: Green=11148202, Red=8708724, IR=8896380, AccX=438, AccY=55, AccZ=158, GyroX=-58, GyroY=8, GyroZ=-3, Temp0=3382, Temp1=3381, Temp2=3439
+[2025-10-21 14:02:13.464] [NH] Realtime data point: Green=11150002, Red=8711356, IR=8901250, AccX=463, AccY=78, AccZ=141, GyroX=-58, GyroY=8, GyroZ=-3, Temp0=3382, Temp1=3381, Temp2=3439
+[2025-10-21 14:02:13.465] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:12.005
+Processed 5 standard waveform points
+[2025-10-21 14:02:13.619] [NH] Realtime data point: Green=11152323, Red=8712401, IR=8903212, AccX=466, AccY=82, AccZ=143, GyroX=-53, GyroY=18, GyroZ=8, Temp0=3382, Temp1=3381, Temp2=3439
+[2025-10-21 14:02:13.621] [NH] Realtime data point: Green=11156034, Red=8710955, IR=8898706, AccX=452, AccY=65, AccZ=166, GyroX=-53, GyroY=18, GyroZ=8, Temp0=3382, Temp1=3381, Temp2=3439
+[2025-10-21 14:02:13.624] [NH] Realtime data point: Green=11155813, Red=8710717, IR=8895238, AccX=437, AccY=23, AccZ=185, GyroX=26, GyroY=-9, GyroZ=97, Temp0=3382, Temp1=3381, Temp2=3439
+[2025-10-21 14:02:13.626] [NH] Realtime data point: Green=11155379, Red=8712603, IR=8897989, AccX=558, AccY=108, AccZ=91, GyroX=26, GyroY=-9, GyroZ=97, Temp0=3382, Temp1=3381, Temp2=3439
+[2025-10-21 14:02:13.628] [NH] Realtime data point: Green=11156196, Red=8709673, IR=8894914, AccX=534, AccY=74, AccZ=95, GyroX=-88, GyroY=6, GyroZ=-43, Temp0=3382, Temp1=3381, Temp2=3439
+[2025-10-21 14:02:13.629] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:12.007
+Processed 5 standard waveform points
+[2025-10-21 14:02:13.835] [NH] Realtime data point: Green=11157296, Red=8708767, IR=8894163, AccX=476, AccY=47, AccZ=174, GyroX=-88, GyroY=6, GyroZ=-43, Temp0=3382, Temp1=3381, Temp2=3439
+[2025-10-21 14:02:13.837] [NH] Realtime data point: Green=11158765, Red=8708860, IR=8894110, AccX=457, AccY=38, AccZ=156, GyroX=-39, GyroY=10, GyroZ=15, Temp0=3382, Temp1=3381, Temp2=3439
+[2025-10-21 14:02:13.839] [NH] Realtime data point: Green=11160752, Red=8707796, IR=8892143, AccX=463, AccY=69, AccZ=133, GyroX=-39, GyroY=10, GyroZ=15, Temp0=3382, Temp1=3381, Temp2=3439
+[2025-10-21 14:02:13.841] [NH] Realtime data point: Green=11161588, Red=8705591, IR=8887150, AccX=433, AccY=30, AccZ=160, GyroX=-16, GyroY=2, GyroZ=36, Temp0=3382, Temp1=3381, Temp2=3439
+[2025-10-21 14:02:13.843] [NH] Realtime data point: Green=11161230, Red=8708843, IR=8889263, AccX=474, AccY=55, AccZ=135, GyroX=-16, GyroY=2, GyroZ=36, Temp0=3382, Temp1=3381, Temp2=3439
+[2025-10-21 14:02:13.844] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:13.000
+Processed 5 standard waveform points
+[2025-10-21 14:02:14.083] [NH] Realtime data point: Green=11160820, Red=8709198, IR=8889568, AccX=537, AccY=64, AccZ=85, GyroX=7, GyroY=12, GyroZ=70, Temp0=3382, Temp1=3381, Temp2=3439
+[2025-10-21 14:02:14.085] [NH] Realtime data point: Green=11161103, Red=8705962, IR=8886703, AccX=561, AccY=78, AccZ=103, GyroX=7, GyroY=12, GyroZ=70, Temp0=3382, Temp1=3381, Temp2=3439
+[2025-10-21 14:02:14.087] [NH] Realtime data point: Green=11161411, Red=8704362, IR=8885405, AccX=424, AccY=8, AccZ=185, GyroX=-84, GyroY=7, GyroZ=-45, Temp0=3382, Temp1=3381, Temp2=3439
+[2025-10-21 14:02:14.089] [NH] Realtime data point: Green=11162391, Red=8702547, IR=8882843, AccX=487, AccY=56, AccZ=132, GyroX=-84, GyroY=7, GyroZ=-45, Temp0=3382, Temp1=3381, Temp2=3439
+[2025-10-21 14:02:14.091] [NH] Realtime data point: Green=11163355, Red=8701539, IR=8880927, AccX=446, AccY=56, AccZ=130, GyroX=-50, GyroY=0, GyroZ=-3, Temp0=3382, Temp1=3381, Temp2=3439
+[2025-10-21 14:02:14.092] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:13.002
+Processed 5 standard waveform points
+[2025-10-21 14:02:14.243] [NH] Realtime data point: Green=11162842, Red=8703225, IR=8881690, AccX=464, AccY=57, AccZ=141, GyroX=-50, GyroY=0, GyroZ=-3, Temp0=3383, Temp1=3381, Temp2=3439
+[2025-10-21 14:02:14.246] [NH] Realtime data point: Green=11159140, Red=8707430, IR=8884197, AccX=456, AccY=41, AccZ=145, GyroX=30, GyroY=15, GyroZ=99, Temp0=3383, Temp1=3381, Temp2=3439
+[2025-10-21 14:02:14.248] [NH] Realtime data point: Green=11155549, Red=8708529, IR=8883657, AccX=536, AccY=48, AccZ=88, GyroX=30, GyroY=15, GyroZ=99, Temp0=3383, Temp1=3381, Temp2=3439
+[2025-10-21 14:02:14.250] [NH] Realtime data point: Green=11153835, Red=8707467, IR=8882110, AccX=515, AccY=39, AccZ=120, GyroX=-55, GyroY=3, GyroZ=-16, Temp0=3383, Temp1=3381, Temp2=3439
+[2025-10-21 14:02:14.252] [NH] Realtime data point: Green=11152988, Red=8705754, IR=8880048, AccX=488, AccY=10, AccZ=126, GyroX=-55, GyroY=3, GyroZ=-16, Temp0=3383, Temp1=3381, Temp2=3439
+[2025-10-21 14:02:14.253] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:13.004
+Processed 5 standard waveform points
+[2025-10-21 14:02:14.428] [NH] Realtime data point: Green=11152638, Red=8699821, IR=8874280, AccX=529, AccY=40, AccZ=96, GyroX=-117, GyroY=-6, GyroZ=-93, Temp0=3383, Temp1=3381, Temp2=3439
+[2025-10-21 14:02:14.430] [NH] Realtime data point: Green=11152502, Red=8696796, IR=8872042, AccX=416, AccY=6, AccZ=171, GyroX=-117, GyroY=-6, GyroZ=-93, Temp0=3383, Temp1=3381, Temp2=3439
+[2025-10-21 14:02:14.432] [NH] Realtime data point: Green=11151648, Red=8696196, IR=8871445, AccX=460, AccY=40, AccZ=145, GyroX=-37, GyroY=20, GyroZ=27, Temp0=3383, Temp1=3381, Temp2=3439
+[2025-10-21 14:02:14.434] [NH] Realtime data point: Green=11149841, Red=8698502, IR=8873976, AccX=462, AccY=51, AccZ=134, GyroX=-37, GyroY=20, GyroZ=27, Temp0=3383, Temp1=3381, Temp2=3439
+[2025-10-21 14:02:14.436] [NH] Realtime data point: Green=11147638, Red=8701059, IR=8877349, AccX=494, AccY=49, AccZ=111, GyroX=2, GyroY=16, GyroZ=69, Temp0=3383, Temp1=3381, Temp2=3439
+[2025-10-21 14:02:14.437] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:13.005
+Processed 5 standard waveform points
+[2025-10-21 14:02:14.651] [NH] Realtime data point: Green=11146839, Red=8700852, IR=8878076, AccX=554, AccY=93, AccZ=89, GyroX=2, GyroY=16, GyroZ=69, Temp0=3383, Temp1=3381, Temp2=3439
+[2025-10-21 14:02:14.653] [NH] Realtime data point: Green=11147888, Red=8699163, IR=8877736, AccX=509, AccY=58, AccZ=135, GyroX=-117, GyroY=-5, GyroZ=-90, Temp0=3383, Temp1=3381, Temp2=3439
+[2025-10-21 14:02:14.655] [NH] Realtime data point: Green=11149542, Red=8699181, IR=8878510, AccX=425, AccY=13, AccZ=177, GyroX=-117, GyroY=-5, GyroZ=-90, Temp0=3383, Temp1=3381, Temp2=3439
+[2025-10-21 14:02:14.657] [NH] Realtime data point: Green=11151121, Red=8700495, IR=8879782, AccX=445, AccY=38, AccZ=141, GyroX=-23, GyroY=14, GyroZ=34, Temp0=3383, Temp1=3381, Temp2=3439
+[2025-10-21 14:02:14.659] [NH] Realtime data point: Green=11152460, Red=8705165, IR=8884738, AccX=450, AccY=50, AccZ=142, GyroX=-23, GyroY=14, GyroZ=34, Temp0=3383, Temp1=3381, Temp2=3439
+[2025-10-21 14:02:14.660] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:13.007
+Processed 5 standard waveform points
+[2025-10-21 14:02:14.832] [NH] Realtime data point: Green=11153663, Red=8708309, IR=8888601, AccX=515, AccY=64, AccZ=80, GyroX=8, GyroY=5, GyroZ=71, Temp0=3383, Temp1=3381, Temp2=3439
+[2025-10-21 14:02:14.834] [NH] Realtime data point: Green=11154652, Red=8706217, IR=8886207, AccX=542, AccY=82, AccZ=104, GyroX=8, GyroY=5, GyroZ=71, Temp0=3383, Temp1=3381, Temp2=3439
+[2025-10-21 14:02:14.836] [NH] Realtime data point: Green=11155413, Red=8703914, IR=8883727, AccX=473, AccY=35, AccZ=146, GyroX=-74, GyroY=3, GyroZ=-30, Temp0=3383, Temp1=3381, Temp2=3439
+[2025-10-21 14:02:14.838] [NH] Realtime data point: Green=11156520, Red=8702937, IR=8882262, AccX=457, AccY=39, AccZ=143, GyroX=-74, GyroY=3, GyroZ=-30, Temp0=3383, Temp1=3381, Temp2=3439
+[2025-10-21 14:02:14.840] [NH] Realtime data point: Green=11157793, Red=8702733, IR=8881526, AccX=452, AccY=36, AccZ=123, GyroX=-30, GyroY=9, GyroZ=25, Temp0=3383, Temp1=3381, Temp2=3439
+[2025-10-21 14:02:14.841] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:14.000
+Processed 5 standard waveform points
+[2025-10-21 14:02:15.021] [NH] Realtime data point: Green=11158406, Red=8703165, IR=8881584, AccX=455, AccY=31, AccZ=146, GyroX=-30, GyroY=9, GyroZ=25, Temp0=3383, Temp1=3381, Temp2=3439
+[2025-10-21 14:02:15.023] [NH] Realtime data point: Green=11155232, Red=8704403, IR=8882281, AccX=507, AccY=54, AccZ=103, GyroX=15, GyroY=9, GyroZ=78, Temp0=3383, Temp1=3381, Temp2=3439
+[2025-10-21 14:02:15.025] [NH] Realtime data point: Green=11150251, Red=8700645, IR=8877251, AccX=581, AccY=102, AccZ=65, GyroX=15, GyroY=9, GyroZ=78, Temp0=3383, Temp1=3381, Temp2=3439
+[2025-10-21 14:02:15.027] [NH] Realtime data point: Green=11146121, Red=8695830, IR=8871542, AccX=441, AccY=30, AccZ=176, GyroX=-99, GyroY=7, GyroZ=-61, Temp0=3383, Temp1=3381, Temp2=3439
+[2025-10-21 14:02:15.029] [NH] Realtime data point: Green=11144023, Red=8696211, IR=8872546, AccX=493, AccY=59, AccZ=121, GyroX=-99, GyroY=7, GyroZ=-61, Temp0=3383, Temp1=3381, Temp2=3439
+[2025-10-21 14:02:15.030] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:14.002
+Processed 5 standard waveform points
+[2025-10-21 14:02:15.238] [NH] Realtime data point: Green=11143800, Red=8695033, IR=8871864, AccX=458, AccY=50, AccZ=134, GyroX=-68, GyroY=0, GyroZ=-33, Temp0=3384, Temp1=3381, Temp2=3438
+[2025-10-21 14:02:15.241] [NH] Realtime data point: Green=11143955, Red=8693665, IR=8869560, AccX=446, AccY=47, AccZ=146, GyroX=-68, GyroY=0, GyroZ=-33, Temp0=3384, Temp1=3381, Temp2=3438
+[2025-10-21 14:02:15.243] [NH] Realtime data point: Green=11143502, Red=8692972, IR=8867571, AccX=470, AccY=56, AccZ=138, GyroX=-4, GyroY=13, GyroZ=53, Temp0=3384, Temp1=3381, Temp2=3438
+[2025-10-21 14:02:15.245] [NH] Realtime data point: Green=11141480, Red=8694895, IR=8869007, AccX=525, AccY=91, AccZ=83, GyroX=-4, GyroY=13, GyroZ=53, Temp0=3384, Temp1=3381, Temp2=3438
+[2025-10-21 14:02:15.247] [NH] Realtime data point: Green=11139944, Red=8695739, IR=8870970, AccX=504, AccY=85, AccZ=116, GyroX=-79, GyroY=10, GyroZ=-36, Temp0=3384, Temp1=3381, Temp2=3438
+[2025-10-21 14:02:15.248] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:14.004
+Processed 5 standard waveform points
+[2025-10-21 14:02:15.428] [NH] Realtime data point: Green=11139441, Red=8695586, IR=8871541, AccX=464, AccY=42, AccZ=153, GyroX=-79, GyroY=10, GyroZ=-36, Temp0=3384, Temp1=3381, Temp2=3438
+[2025-10-21 14:02:15.431] [NH] Realtime data point: Green=11139391, Red=8695009, IR=8870801, AccX=476, AccY=51, AccZ=126, GyroX=-39, GyroY=7, GyroZ=8, Temp0=3384, Temp1=3381, Temp2=3438
+[2025-10-21 14:02:15.433] [NH] Realtime data point: Green=11140088, Red=8694238, IR=8869304, AccX=458, AccY=44, AccZ=136, GyroX=-39, GyroY=7, GyroZ=8, Temp0=3384, Temp1=3381, Temp2=3438
+[2025-10-21 14:02:15.435] [NH] Realtime data point: Green=11140201, Red=8693767, IR=8867891, AccX=459, AccY=40, AccZ=143, GyroX=-8, GyroY=14, GyroZ=53, Temp0=3384, Temp1=3381, Temp2=3438
+[2025-10-21 14:02:15.437] [NH] Realtime data point: Green=11139271, Red=8695027, IR=8869178, AccX=542, AccY=99, AccZ=63, GyroX=-8, GyroY=14, GyroZ=53, Temp0=3384, Temp1=3381, Temp2=3438
+[2025-10-21 14:02:15.438] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:14.005
+Processed 5 standard waveform points
+[2025-10-21 14:02:15.617] [NH] Realtime data point: Green=11139816, Red=8693271, IR=8868350, AccX=543, AccY=100, AccZ=109, GyroX=-117, GyroY=0, GyroZ=-89, Temp0=3384, Temp1=3381, Temp2=3438
+[2025-10-21 14:02:15.619] [NH] Realtime data point: Green=11140994, Red=8690056, IR=8865852, AccX=428, AccY=29, AccZ=171, GyroX=-117, GyroY=0, GyroZ=-89, Temp0=3384, Temp1=3381, Temp2=3438
+[2025-10-21 14:02:15.621] [NH] Realtime data point: Green=11141676, Red=8688495, IR=8864226, AccX=469, AccY=54, AccZ=139, GyroX=-43, GyroY=12, GyroZ=7, Temp0=3384, Temp1=3381, Temp2=3438
+[2025-10-21 14:02:15.624] [NH] Realtime data point: Green=11142716, Red=8688908, IR=8864523, AccX=438, AccY=45, AccZ=137, GyroX=-43, GyroY=12, GyroZ=7, Temp0=3384, Temp1=3381, Temp2=3438
+[2025-10-21 14:02:15.626] [NH] Realtime data point: Green=11143076, Red=8691082, IR=8866062, AccX=450, AccY=47, AccZ=151, GyroX=24, GyroY=16, GyroZ=96, Temp0=3384, Temp1=3381, Temp2=3438
+[2025-10-21 14:02:15.626] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:14.007
+Processed 5 standard waveform points
+[2025-10-21 14:02:15.840] [NH] Realtime data point: Green=11142299, Red=8696738, IR=8871122, AccX=534, AccY=79, AccZ=78, GyroX=24, GyroY=16, GyroZ=96, Temp0=3384, Temp1=3381, Temp2=3438
+[2025-10-21 14:02:15.842] [NH] Realtime data point: Green=11142803, Red=8698072, IR=8873871, AccX=571, AccY=109, AccZ=94, GyroX=-91, GyroY=0, GyroZ=-60, Temp0=3384, Temp1=3381, Temp2=3438
+[2025-10-21 14:02:15.844] [NH] Realtime data point: Green=11143664, Red=8697750, IR=8874700, AccX=454, AccY=13, AccZ=180, GyroX=-91, GyroY=0, GyroZ=-60, Temp0=3384, Temp1=3381, Temp2=3438
+[2025-10-21 14:02:15.846] [NH] Realtime data point: Green=11141413, Red=8697448, IR=8874075, AccX=455, AccY=27, AccZ=145, GyroX=-45, GyroY=12, GyroZ=10, Temp0=3384, Temp1=3381, Temp2=3438
+[2025-10-21 14:02:15.848] [NH] Realtime data point: Green=11137231, Red=8697931, IR=8873855, AccX=462, AccY=48, AccZ=120, GyroX=-45, GyroY=12, GyroZ=10, Temp0=3384, Temp1=3381, Temp2=3438
+[2025-10-21 14:02:15.849] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:15.000
+Processed 5 standard waveform points
+[2025-10-21 14:02:16.024] [NH] Realtime data point: Green=11134672, Red=8698941, IR=8874571, AccX=450, AccY=27, AccZ=154, GyroX=-11, GyroY=9, GyroZ=49, Temp0=3384, Temp1=3381, Temp2=3438
+[2025-10-21 14:02:16.032] [NH] Realtime data point: Green=11133128, Red=8700192, IR=8876028, AccX=550, AccY=87, AccZ=68, GyroX=-11, GyroY=9, GyroZ=49, Temp0=3384, Temp1=3381, Temp2=3438
+[2025-10-21 14:02:16.036] [NH] Realtime data point: Green=11132829, Red=8701026, IR=8878318, AccX=531, AccY=73, AccZ=130, GyroX=-103, GyroY=5, GyroZ=-70, Temp0=3384, Temp1=3381, Temp2=3438
+[2025-10-21 14:02:16.039] [NH] Realtime data point: Green=11133136, Red=8700119, IR=8878179, AccX=426, AccY=16, AccZ=173, GyroX=-103, GyroY=5, GyroZ=-70, Temp0=3384, Temp1=3381, Temp2=3438
+[2025-10-21 14:02:16.041] [NH] Realtime data point: Green=11133546, Red=8700454, IR=8878989, AccX=476, AccY=50, AccZ=124, GyroX=-46, GyroY=13, GyroZ=10, Temp0=3384, Temp1=3381, Temp2=3438
+[2025-10-21 14:02:16.042] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:15.002
+Processed 5 standard waveform points
+[2025-10-21 14:02:16.235] [NH] Realtime data point: Green=11133991, Red=8701605, IR=8881223, AccX=459, AccY=36, AccZ=148, GyroX=-46, GyroY=13, GyroZ=10, Temp0=3383, Temp1=3385, Temp2=3438
+[2025-10-21 14:02:16.237] [NH] Realtime data point: Green=11134084, Red=8700664, IR=8879473, AccX=453, AccY=32, AccZ=158, GyroX=-24, GyroY=6, GyroZ=37, Temp0=3383, Temp1=3385, Temp2=3438
+[2025-10-21 14:02:16.239] [NH] Realtime data point: Green=11133751, Red=8699457, IR=8877347, AccX=506, AccY=50, AccZ=150, GyroX=-24, GyroY=6, GyroZ=37, Temp0=3383, Temp1=3385, Temp2=3438
+[2025-10-21 14:02:16.242] [NH] Realtime data point: Green=11133494, Red=8700365, IR=8878884, AccX=506, AccY=50, AccZ=150, GyroX=-24, GyroY=6, GyroZ=37, Temp0=3383, Temp1=3385, Temp2=3438
+[2025-10-21 14:02:16.244] [NH] Realtime data point: Green=11134296, Red=8700094, IR=8879752, AccX=544, AccY=108, AccZ=96, GyroX=-64, GyroY=8, GyroZ=-17, Temp0=3383, Temp1=3385, Temp2=3438
+[2025-10-21 14:02:16.244] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:15.003
+Processed 5 standard waveform points
+[2025-10-21 14:02:16.469] [NH] Realtime data point: Green=11135363, Red=8699497, IR=8880341, AccX=492, AccY=50, AccZ=160, GyroX=-64, GyroY=8, GyroZ=-17, Temp0=3383, Temp1=3385, Temp2=3438
+[2025-10-21 14:02:16.472] [NH] Realtime data point: Green=11137267, Red=8701512, IR=8884149, AccX=459, AccY=43, AccZ=152, GyroX=-64, GyroY=16, GyroZ=-1, Temp0=3383, Temp1=3385, Temp2=3438
+[2025-10-21 14:02:16.474] [NH] Realtime data point: Green=11139800, Red=8703009, IR=8886740, AccX=456, AccY=43, AccZ=151, GyroX=-64, GyroY=16, GyroZ=-1, Temp0=3383, Temp1=3385, Temp2=3438
+[2025-10-21 14:02:16.476] [NH] Realtime data point: Green=11141906, Red=8701122, IR=8882882, AccX=424, AccY=25, AccZ=170, GyroX=-19, GyroY=12, GyroZ=37, Temp0=3383, Temp1=3385, Temp2=3438
+[2025-10-21 14:02:16.478] [NH] Realtime data point: Green=11141634, Red=8700831, IR=8880438, AccX=448, AccY=37, AccZ=161, GyroX=-19, GyroY=12, GyroZ=37, Temp0=3383, Temp1=3385, Temp2=3438
+[2025-10-21 14:02:16.478] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:15.005
+Processed 5 standard waveform points
+[2025-10-21 14:02:16.639] [NH] Realtime data point: Green=11142572, Red=8698612, IR=8878433, AccX=621, AccY=151, AccZ=23, GyroX=-39, GyroY=-1, GyroZ=11, Temp0=3383, Temp1=3385, Temp2=3438
+[2025-10-21 14:02:16.642] [NH] Realtime data point: Green=11143367, Red=8695932, IR=8875351, AccX=471, AccY=45, AccZ=181, GyroX=-39, GyroY=-1, GyroZ=11, Temp0=3383, Temp1=3385, Temp2=3438
+[2025-10-21 14:02:16.644] [NH] Realtime data point: Green=11144135, Red=8695647, IR=8874579, AccX=442, AccY=28, AccZ=173, GyroX=-44, GyroY=9, GyroZ=18, Temp0=3383, Temp1=3385, Temp2=3438
+[2025-10-21 14:02:16.646] [NH] Realtime data point: Green=11145328, Red=8696971, IR=8875800, AccX=459, AccY=55, AccZ=131, GyroX=-44, GyroY=9, GyroZ=18, Temp0=3383, Temp1=3385, Temp2=3438
+[2025-10-21 14:02:16.648] [NH] Realtime data point: Green=11146709, Red=8697530, IR=8875963, AccX=467, AccY=42, AccZ=137, GyroX=-23, GyroY=1, GyroZ=28, Temp0=3383, Temp1=3385, Temp2=3438
+[2025-10-21 14:02:16.649] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:15.007
+Processed 5 standard waveform points
+[2025-10-21 14:02:16.826] [NH] Realtime data point: Green=11145378, Red=8698651, IR=8875954, AccX=475, AccY=41, AccZ=153, GyroX=-23, GyroY=1, GyroZ=28, Temp0=3383, Temp1=3385, Temp2=3438
+[2025-10-21 14:02:16.829] [NH] Realtime data point: Green=11141292, Red=8699388, IR=8876790, AccX=524, AccY=70, AccZ=117, GyroX=-24, GyroY=10, GyroZ=29, Temp0=3383, Temp1=3385, Temp2=3438
+[2025-10-21 14:02:16.831] [NH] Realtime data point: Green=11138001, Red=8700458, IR=8878803, AccX=491, AccY=62, AccZ=137, GyroX=-24, GyroY=10, GyroZ=29, Temp0=3383, Temp1=3385, Temp2=3438
+[2025-10-21 14:02:16.833] [NH] Realtime data point: Green=11137504, Red=8699692, IR=8877479, AccX=454, AccY=35, AccZ=158, GyroX=-56, GyroY=7, GyroZ=-6, Temp0=3383, Temp1=3385, Temp2=3438
+[2025-10-21 14:02:16.835] [NH] Realtime data point: Green=11136985, Red=8698144, IR=8874366, AccX=460, AccY=23, AccZ=137, GyroX=-56, GyroY=7, GyroZ=-6, Temp0=3383, Temp1=3385, Temp2=3438
+[2025-10-21 14:02:16.836] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:16.000
+Processed 5 standard waveform points
+[2025-10-21 14:02:17.016] [NH] Realtime data point: Green=11136405, Red=8699649, IR=8875333, AccX=480, AccY=52, AccZ=121, GyroX=-6, GyroY=-3, GyroZ=35, Temp0=3383, Temp1=3385, Temp2=3438
+[2025-10-21 14:02:17.018] [NH] Realtime data point: Green=11136883, Red=8701517, IR=8878967, AccX=524, AccY=69, AccZ=101, GyroX=-6, GyroY=-3, GyroZ=35, Temp0=3383, Temp1=3385, Temp2=3438
+[2025-10-21 14:02:17.020] [NH] Realtime data point: Green=11137147, Red=8701119, IR=8879186, AccX=493, AccY=45, AccZ=133, GyroX=-69, GyroY=13, GyroZ=-22, Temp0=3383, Temp1=3385, Temp2=3438
+[2025-10-21 14:02:17.022] [NH] Realtime data point: Green=11136815, Red=8699896, IR=8879445, AccX=479, AccY=42, AccZ=146, GyroX=-69, GyroY=13, GyroZ=-22, Temp0=3383, Temp1=3385, Temp2=3438
+[2025-10-21 14:02:17.025] [NH] Realtime data point: Green=11137342, Red=8698967, IR=8879888, AccX=492, AccY=57, AccZ=129, GyroX=-92, GyroY=13, GyroZ=-48, Temp0=3383, Temp1=3385, Temp2=3438
+[2025-10-21 14:02:17.026] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:16.002
+Processed 5 standard waveform points
+[2025-10-21 14:02:17.242] [NH] Realtime data point: Green=11138980, Red=8698267, IR=8878971, AccX=465, AccY=59, AccZ=142, GyroX=-92, GyroY=13, GyroZ=-48, Temp0=3385, Temp1=3383, Temp2=3439
+[2025-10-21 14:02:17.244] [NH] Realtime data point: Green=11140449, Red=8696782, IR=8876463, AccX=439, AccY=46, AccZ=160, GyroX=-33, GyroY=8, GyroZ=36, Temp0=3385, Temp1=3383, Temp2=3439
+[2025-10-21 14:02:17.246] [NH] Realtime data point: Green=11140336, Red=8698716, IR=8877467, AccX=450, AccY=42, AccZ=151, GyroX=-33, GyroY=8, GyroZ=36, Temp0=3385, Temp1=3383, Temp2=3439
+[2025-10-21 14:02:17.248] [NH] Realtime data point: Green=11140841, Red=8700215, IR=8880375, AccX=487, AccY=57, AccZ=145, GyroX=-53, GyroY=2, GyroZ=0, Temp0=3385, Temp1=3383, Temp2=3439
+[2025-10-21 14:02:17.250] [NH] Realtime data point: Green=11141906, Red=8700636, IR=8880965, AccX=569, AccY=103, AccZ=83, GyroX=-53, GyroY=2, GyroZ=0, Temp0=3385, Temp1=3383, Temp2=3439
+[2025-10-21 14:02:17.251] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:16.003
+Processed 5 standard waveform points
+[2025-10-21 14:02:17.422] [NH] Realtime data point: Green=11143016, Red=8701334, IR=8881728, AccX=457, AccY=28, AccZ=159, GyroX=-47, GyroY=9, GyroZ=3, Temp0=3385, Temp1=3383, Temp2=3439
+[2025-10-21 14:02:17.425] [NH] Realtime data point: Green=11144305, Red=8701307, IR=8881430, AccX=483, AccY=47, AccZ=142, GyroX=-47, GyroY=9, GyroZ=3, Temp0=3385, Temp1=3383, Temp2=3439
+[2025-10-21 14:02:17.427] [NH] Realtime data point: Green=11145608, Red=8700341, IR=8879222, AccX=451, AccY=25, AccZ=141, GyroX=-23, GyroY=5, GyroZ=33, Temp0=3385, Temp1=3383, Temp2=3439
+[2025-10-21 14:02:17.431] [NH] Realtime data point: Green=11145848, Red=8702293, IR=8880588, AccX=456, AccY=31, AccZ=145, GyroX=-23, GyroY=5, GyroZ=33, Temp0=3385, Temp1=3383, Temp2=3439
+[2025-10-21 14:02:17.434] [NH] Realtime data point: Green=11146121, Red=8703562, IR=8882275, AccX=478, AccY=46, AccZ=140, GyroX=-29, GyroY=2, GyroZ=24, Temp0=3385, Temp1=3383, Temp2=3439
+[2025-10-21 14:02:17.434] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:16.005
+Processed 5 standard waveform points
+[2025-10-21 14:02:17.611] [NH] Realtime data point: Green=11147359, Red=8700783, IR=8881090, AccX=569, AccY=75, AccZ=58, GyroX=-29, GyroY=2, GyroZ=24, Temp0=3385, Temp1=3383, Temp2=3439
+[2025-10-21 14:02:17.614] [NH] Realtime data point: Green=11147981, Red=8697273, IR=8877932, AccX=525, AccY=62, AccZ=126, GyroX=-96, GyroY=4, GyroZ=-59, Temp0=3385, Temp1=3383, Temp2=3439
+[2025-10-21 14:02:17.616] [NH] Realtime data point: Green=11146889, Red=8694247, IR=8874363, AccX=454, AccY=34, AccZ=151, GyroX=-96, GyroY=4, GyroZ=-59, Temp0=3385, Temp1=3383, Temp2=3439
+[2025-10-21 14:02:17.618] [NH] Realtime data point: Green=11145167, Red=8692833, IR=8873115, AccX=463, AccY=46, AccZ=147, GyroX=-50, GyroY=9, GyroZ=2, Temp0=3385, Temp1=3383, Temp2=3439
+[2025-10-21 14:02:17.620] [NH] Realtime data point: Green=11143740, Red=8691861, IR=8871025, AccX=432, AccY=54, AccZ=160, GyroX=-50, GyroY=9, GyroZ=2, Temp0=3385, Temp1=3383, Temp2=3439
+[2025-10-21 14:02:17.621] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:16.007
+Processed 5 standard waveform points
+[2025-10-21 14:02:17.822] [NH] Realtime data point: Green=11142471, Red=8696541, IR=8874576, AccX=438, AccY=57, AccZ=150, GyroX=46, GyroY=3, GyroZ=106, Temp0=3385, Temp1=3383, Temp2=3439
+[2025-10-21 14:02:17.825] [NH] Realtime data point: Green=11141522, Red=8701977, IR=8880119, AccX=461, AccY=85, AccZ=154, GyroX=46, GyroY=3, GyroZ=106, Temp0=3385, Temp1=3383, Temp2=3439
+[2025-10-21 14:02:17.827] [NH] Realtime data point: Green=11141669, Red=8701717, IR=8880153, AccX=507, AccY=50, AccZ=111, GyroX=-70, GyroY=-2, GyroZ=-27, Temp0=3385, Temp1=3383, Temp2=3439
+[2025-10-21 14:02:17.829] [NH] Realtime data point: Green=11141335, Red=8699421, IR=8878433, AccX=573, AccY=93, AccZ=95, GyroX=-70, GyroY=-2, GyroZ=-27, Temp0=3385, Temp1=3383, Temp2=3439
+[2025-10-21 14:02:17.831] [NH] Realtime data point: Green=11140328, Red=8698306, IR=8878361, AccX=471, AccY=15, AccZ=156, GyroX=-73, GyroY=9, GyroZ=-28, Temp0=3385, Temp1=3383, Temp2=3439
+[2025-10-21 14:02:17.832] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:17.000
+Processed 5 standard waveform points
+[2025-10-21 14:02:18.013] [NH] Realtime data point: Green=11140431, Red=8698219, IR=8879237, AccX=486, AccY=60, AccZ=120, GyroX=-73, GyroY=9, GyroZ=-28, Temp0=3385, Temp1=3383, Temp2=3439
+[2025-10-21 14:02:18.015] [NH] Realtime data point: Green=11141096, Red=8697511, IR=8877954, AccX=441, AccY=42, AccZ=153, GyroX=-28, GyroY=7, GyroZ=29, Temp0=3385, Temp1=3383, Temp2=3439
+[2025-10-21 14:02:18.018] [NH] Realtime data point: Green=11142035, Red=8697095, IR=8876444, AccX=439, AccY=47, AccZ=148, GyroX=-28, GyroY=7, GyroZ=29, Temp0=3385, Temp1=3383, Temp2=3439
+[2025-10-21 14:02:18.020] [NH] Realtime data point: Green=11142385, Red=8701099, IR=8880591, AccX=461, AccY=55, AccZ=151, GyroX=18, GyroY=18, GyroZ=91, Temp0=3385, Temp1=3383, Temp2=3439
+[2025-10-21 14:02:18.022] [NH] Realtime data point: Green=11142343, Red=8699993, IR=8880024, AccX=492, AccY=44, AccZ=132, GyroX=18, GyroY=18, GyroZ=91, Temp0=3385, Temp1=3383, Temp2=3439
+[2025-10-21 14:02:18.022] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:17.002
+Processed 5 standard waveform points
+[2025-10-21 14:02:18.228] [NH] Realtime data point: Green=11143887, Red=8696498, IR=8877086, AccX=607, AccY=115, AccZ=47, GyroX=-124, GyroY=15, GyroZ=-93, Temp0=3385, Temp1=3384, Temp2=3439
+[2025-10-21 14:02:18.231] [NH] Realtime data point: Green=11144741, Red=8697287, IR=8878596, AccX=433, AccY=0, AccZ=205, GyroX=-124, GyroY=15, GyroZ=-93, Temp0=3385, Temp1=3384, Temp2=3439
+[2025-10-21 14:02:18.233] [NH] Realtime data point: Green=11146283, Red=8700715, IR=8883657, AccX=471, AccY=51, AccZ=146, GyroX=-25, GyroY=15, GyroZ=23, Temp0=3385, Temp1=3384, Temp2=3439
+[2025-10-21 14:02:18.235] [NH] Realtime data point: Green=11148398, Red=8703117, IR=8886030, AccX=429, AccY=49, AccZ=138, GyroX=-25, GyroY=15, GyroZ=23, Temp0=3385, Temp1=3384, Temp2=3439
+[2025-10-21 14:02:18.237] [NH] Realtime data point: Green=11148902, Red=8705294, IR=8886979, AccX=419, AccY=30, AccZ=164, GyroX=47, GyroY=-5, GyroZ=113, Temp0=3385, Temp1=3384, Temp2=3439
+[2025-10-21 14:02:18.238] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:17.003
+Processed 5 standard waveform points
+[2025-10-21 14:02:18.420] [NH] Realtime data point: Green=11149858, Red=8704971, IR=8887320, AccX=522, AccY=65, AccZ=93, GyroX=47, GyroY=-5, GyroZ=113, Temp0=3385, Temp1=3384, Temp2=3439
+[2025-10-21 14:02:18.423] [NH] Realtime data point: Green=11150993, Red=8701554, IR=8884698, AccX=604, AccY=108, AccZ=62, GyroX=-119, GyroY=12, GyroZ=-83, Temp0=3385, Temp1=3384, Temp2=3439
+[2025-10-21 14:02:18.425] [NH] Realtime data point: Green=11151990, Red=8701286, IR=8884700, AccX=451, AccY=17, AccZ=189, GyroX=-119, GyroY=12, GyroZ=-83, Temp0=3385, Temp1=3384, Temp2=3439
+[2025-10-21 14:02:18.427] [NH] Realtime data point: Green=11153519, Red=8701841, IR=8885657, AccX=459, AccY=28, AccZ=154, GyroX=-43, GyroY=8, GyroZ=5, Temp0=3385, Temp1=3384, Temp2=3439
+[2025-10-21 14:02:18.430] [NH] Realtime data point: Green=11151914, Red=8701223, IR=8884030, AccX=460, AccY=51, AccZ=115, GyroX=47, GyroY=-5, GyroZ=113, Temp0=3385, Temp1=3384, Temp2=3439
+[2025-10-21 14:02:18.430] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:17.005
+Processed 5 standard waveform points
+[2025-10-21 14:02:18.679] [NH] Realtime data point: Green=11147665, Red=8699779, IR=8880865, AccX=454, AccY=46, AccZ=143, GyroX=-43, GyroY=8, GyroZ=5, Temp0=3385, Temp1=3384, Temp2=3439
+[2025-10-21 14:02:18.681] [NH] Realtime data point: Green=11143596, Red=8700197, IR=8881008, AccX=478, AccY=54, AccZ=151, GyroX=-8, GyroY=1, GyroZ=46, Temp0=3385, Temp1=3384, Temp2=3439
+[2025-10-21 14:02:18.683] [NH] Realtime data point: Green=11142520, Red=8697239, IR=8878308, AccX=556, AccY=116, AccZ=83, GyroX=-8, GyroY=1, GyroZ=46, Temp0=3385, Temp1=3384, Temp2=3439
+[2025-10-21 14:02:18.686] [NH] Realtime data point: Green=11142223, Red=8695632, IR=8876046, AccX=473, AccY=50, AccZ=166, GyroX=-115, GyroY=6, GyroZ=-83, Temp0=3385, Temp1=3384, Temp2=3439
+[2025-10-21 14:02:18.688] [NH] Realtime data point: Green=11142170, Red=8695393, IR=8875263, AccX=442, AccY=52, AccZ=155, GyroX=-115, GyroY=6, GyroZ=-83, Temp0=3385, Temp1=3384, Temp2=3439
+[2025-10-21 14:02:18.689] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:17.007
+Processed 5 standard waveform points
+[2025-10-21 14:02:18.822] [NH] Realtime data point: Green=11141855, Red=8698987, IR=8878737, AccX=465, AccY=63, AccZ=125, GyroX=-19, GyroY=10, GyroZ=31, Temp0=3385, Temp1=3384, Temp2=3439
+[2025-10-21 14:02:18.825] [NH] Realtime data point: Green=11140389, Red=8701563, IR=8881731, AccX=454, AccY=34, AccZ=147, GyroX=-19, GyroY=10, GyroZ=31, Temp0=3385, Temp1=3384, Temp2=3439
+[2025-10-21 14:02:18.827] [NH] Realtime data point: Green=11139756, Red=8701133, IR=8881940, AccX=571, AccY=105, AccZ=42, GyroX=-26, GyroY=-8, GyroZ=26, Temp0=3385, Temp1=3384, Temp2=3439
+[2025-10-21 14:02:18.829] [NH] Realtime data point: Green=11139995, Red=8700687, IR=8882052, AccX=492, AccY=59, AccZ=151, GyroX=-26, GyroY=-8, GyroZ=26, Temp0=3385, Temp1=3384, Temp2=3439
+[2025-10-21 14:02:18.831] [NH] Realtime data point: Green=11141071, Red=8700568, IR=8882265, AccX=455, AccY=50, AccZ=156, GyroX=-66, GyroY=5, GyroZ=-17, Temp0=3385, Temp1=3384, Temp2=3439
+[2025-10-21 14:02:18.832] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:18.000
+Processed 5 standard waveform points
+[2025-10-21 14:02:19.011] [NH] Realtime data point: Green=11142301, Red=8700780, IR=8882330, AccX=452, AccY=42, AccZ=137, GyroX=-66, GyroY=5, GyroZ=-17, Temp0=3385, Temp1=3384, Temp2=3439
+[2025-10-21 14:02:19.014] [NH] Realtime data point: Green=11143332, Red=8702986, IR=8884608, AccX=466, AccY=57, AccZ=132, GyroX=-19, GyroY=6, GyroZ=34, Temp0=3385, Temp1=3384, Temp2=3439
+[2025-10-21 14:02:19.017] [NH] Realtime data point: Green=11143971, Red=8703850, IR=8885909, AccX=481, AccY=47, AccZ=133, GyroX=-19, GyroY=6, GyroZ=34, Temp0=3385, Temp1=3384, Temp2=3439
+[2025-10-21 14:02:19.019] [NH] Realtime data point: Green=11144877, Red=8704607, IR=8887483, AccX=541, AccY=87, AccZ=105, GyroX=-45, GyroY=-1, GyroZ=0, Temp0=3385, Temp1=3384, Temp2=3439
+[2025-10-21 14:02:19.021] [NH] Realtime data point: Green=11146003, Red=8704352, IR=8886790, AccX=472, AccY=49, AccZ=145, GyroX=-45, GyroY=-1, GyroZ=0, Temp0=3385, Temp1=3384, Temp2=3439
+[2025-10-21 14:02:19.022] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:18.002
+Processed 5 standard waveform points
+[2025-10-21 14:02:19.203] [NH] Realtime data point: Green=11146326, Red=8702371, IR=8883536, AccX=454, AccY=36, AccZ=149, GyroX=-41, GyroY=17, GyroZ=22, Temp0=3385, Temp1=3383, Temp2=3440
+[2025-10-21 14:02:19.206] [NH] Realtime data point: Green=11144927, Red=8700221, IR=8879674, AccX=430, AccY=-6, AccZ=148, GyroX=-41, GyroY=17, GyroZ=22, Temp0=3385, Temp1=3383, Temp2=3440
+[2025-10-21 14:02:19.208] [NH] Realtime data point: Green=11144449, Red=8701994, IR=8882259, AccX=538, AccY=76, AccZ=79, GyroX=12, GyroY=-8, GyroZ=58, Temp0=3385, Temp1=3383, Temp2=3440
+[2025-10-21 14:02:19.210] [NH] Realtime data point: Green=11145268, Red=8703234, IR=8884867, AccX=564, AccY=63, AccZ=99, GyroX=12, GyroY=-8, GyroZ=58, Temp0=3385, Temp1=3383, Temp2=3440
+[2025-10-21 14:02:19.213] [NH] Realtime data point: Green=11146565, Red=8703759, IR=8887313, AccX=481, AccY=22, AccZ=152, GyroX=-93, GyroY=4, GyroZ=-57, Temp0=3385, Temp1=3383, Temp2=3440
+[2025-10-21 14:02:19.213] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:18.003
+Processed 5 standard waveform points
+[2025-10-21 14:02:19.418] [NH] Realtime data point: Green=11148886, Red=8704236, IR=8889187, AccX=473, AccY=52, AccZ=139, GyroX=-52, GyroY=13, GyroZ=-2, Temp0=3385, Temp1=3383, Temp2=3440
+[2025-10-21 14:02:19.420] [NH] Realtime data point: Green=11151019, Red=8703502, IR=8888309, AccX=414, AccY=31, AccZ=162, GyroX=-52, GyroY=13, GyroZ=-2, Temp0=3385, Temp1=3383, Temp2=3440
+[2025-10-21 14:02:19.422] [NH] Realtime data point: Green=11151019, Red=8703135, IR=8887599, AccX=495, AccY=70, AccZ=99, GyroX=-46, GyroY=3, GyroZ=1, Temp0=3385, Temp1=3383, Temp2=3440
+[2025-10-21 14:02:19.425] [NH] Realtime data point: Green=11147324, Red=8701989, IR=8885058, AccX=473, AccY=48, AccZ=152, GyroX=-46, GyroY=3, GyroZ=1, Temp0=3385, Temp1=3383, Temp2=3440
+[2025-10-21 14:02:19.427] [NH] Realtime data point: Green=11143306, Red=8700531, IR=8881944, AccX=482, AccY=56, AccZ=151, GyroX=-93, GyroY=4, GyroZ=-57, Temp0=3385, Temp1=3383, Temp2=3440
+[2025-10-21 14:02:19.427] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:18.005
+Processed 5 standard waveform points
+[2025-10-21 14:02:19.606] [NH] Realtime data point: Green=11141165, Red=8701968, IR=8883721, AccX=493, AccY=59, AccZ=124, GyroX=-19, GyroY=7, GyroZ=37, Temp0=3385, Temp1=3383, Temp2=3440
+[2025-10-21 14:02:19.608] [NH] Realtime data point: Green=11140746, Red=8703126, IR=8886005, AccX=513, AccY=66, AccZ=112, GyroX=-19, GyroY=7, GyroZ=37, Temp0=3385, Temp1=3383, Temp2=3440
+[2025-10-21 14:02:19.611] [NH] Realtime data point: Green=11140918, Red=8703180, IR=8886627, AccX=470, AccY=44, AccZ=133, GyroX=-65, GyroY=2, GyroZ=-20, Temp0=3385, Temp1=3383, Temp2=3440
+[2025-10-21 14:02:19.613] [NH] Realtime data point: Green=11141891, Red=8703288, IR=8887611, AccX=478, AccY=57, AccZ=142, GyroX=-65, GyroY=2, GyroZ=-20, Temp0=3385, Temp1=3383, Temp2=3440
+[2025-10-21 14:02:19.615] [NH] Realtime data point: Green=11142734, Red=8703146, IR=8887788, AccX=480, AccY=64, AccZ=139, GyroX=-62, GyroY=7, GyroZ=-11, Temp0=3385, Temp1=3383, Temp2=3440
+[2025-10-21 14:02:19.617] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:18.007
+Processed 5 standard waveform points
+[2025-10-21 14:02:19.796] [NH] Realtime data point: Green=11143306, Red=8701485, IR=8884623, AccX=440, AccY=37, AccZ=158, GyroX=-62, GyroY=7, GyroZ=-11, Temp0=3385, Temp1=3383, Temp2=3440
+[2025-10-21 14:02:19.799] [NH] Realtime data point: Green=11142632, Red=8699481, IR=8880691, AccX=440, AccY=27, AccZ=149, GyroX=-4, GyroY=10, GyroZ=60, Temp0=3385, Temp1=3383, Temp2=3440
+[2025-10-21 14:02:19.801] [NH] Realtime data point: Green=11141599, Red=8703151, IR=8884304, AccX=496, AccY=60, AccZ=120, GyroX=-4, GyroY=10, GyroZ=60, Temp0=3385, Temp1=3383, Temp2=3440
+[2025-10-21 14:02:19.803] [NH] Realtime data point: Green=11141778, Red=8705293, IR=8887849, AccX=553, AccY=72, AccZ=67, GyroX=-19, GyroY=7, GyroZ=42, Temp0=3385, Temp1=3383, Temp2=3440
+[2025-10-21 14:02:19.805] [NH] Realtime data point: Green=11143100, Red=8704530, IR=8888037, AccX=522, AccY=54, AccZ=134, GyroX=-19, GyroY=7, GyroZ=42, Temp0=3385, Temp1=3383, Temp2=3440
+[2025-10-21 14:02:19.806] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:19.000
+Processed 5 standard waveform points
+[2025-10-21 14:02:20.043] [NH] Realtime data point: Green=11143782, Red=8705466, IR=8890113, AccX=522, AccY=54, AccZ=134, GyroX=-19, GyroY=7, GyroZ=42, Temp0=3385, Temp1=3383, Temp2=3440
+[2025-10-21 14:02:20.046] [NH] Realtime data point: Green=11145192, Red=8706137, IR=8891324, AccX=452, AccY=14, AccZ=176, GyroX=-73, GyroY=14, GyroZ=-19, Temp0=3385, Temp1=3383, Temp2=3440
+[2025-10-21 14:02:20.048] [NH] Realtime data point: Green=11146633, Red=8704035, IR=8887288, AccX=445, AccY=5, AccZ=164, GyroX=-73, GyroY=14, GyroZ=-19, Temp0=3385, Temp1=3383, Temp2=3440
+[2025-10-21 14:02:20.051] [NH] Realtime data point: Green=11146846, Red=8705987, IR=8889588, AccX=433, AccY=5, AccZ=140, GyroX=-5, GyroY=7, GyroZ=49, Temp0=3385, Temp1=3383, Temp2=3440
+[2025-10-21 14:02:20.053] [NH] Realtime data point: Green=11147607, Red=8708011, IR=8893603, AccX=499, AccY=40, AccZ=129, GyroX=-5, GyroY=7, GyroZ=49, Temp0=3385, Temp1=3383, Temp2=3440
+[2025-10-21 14:02:20.054] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:19.002
+Processed 5 standard waveform points
+[2025-10-21 14:02:20.225] [NH] Realtime data point: Green=11148673, Red=8708589, IR=8895557, AccX=560, AccY=86, AccZ=92, GyroX=-72, GyroY=10, GyroZ=-18, Temp0=3386, Temp1=3383, Temp2=3438
+[2025-10-21 14:02:20.227] [NH] Realtime data point: Green=11150668, Red=8708795, IR=8897489, AccX=471, AccY=32, AccZ=168, GyroX=-72, GyroY=10, GyroZ=-18, Temp0=3386, Temp1=3383, Temp2=3438
+[2025-10-21 14:02:20.229] [NH] Realtime data point: Green=11152477, Red=8709153, IR=8898562, AccX=481, AccY=45, AccZ=147, GyroX=-102, GyroY=22, GyroZ=-49, Temp0=3386, Temp1=3383, Temp2=3438
+[2025-10-21 14:02:20.231] [NH] Realtime data point: Green=11155225, Red=8707652, IR=8895840, AccX=436, AccY=18, AccZ=172, GyroX=-102, GyroY=22, GyroZ=-49, Temp0=3386, Temp1=3383, Temp2=3438
+[2025-10-21 14:02:20.234] [NH] Realtime data point: Green=11156939, Red=8706280, IR=8892256, AccX=423, AccY=12, AccZ=162, GyroX=-20, GyroY=-2, GyroZ=27, Temp0=3386, Temp1=3383, Temp2=3438
+[2025-10-21 14:02:20.235] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:19.003
+Processed 5 standard waveform points
+[2025-10-21 14:02:20.414] [NH] Realtime data point: Green=11157398, Red=8707933, IR=8894083, AccX=458, AccY=24, AccZ=159, GyroX=-20, GyroY=-2, GyroZ=27, Temp0=3386, Temp1=3383, Temp2=3438
+[2025-10-21 14:02:20.416] [NH] Realtime data point: Green=11154261, Red=8707104, IR=8893129, AccX=580, AccY=93, AccZ=73, GyroX=-9, GyroY=1, GyroZ=47, Temp0=3386, Temp1=3383, Temp2=3438
+[2025-10-21 14:02:20.418] [NH] Realtime data point: Green=11151113, Red=8706450, IR=8892451, AccX=531, AccY=71, AccZ=118, GyroX=-9, GyroY=1, GyroZ=47, Temp0=3386, Temp1=3383, Temp2=3438
+[2025-10-21 14:02:20.420] [NH] Realtime data point: Green=11150208, Red=8706082, IR=8893115, AccX=461, AccY=29, AccZ=170, GyroX=-93, GyroY=14, GyroZ=-48, Temp0=3386, Temp1=3383, Temp2=3438
+[2025-10-21 14:02:20.423] [NH] Realtime data point: Green=11151666, Red=8704762, IR=8891397, AccX=474, AccY=54, AccZ=128, GyroX=-93, GyroY=14, GyroZ=-48, Temp0=3386, Temp1=3383, Temp2=3438
+[2025-10-21 14:02:20.423] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:19.005
+Processed 5 standard waveform points
+[2025-10-21 14:02:20.604] [NH] Realtime data point: Green=11152434, Red=8702298, IR=8887143, AccX=424, AccY=23, AccZ=163, GyroX=-46, GyroY=6, GyroZ=-1, Temp0=3386, Temp1=3383, Temp2=3438
+[2025-10-21 14:02:20.606] [NH] Realtime data point: Green=11152325, Red=8704468, IR=8889471, AccX=454, AccY=41, AccZ=141, GyroX=-46, GyroY=6, GyroZ=-1, Temp0=3386, Temp1=3383, Temp2=3438
+[2025-10-21 14:02:20.609] [NH] Realtime data point: Green=11152529, Red=8705058, IR=8890450, AccX=513, AccY=73, AccZ=121, GyroX=1, GyroY=1, GyroZ=56, Temp0=3386, Temp1=3383, Temp2=3438
+[2025-10-21 14:02:20.611] [NH] Realtime data point: Green=11152068, Red=8703540, IR=8888663, AccX=543, AccY=97, AccZ=102, GyroX=1, GyroY=1, GyroZ=56, Temp0=3386, Temp1=3383, Temp2=3438
+[2025-10-21 14:02:20.613] [NH] Realtime data point: Green=11151658, Red=8703777, IR=8889093, AccX=467, AccY=34, AccZ=167, GyroX=-68, GyroY=7, GyroZ=-22, Temp0=3386, Temp1=3383, Temp2=3438
+[2025-10-21 14:02:20.614] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:19.007
+Processed 5 standard waveform points
+[2025-10-21 14:02:20.795] [NH] Realtime data point: Green=11152058, Red=8702844, IR=8887270, AccX=480, AccY=52, AccZ=129, GyroX=-68, GyroY=7, GyroZ=-22, Temp0=3386, Temp1=3383, Temp2=3438
+[2025-10-21 14:02:20.798] [NH] Realtime data point: Green=11151658, Red=8700222, IR=8882539, AccX=448, AccY=30, AccZ=139, GyroX=-34, GyroY=7, GyroZ=16, Temp0=3386, Temp1=3383, Temp2=3438
+[2025-10-21 14:02:20.800] [NH] Realtime data point: Green=11151308, Red=8699630, IR=8881832, AccX=450, AccY=26, AccZ=151, GyroX=-34, GyroY=7, GyroZ=16, Temp0=3386, Temp1=3383, Temp2=3438
+[2025-10-21 14:02:20.802] [NH] Realtime data point: Green=11152066, Red=8696688, IR=8880784, AccX=583, AccY=124, AccZ=44, GyroX=-23, GyroY=-12, GyroZ=22, Temp0=3386, Temp1=3383, Temp2=3438
+[2025-10-21 14:02:20.805] [NH] Realtime data point: Green=11153100, Red=8695274, IR=8878992, AccX=506, AccY=94, AccZ=148, GyroX=-23, GyroY=-12, GyroZ=22, Temp0=3386, Temp1=3383, Temp2=3438
+[2025-10-21 14:02:20.806] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:20.000
+Processed 5 standard waveform points
+[2025-10-21 14:02:21.007] [NH] Realtime data point: Green=11154227, Red=8696948, IR=8880658, AccX=436, AccY=31, AccZ=180, GyroX=-68, GyroY=8, GyroZ=-3, Temp0=3386, Temp1=3383, Temp2=3438
+[2025-10-21 14:02:21.010] [NH] Realtime data point: Green=11154995, Red=8701012, IR=8884506, AccX=469, AccY=58, AccZ=136, GyroX=-68, GyroY=8, GyroZ=-3, Temp0=3386, Temp1=3383, Temp2=3438
+[2025-10-21 14:02:21.012] [NH] Realtime data point: Green=11155181, Red=8703625, IR=8886334, AccX=432, AccY=7, AccZ=156, GyroX=10, GyroY=9, GyroZ=75, Temp0=3386, Temp1=3383, Temp2=3438
+[2025-10-21 14:02:21.014] [NH] Realtime data point: Green=11154858, Red=8706054, IR=8889254, AccX=457, AccY=-4, AccZ=136, GyroX=10, GyroY=9, GyroZ=75, Temp0=3386, Temp1=3383, Temp2=3438
+[2025-10-21 14:02:21.017] [NH] Realtime data point: Green=11155676, Red=8705453, IR=8890276, AccX=609, AccY=96, AccZ=30, GyroX=-7, GyroY=0, GyroZ=48, Temp0=3386, Temp1=3383, Temp2=3438
+[2025-10-21 14:02:21.017] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:20.002
+Processed 5 standard waveform points
+[2025-10-21 14:02:21.196] [NH] Realtime data point: Green=11156128, Red=8703626, IR=8889153, AccX=515, AccY=45, AccZ=131, GyroX=-7, GyroY=0, GyroZ=48, Temp0=3385, Temp1=3383, Temp2=3439
+[2025-10-21 14:02:21.198] [NH] Realtime data point: Green=11157450, Red=8704502, IR=8892214, AccX=458, AccY=24, AccZ=169, GyroX=-96, GyroY=13, GyroZ=-47, Temp0=3385, Temp1=3383, Temp2=3439
+[2025-10-21 14:02:21.201] [NH] Realtime data point: Green=11158440, Red=8704316, IR=8892554, AccX=468, AccY=50, AccZ=133, GyroX=-96, GyroY=13, GyroZ=-47, Temp0=3385, Temp1=3383, Temp2=3439
+[2025-10-21 14:02:21.203] [NH] Realtime data point: Green=11156043, Red=8702560, IR=8888747, AccX=430, AccY=16, AccZ=161, GyroX=-54, GyroY=11, GyroZ=0, Temp0=3385, Temp1=3383, Temp2=3439
+[2025-10-21 14:02:21.205] [NH] Realtime data point: Green=11152759, Red=8703428, IR=8889145, AccX=463, AccY=35, AccZ=145, GyroX=-54, GyroY=11, GyroZ=0, Temp0=3385, Temp1=3383, Temp2=3439
+[2025-10-21 14:02:21.206] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:20.003
+Processed 5 standard waveform points
+[2025-10-21 14:02:21.422] [NH] Realtime data point: Green=11150729, Red=8704518, IR=8890412, AccX=501, AccY=60, AccZ=133, GyroX=-13, GyroY=17, GyroZ=54, Temp0=3385, Temp1=3383, Temp2=3439
+[2025-10-21 14:02:21.424] [NH] Realtime data point: Green=11150428, Red=8704213, IR=8891003, AccX=525, AccY=78, AccZ=97, GyroX=-13, GyroY=17, GyroZ=54, Temp0=3385, Temp1=3383, Temp2=3439
+[2025-10-21 14:02:21.427] [NH] Realtime data point: Green=11151189, Red=8698134, IR=8885136, AccX=499, AccY=72, AccZ=123, GyroX=-79, GyroY=3, GyroZ=-36, Temp0=3385, Temp1=3383, Temp2=3439
+[2025-10-21 14:02:21.429] [NH] Realtime data point: Green=11153202, Red=8694208, IR=8881926, AccX=469, AccY=52, AccZ=161, GyroX=-79, GyroY=3, GyroZ=-36, Temp0=3385, Temp1=3383, Temp2=3439
+[2025-10-21 14:02:21.431] [NH] Realtime data point: Green=11154661, Red=8694034, IR=8882719, AccX=472, AccY=65, AccZ=167, GyroX=-81, GyroY=3, GyroZ=-33, Temp0=3385, Temp1=3383, Temp2=3439
+[2025-10-21 14:02:21.432] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:20.005
+Processed 5 standard waveform points
+[2025-10-21 14:02:21.602] [NH] Realtime data point: Green=11154977, Red=8695309, IR=8883868, AccX=435, AccY=39, AccZ=159, GyroX=-81, GyroY=3, GyroZ=-33, Temp0=3385, Temp1=3383, Temp2=3439
+[2025-10-21 14:02:21.605] [NH] Realtime data point: Green=11154320, Red=8698887, IR=8885169, AccX=440, AccY=69, AccZ=161, GyroX=2, GyroY=8, GyroZ=56, Temp0=3385, Temp1=3383, Temp2=3439
+[2025-10-21 14:02:21.607] [NH] Realtime data point: Green=11153168, Red=8704087, IR=8889678, AccX=454, AccY=50, AccZ=156, GyroX=2, GyroY=8, GyroZ=56, Temp0=3385, Temp1=3383, Temp2=3439
+[2025-10-21 14:02:21.610] [NH] Realtime data point: Green=11154081, Red=8706270, IR=8893808, AccX=578, AccY=109, AccZ=63, GyroX=6, GyroY=12, GyroZ=76, Temp0=3385, Temp1=3383, Temp2=3439
+[2025-10-21 14:02:21.612] [NH] Realtime data point: Green=11155216, Red=8706564, IR=8895232, AccX=513, AccY=67, AccZ=138, GyroX=6, GyroY=12, GyroZ=76, Temp0=3385, Temp1=3383, Temp2=3439
+[2025-10-21 14:02:21.613] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:20.007
+Processed 5 standard waveform points
+[2025-10-21 14:02:21.791] [NH] Realtime data point: Green=11156795, Red=8705474, IR=8894779, AccX=467, AccY=16, AccZ=164, GyroX=-79, GyroY=9, GyroZ=-26, Temp0=3385, Temp1=3383, Temp2=3439
+[2025-10-21 14:02:21.794] [NH] Realtime data point: Green=11159020, Red=8705784, IR=8895903, AccX=465, AccY=47, AccZ=142, GyroX=-79, GyroY=9, GyroZ=-26, Temp0=3385, Temp1=3383, Temp2=3439
+[2025-10-21 14:02:21.796] [NH] Realtime data point: Green=11161069, Red=8704849, IR=8894671, AccX=463, AccY=52, AccZ=143, GyroX=-57, GyroY=9, GyroZ=-7, Temp0=3385, Temp1=3383, Temp2=3439
+[2025-10-21 14:02:21.798] [NH] Realtime data point: Green=11162518, Red=8702733, IR=8891650, AccX=454, AccY=57, AccZ=153, GyroX=-57, GyroY=9, GyroZ=-7, Temp0=3385, Temp1=3383, Temp2=3439
+[2025-10-21 14:02:21.800] [NH] Realtime data point: Green=11164788, Red=8693983, IR=8882431, AccX=525, AccY=101, AccZ=93, GyroX=-51, GyroY=0, GyroZ=-8, Temp0=3385, Temp1=3383, Temp2=3439
+[2025-10-21 14:02:21.801] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:21.000
+Processed 5 standard waveform points
+[2025-10-21 14:02:22.013] [NH] Realtime data point: Green=11168310, Red=8688290, IR=8876324, AccX=477, AccY=93, AccZ=175, GyroX=-51, GyroY=0, GyroZ=-8, Temp0=3385, Temp1=3383, Temp2=3439
+[2025-10-21 14:02:22.016] [NH] Realtime data point: Green=11170912, Red=8687488, IR=8874833, AccX=460, AccY=102, AccZ=141, GyroX=-48, GyroY=0, GyroZ=-1, Temp0=3385, Temp1=3383, Temp2=3439
+[2025-10-21 14:02:22.018] [NH] Realtime data point: Green=11171989, Red=8689959, IR=8877701, AccX=446, AccY=71, AccZ=139, GyroX=-48, GyroY=0, GyroZ=-1, Temp0=3385, Temp1=3383, Temp2=3439
+[2025-10-21 14:02:22.021] [NH] Realtime data point: Green=11172117, Red=8695754, IR=8884380, AccX=450, AccY=83, AccZ=143, GyroX=12, GyroY=8, GyroZ=68, Temp0=3385, Temp1=3383, Temp2=3439
+[2025-10-21 14:02:22.023] [NH] Realtime data point: Green=11171356, Red=8699707, IR=8886038, AccX=461, AccY=74, AccZ=137, GyroX=12, GyroY=8, GyroZ=68, Temp0=3385, Temp1=3383, Temp2=3439
+[2025-10-21 14:02:22.024] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:21.002
+Processed 5 standard waveform points
+[2025-10-21 14:02:22.195] [NH] Realtime data point: Green=11168386, Red=8699193, IR=8883975, AccX=568, AccY=100, AccZ=95, GyroX=-38, GyroY=2, GyroZ=17, Temp0=3385, Temp1=3384, Temp2=3439
+[2025-10-21 14:02:22.198] [NH] Realtime data point: Green=11162603, Red=8699569, IR=8883495, AccX=474, AccY=40, AccZ=147, GyroX=-38, GyroY=2, GyroZ=17, Temp0=3385, Temp1=3384, Temp2=3439
+[2025-10-21 14:02:22.201] [NH] Realtime data point: Green=11158987, Red=8700277, IR=8884737, AccX=508, AccY=78, AccZ=110, GyroX=-48, GyroY=2, GyroZ=-4, Temp0=3385, Temp1=3384, Temp2=3439
+[2025-10-21 14:02:22.203] [NH] Realtime data point: Green=11157305, Red=8700006, IR=8884292, AccX=452, AccY=38, AccZ=131, GyroX=-48, GyroY=2, GyroZ=-4, Temp0=3385, Temp1=3384, Temp2=3439
+[2025-10-21 14:02:22.205] [NH] Realtime data point: Green=11156555, Red=8699508, IR=8883889, AccX=483, AccY=69, AccZ=113, GyroX=-43, GyroY=1, GyroZ=6, Temp0=3385, Temp1=3384, Temp2=3439
+[2025-10-21 14:02:22.205] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:21.003
+Processed 5 standard waveform points
+[2025-10-21 14:02:22.431] [NH] Realtime data point: Green=11156531, Red=8700264, IR=8885787, AccX=488, AccY=75, AccZ=131, GyroX=-43, GyroY=1, GyroZ=6, Temp0=3385, Temp1=3384, Temp2=3439
+[2025-10-21 14:02:22.434] [NH] Realtime data point: Green=11157263, Red=8699822, IR=8885741, AccX=488, AccY=75, AccZ=132, GyroX=-56, GyroY=6, GyroZ=-7, Temp0=3385, Temp1=3384, Temp2=3439
+[2025-10-21 14:02:22.436] [NH] Realtime data point: Green=11157578, Red=8698188, IR=8883411, AccX=468, AccY=65, AccZ=143, GyroX=-56, GyroY=6, GyroZ=-7, Temp0=3385, Temp1=3384, Temp2=3439
+[2025-10-21 14:02:22.438] [NH] Realtime data point: Green=11157033, Red=8696700, IR=8880567, AccX=457, AccY=54, AccZ=138, GyroX=-33, GyroY=5, GyroZ=16, Temp0=3385, Temp1=3384, Temp2=3439
+[2025-10-21 14:02:22.440] [NH] Realtime data point: Green=11156887, Red=8697375, IR=8880497, AccX=468, AccY=65, AccZ=125, GyroX=-33, GyroY=5, GyroZ=16, Temp0=3385, Temp1=3384, Temp2=3439
+[2025-10-21 14:02:22.441] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:21.005
+Processed 5 standard waveform points
+[2025-10-21 14:02:22.622] [NH] Realtime data point: Green=11156622, Red=8699581, IR=8882034, AccX=472, AccY=63, AccZ=128, GyroX=5, GyroY=4, GyroZ=60, Temp0=3385, Temp1=3384, Temp2=3439
+[2025-10-21 14:02:22.625] [NH] Realtime data point: Green=11156478, Red=8702569, IR=8884080, AccX=482, AccY=48, AccZ=132, GyroX=5, GyroY=4, GyroZ=60, Temp0=3385, Temp1=3384, Temp2=3439
+[2025-10-21 14:02:22.628] [NH] Realtime data point: Green=11156460, Red=8704710, IR=8886642, AccX=505, AccY=36, AccZ=107, GyroX=5, GyroY=16, GyroZ=76, Temp0=3385, Temp1=3384, Temp2=3439
+[2025-10-21 14:02:22.630] [NH] Realtime data point: Green=11156615, Red=8703406, IR=8886883, AccX=576, AccY=77, AccZ=58, GyroX=5, GyroY=16, GyroZ=76, Temp0=3385, Temp1=3384, Temp2=3439
+[2025-10-21 14:02:22.633] [NH] Realtime data point: Green=11156803, Red=8700619, IR=8885038, AccX=476, AccY=19, AccZ=162, GyroX=-138, GyroY=7, GyroZ=-108, Temp0=3385, Temp1=3384, Temp2=3439
+[2025-10-21 14:02:22.634] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:21.007
+Processed 5 standard waveform points
+[2025-10-21 14:02:22.810] [NH] Realtime data point: Green=11157296, Red=8700202, IR=8884894, AccX=442, AccY=30, AccZ=150, GyroX=-138, GyroY=7, GyroZ=-108, Temp0=3385, Temp1=3384, Temp2=3439
+[2025-10-21 14:02:22.813] [NH] Realtime data point: Green=11158286, Red=8700690, IR=8885651, AccX=459, AccY=50, AccZ=120, GyroX=-30, GyroY=11, GyroZ=18, Temp0=3385, Temp1=3384, Temp2=3439
+[2025-10-21 14:02:22.815] [NH] Realtime data point: Green=11159047, Red=8699632, IR=8883765, AccX=470, AccY=64, AccZ=111, GyroX=-30, GyroY=11, GyroZ=18, Temp0=3385, Temp1=3384, Temp2=3439
+[2025-10-21 14:02:22.818] [NH] Realtime data point: Green=11158715, Red=8698719, IR=8881843, AccX=475, AccY=47, AccZ=138, GyroX=-22, GyroY=5, GyroZ=32, Temp0=3385, Temp1=3384, Temp2=3439
+[2025-10-21 14:02:22.820] [NH] Realtime data point: Green=11158960, Red=8697054, IR=8881282, AccX=569, AccY=112, AccZ=55, GyroX=-22, GyroY=5, GyroZ=32, Temp0=3385, Temp1=3384, Temp2=3439
+[2025-10-21 14:02:22.821] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:22.000
+Processed 5 standard waveform points
+[2025-10-21 14:02:23.001] [NH] Realtime data point: Green=11160770, Red=8692105, IR=8877059, AccX=476, AccY=63, AccZ=165, GyroX=-160, GyroY=9, GyroZ=-137, Temp0=3385, Temp1=3384, Temp2=3439
+[2025-10-21 14:02:23.003] [NH] Realtime data point: Green=11162628, Red=8691769, IR=8877195, AccX=442, AccY=67, AccZ=134, GyroX=-160, GyroY=9, GyroZ=-137, Temp0=3385, Temp1=3384, Temp2=3439
+[2025-10-21 14:02:23.005] [NH] Realtime data point: Green=11163712, Red=8694597, IR=8880256, AccX=447, AccY=67, AccZ=124, GyroX=-13, GyroY=7, GyroZ=29, Temp0=3385, Temp1=3384, Temp2=3439
+[2025-10-21 14:02:23.007] [NH] Realtime data point: Green=11161947, Red=8699139, IR=8884493, AccX=470, AccY=67, AccZ=122, GyroX=-13, GyroY=7, GyroZ=29, Temp0=3385, Temp1=3384, Temp2=3439
+[2025-10-21 14:02:23.009] [NH] Realtime data point: Green=11157586, Red=8699409, IR=8883994, AccX=545, AccY=86, AccZ=84, GyroX=-19, GyroY=-3, GyroZ=33, Temp0=3385, Temp1=3384, Temp2=3439
+[2025-10-21 14:02:23.010] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:22.002
+Processed 5 standard waveform points
+[2025-10-21 14:02:23.193] [NH] Realtime data point: Green=11154866, Red=8699348, IR=8883678, AccX=492, AccY=67, AccZ=129, GyroX=-19, GyroY=-3, GyroZ=33, Temp0=3386, Temp1=3386, Temp2=3439
+[2025-10-21 14:02:23.195] [NH] Realtime data point: Green=11154038, Red=8699204, IR=8883901, AccX=494, AccY=64, AccZ=119, GyroX=-61, GyroY=9, GyroZ=-9, Temp0=3386, Temp1=3386, Temp2=3439
+[2025-10-21 14:02:23.198] [NH] Realtime data point: Green=11154422, Red=8698959, IR=8884059, AccX=463, AccY=50, AccZ=133, GyroX=-61, GyroY=9, GyroZ=-9, Temp0=3386, Temp1=3386, Temp2=3439
+[2025-10-21 14:02:23.200] [NH] Realtime data point: Green=11155146, Red=8698612, IR=8883534, AccX=437, AccY=35, AccZ=146, GyroX=-37, GyroY=16, GyroZ=26, Temp0=3386, Temp1=3386, Temp2=3439
+[2025-10-21 14:02:23.202] [NH] Realtime data point: Green=11154559, Red=8699669, IR=8883950, AccX=470, AccY=51, AccZ=126, GyroX=-37, GyroY=16, GyroZ=26, Temp0=3386, Temp1=3386, Temp2=3439
+[2025-10-21 14:02:23.203] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:22.003
+Processed 5 standard waveform points
+[2025-10-21 14:02:23.408] [NH] Realtime data point: Green=11152810, Red=8702134, IR=8886233, AccX=484, AccY=46, AccZ=122, GyroX=14, GyroY=15, GyroZ=81, Temp0=3386, Temp1=3386, Temp2=3439
+[2025-10-21 14:02:23.411] [NH] Realtime data point: Green=11150822, Red=8703120, IR=8887889, AccX=557, AccY=90, AccZ=84, GyroX=14, GyroY=15, GyroZ=81, Temp0=3386, Temp1=3386, Temp2=3439
+[2025-10-21 14:02:23.413] [NH] Realtime data point: Green=11150319, Red=8701624, IR=8886390, AccX=482, AccY=43, AccZ=140, GyroX=-92, GyroY=1, GyroZ=-56, Temp0=3386, Temp1=3386, Temp2=3439
+[2025-10-21 14:02:23.415] [NH] Realtime data point: Green=11150822, Red=8701349, IR=8885955, AccX=460, AccY=25, AccZ=150, GyroX=-92, GyroY=1, GyroZ=-56, Temp0=3386, Temp1=3386, Temp2=3439
+[2025-10-21 14:02:23.418] [NH] Realtime data point: Green=11151384, Red=8699698, IR=8883113, AccX=454, AccY=18, AccZ=133, GyroX=-26, GyroY=10, GyroZ=32, Temp0=3386, Temp1=3386, Temp2=3439
+[2025-10-21 14:02:23.418] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:22.005
+Processed 5 standard waveform points
+[2025-10-21 14:02:23.598] [NH] Realtime data point: Green=11151215, Red=8701046, IR=8884168, AccX=483, AccY=41, AccZ=117, GyroX=-26, GyroY=10, GyroZ=32, Temp0=3386, Temp1=3386, Temp2=3439
+[2025-10-21 14:02:23.601] [NH] Realtime data point: Green=11151206, Red=8702303, IR=8885651, AccX=483, AccY=41, AccZ=117, GyroX=-26, GyroY=10, GyroZ=32, Temp0=3386, Temp1=3386, Temp2=3439
+[2025-10-21 14:02:23.603] [NH] Realtime data point: Green=11151445, Red=8702865, IR=8886804, AccX=543, AccY=67, AccZ=68, GyroX=-23, GyroY=3, GyroZ=29, Temp0=3386, Temp1=3386, Temp2=3439
+[2025-10-21 14:02:23.606] [NH] Realtime data point: Green=11151870, Red=8701624, IR=8885593, AccX=515, AccY=61, AccZ=114, GyroX=-23, GyroY=3, GyroZ=29, Temp0=3386, Temp1=3386, Temp2=3439
+[2025-10-21 14:02:23.608] [NH] Realtime data point: Green=11152126, Red=8699614, IR=8882448, AccX=463, AccY=22, AccZ=154, GyroX=-68, GyroY=9, GyroZ=-19, Temp0=3386, Temp1=3386, Temp2=3439
+[2025-10-21 14:02:23.609] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:22.006
+Processed 5 standard waveform points
+[2025-10-21 14:02:23.788] [NH] Realtime data point: Green=11152119, Red=8698709, IR=8880693, AccX=459, AccY=23, AccZ=132, GyroX=-68, GyroY=9, GyroZ=-19, Temp0=3386, Temp1=3386, Temp2=3439
+[2025-10-21 14:02:23.791] [NH] Realtime data point: Green=11151972, Red=8700377, IR=8882944, AccX=475, AccY=28, AccZ=118, GyroX=-24, GyroY=4, GyroZ=26, Temp0=3386, Temp1=3386, Temp2=3439
+[2025-10-21 14:02:23.796] [NH] Realtime data point: Green=11152374, Red=8701686, IR=8884942, AccX=471, AccY=22, AccZ=126, GyroX=-24, GyroY=4, GyroZ=26, Temp0=3386, Temp1=3386, Temp2=3439
+[2025-10-21 14:02:23.800] [NH] Realtime data point: Green=11153689, Red=8702724, IR=8887140, AccX=542, AccY=77, AccZ=95, GyroX=-49, GyroY=3, GyroZ=-5, Temp0=3386, Temp1=3386, Temp2=3439
+[2025-10-21 14:02:23.803] [NH] Realtime data point: Green=11154525, Red=8702479, IR=8887545, AccX=489, AccY=48, AccZ=133, GyroX=-49, GyroY=3, GyroZ=-5, Temp0=3386, Temp1=3386, Temp2=3439
+[2025-10-21 14:02:23.804] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:23.000
+Processed 5 standard waveform points
+[2025-10-21 14:02:23.999] [NH] Realtime data point: Green=11152698, Red=8702280, IR=8887015, AccX=472, AccY=36, AccZ=138, GyroX=-69, GyroY=9, GyroZ=-22, Temp0=3386, Temp1=3386, Temp2=3439
+[2025-10-21 14:02:24.002] [NH] Realtime data point: Green=11149806, Red=8700864, IR=8884095, AccX=462, AccY=10, AccZ=139, GyroX=-69, GyroY=9, GyroZ=-22, Temp0=3386, Temp1=3386, Temp2=3439
+[2025-10-21 14:02:24.004] [NH] Realtime data point: Green=11146982, Red=8700141, IR=8881726, AccX=453, AccY=24, AccZ=137, GyroX=-20, GyroY=14, GyroZ=36, Temp0=3386, Temp1=3386, Temp2=3439
+[2025-10-21 14:02:24.007] [NH] Realtime data point: Green=11145472, Red=8702185, IR=8884075, AccX=476, AccY=47, AccZ=127, GyroX=-20, GyroY=14, GyroZ=36, Temp0=3386, Temp1=3386, Temp2=3439
+[2025-10-21 14:02:24.009] [NH] Realtime data point: Green=11145268, Red=8703136, IR=8886471, AccX=567, AccY=90, AccZ=58, GyroX=-24, GyroY=8, GyroZ=34, Temp0=3386, Temp1=3386, Temp2=3439
+[2025-10-21 14:02:24.010] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:23.002
+Processed 5 standard waveform points
+[2025-10-21 14:02:24.213] [NH] Realtime data point: Green=11145481, Red=8702967, IR=8887476, AccX=527, AccY=61, AccZ=103, GyroX=-24, GyroY=8, GyroZ=34, Temp0=3387, Temp1=3385, Temp2=3442
+[2025-10-21 14:02:24.215] [NH] Realtime data point: Green=11145285, Red=8703377, IR=8889020, AccX=462, AccY=22, AccZ=156, GyroX=-97, GyroY=32, GyroZ=-40, Temp0=3387, Temp1=3385, Temp2=3442
+[2025-10-21 14:02:24.217] [NH] Realtime data point: Green=11144636, Red=8703910, IR=8890066, AccX=463, AccY=28, AccZ=136, GyroX=-97, GyroY=32, GyroZ=-40, Temp0=3387, Temp1=3385, Temp2=3442
+[2025-10-21 14:02:24.219] [NH] Realtime data point: Green=11144109, Red=8702964, IR=8888446, AccX=450, AccY=31, AccZ=144, GyroX=-48, GyroY=20, GyroZ=9, Temp0=3387, Temp1=3385, Temp2=3442
+[2025-10-21 14:02:24.222] [NH] Realtime data point: Green=11143544, Red=8701273, IR=8885490, AccX=442, AccY=25, AccZ=158, GyroX=-48, GyroY=20, GyroZ=9, Temp0=3387, Temp1=3385, Temp2=3442
+[2025-10-21 14:02:24.222] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:23.003
+Processed 5 standard waveform points
+[2025-10-21 14:02:24.404] [NH] Realtime data point: Green=11143578, Red=8703202, IR=8886832, AccX=498, AccY=47, AccZ=139, GyroX=7, GyroY=-16, GyroZ=49, Temp0=3387, Temp1=3385, Temp2=3442
+[2025-10-21 14:02:24.407] [NH] Realtime data point: Green=11143962, Red=8703588, IR=8886023, AccX=502, AccY=36, AccZ=132, GyroX=7, GyroY=-16, GyroZ=49, Temp0=3387, Temp1=3385, Temp2=3442
+[2025-10-21 14:02:24.409] [NH] Realtime data point: Green=11144551, Red=8705113, IR=8888601, AccX=487, AccY=2, AccZ=130, GyroX=-21, GyroY=12, GyroZ=38, Temp0=3387, Temp1=3385, Temp2=3442
+[2025-10-21 14:02:24.411] [NH] Realtime data point: Green=11144850, Red=8704740, IR=8888064, AccX=482, AccY=21, AccZ=133, GyroX=-21, GyroY=12, GyroZ=38, Temp0=3387, Temp1=3385, Temp2=3442
+[2025-10-21 14:02:24.413] [NH] Realtime data point: Green=11145130, Red=8705089, IR=8888658, AccX=496, AccY=17, AccZ=122, GyroX=-43, GyroY=4, GyroZ=7, Temp0=3387, Temp1=3385, Temp2=3442
+[2025-10-21 14:02:24.414] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:23.005
+Processed 5 standard waveform points
+[2025-10-21 14:02:24.615] [NH] Realtime data point: Green=11145472, Red=8704481, IR=8887613, AccX=484, AccY=12, AccZ=141, GyroX=-43, GyroY=4, GyroZ=7, Temp0=3387, Temp1=3385, Temp2=3442
+[2025-10-21 14:02:24.618] [NH] Realtime data point: Green=11145251, Red=8703711, IR=8886458, AccX=490, AccY=9, AccZ=137, GyroX=-43, GyroY=6, GyroZ=8, Temp0=3387, Temp1=3385, Temp2=3442
+[2025-10-21 14:02:24.620] [NH] Realtime data point: Green=11145277, Red=8702524, IR=8884539, AccX=479, AccY=6, AccZ=137, GyroX=-43, GyroY=6, GyroZ=8, Temp0=3387, Temp1=3385, Temp2=3442
+[2025-10-21 14:02:24.623] [NH] Realtime data point: Green=11145125, Red=8701827, IR=8883605, AccX=482, AccY=10, AccZ=135, GyroX=-29, GyroY=7, GyroZ=22, Temp0=3387, Temp1=3385, Temp2=3442
+[2025-10-21 14:02:24.626] [NH] Realtime data point: Green=11145065, Red=8702085, IR=8884164, AccX=483, AccY=11, AccZ=132, GyroX=-29, GyroY=7, GyroZ=22, Temp0=3387, Temp1=3385, Temp2=3442
+[2025-10-21 14:02:24.627] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:23.006
+Processed 5 standard waveform points
+[2025-10-21 14:02:24.832] [NH] Realtime data point: Green=11146053, Red=8704188, IR=8888385, AccX=506, AccY=31, AccZ=114, GyroX=-39, GyroY=6, GyroZ=10, Temp0=3387, Temp1=3385, Temp2=3442
+[2025-10-21 14:02:24.835] [NH] Realtime data point: Green=11146991, Red=8706477, IR=8892862, AccX=525, AccY=38, AccZ=112, GyroX=-39, GyroY=6, GyroZ=10, Temp0=3387, Temp1=3385, Temp2=3442
+[2025-10-21 14:02:24.837] [NH] Realtime data point: Green=11144372, Red=8707957, IR=8895453, AccX=473, AccY=11, AccZ=146, GyroX=-85, GyroY=9, GyroZ=-44, Temp0=3387, Temp1=3385, Temp2=3442
+[2025-10-21 14:02:24.839] [NH] Realtime data point: Green=11142231, Red=8709057, IR=8897355, AccX=452, AccY=9, AccZ=160, GyroX=-85, GyroY=9, GyroZ=-44, Temp0=3387, Temp1=3385, Temp2=3442
+[2025-10-21 14:02:24.841] [NH] Realtime data point: Green=11141873, Red=8707652, IR=8894614, AccX=457, AccY=10, AccZ=142, GyroX=-32, GyroY=4, GyroZ=16, Temp0=3387, Temp1=3385, Temp2=3442
+[2025-10-21 14:02:24.842] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:24.000
+Processed 5 standard waveform points
+[2025-10-21 14:02:25.020] [NH] Realtime data point: Green=11140909, Red=8704790, IR=8889357, AccX=444, AccY=6, AccZ=150, GyroX=-32, GyroY=4, GyroZ=16, Temp0=3387, Temp1=3385, Temp2=3442
+[2025-10-21 14:02:25.023] [NH] Realtime data point: Green=11140114, Red=8707127, IR=8892547, AccX=507, AccY=29, AccZ=122, GyroX=12, GyroY=1, GyroZ=69, Temp0=3387, Temp1=3385, Temp2=3442
+[2025-10-21 14:02:25.025] [NH] Realtime data point: Green=11140031, Red=8707613, IR=8894128, AccX=568, AccY=76, AccZ=83, GyroX=12, GyroY=1, GyroZ=69, Temp0=3387, Temp1=3385, Temp2=3442
+[2025-10-21 14:02:25.027] [NH] Realtime data point: Green=11140073, Red=8705970, IR=8892246, AccX=502, AccY=28, AccZ=142, GyroX=-117, GyroY=8, GyroZ=-84, Temp0=3387, Temp1=3385, Temp2=3442
+[2025-10-21 14:02:25.029] [NH] Realtime data point: Green=11140141, Red=8706670, IR=8893707, AccX=440, AccY=4, AccZ=166, GyroX=-117, GyroY=8, GyroZ=-84, Temp0=3387, Temp1=3385, Temp2=3442
+[2025-10-21 14:02:25.030] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:24.002
+Processed 5 standard waveform points
+[2025-10-21 14:02:25.184] [NH] Realtime data point: Green=11140440, Red=8707698, IR=8895324, AccX=469, AccY=17, AccZ=128, GyroX=-34, GyroY=9, GyroZ=17, Temp0=3388, Temp1=3385, Temp2=3440
+[2025-10-21 14:02:25.187] [NH] Realtime data point: Green=11140977, Red=8706534, IR=8892783, AccX=432, AccY=2, AccZ=146, GyroX=-34, GyroY=9, GyroZ=17, Temp0=3388, Temp1=3385, Temp2=3440
+[2025-10-21 14:02:25.189] [NH] Realtime data point: Green=11140243, Red=8706691, IR=8892852, AccX=466, AccY=7, AccZ=136, GyroX=21, GyroY=7, GyroZ=89, Temp0=3388, Temp1=3385, Temp2=3440
+[2025-10-21 14:02:25.191] [NH] Realtime data point: Green=11141123, Red=8704546, IR=8890910, AccX=621, AccY=125, AccZ=58, GyroX=21, GyroY=7, GyroZ=89, Temp0=3388, Temp1=3385, Temp2=3440
+[2025-10-21 14:02:25.193] [NH] Realtime data point: Green=11141567, Red=8701506, IR=8887311, AccX=456, AccY=3, AccZ=179, GyroX=-120, GyroY=1, GyroZ=-95, Temp0=3388, Temp1=3385, Temp2=3440
+[2025-10-21 14:02:25.194] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:24.003
+Processed 5 standard waveform points
+[2025-10-21 14:02:25.377] [NH] Realtime data point: Green=11142275, Red=8702659, IR=8890116, AccX=468, AccY=33, AccZ=150, GyroX=-120, GyroY=1, GyroZ=-95, Temp0=3388, Temp1=3385, Temp2=3440
+[2025-10-21 14:02:25.380] [NH] Realtime data point: Green=11143469, Red=8704592, IR=8893231, AccX=463, AccY=31, AccZ=114, GyroX=-40, GyroY=19, GyroZ=19, Temp0=3388, Temp1=3385, Temp2=3440
+[2025-10-21 14:02:25.382] [NH] Realtime data point: Green=11144346, Red=8703815, IR=8891310, AccX=438, AccY=14, AccZ=150, GyroX=-40, GyroY=19, GyroZ=19, Temp0=3388, Temp1=3385, Temp2=3440
+[2025-10-21 14:02:25.384] [NH] Realtime data point: Green=11144260, Red=8703879, IR=8890582, AccX=460, AccY=4, AccZ=166, GyroX=6, GyroY=3, GyroZ=73, Temp0=3388, Temp1=3385, Temp2=3440
+[2025-10-21 14:02:25.386] [NH] Realtime data point: Green=11144662, Red=8707245, IR=8896510, AccX=584, AccY=80, AccZ=71, GyroX=6, GyroY=3, GyroZ=73, Temp0=3388, Temp1=3385, Temp2=3440
+[2025-10-21 14:02:25.387] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:24.005
+Processed 5 standard waveform points
+[2025-10-21 14:02:25.590] [NH] Realtime data point: Green=11145932, Red=8707357, IR=8897298, AccX=534, AccY=64, AccZ=114, GyroX=-106, GyroY=2, GyroZ=-77, Temp0=3388, Temp1=3385, Temp2=3440
+[2025-10-21 14:02:25.592] [NH] Realtime data point: Green=11147855, Red=8709670, IR=8902155, AccX=436, AccY=5, AccZ=170, GyroX=-106, GyroY=2, GyroZ=-77, Temp0=3388, Temp1=3385, Temp2=3440
+[2025-10-21 14:02:25.595] [NH] Realtime data point: Green=11150122, Red=8712394, IR=8906440, AccX=435, AccY=9, AccZ=158, GyroX=-44, GyroY=7, GyroZ=5, Temp0=3388, Temp1=3385, Temp2=3440
+[2025-10-21 14:02:25.597] [NH] Realtime data point: Green=11152936, Red=8715261, IR=8910255, AccX=454, AccY=28, AccZ=132, GyroX=-44, GyroY=7, GyroZ=5, Temp0=3388, Temp1=3385, Temp2=3440
+[2025-10-21 14:02:25.599] [NH] Realtime data point: Green=11156265, Red=8715207, IR=8908800, AccX=456, AccY=15, AccZ=146, GyroX=-2, GyroY=5, GyroZ=59, Temp0=3388, Temp1=3385, Temp2=3440
+[2025-10-21 14:02:25.600] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:24.006
+Processed 5 standard waveform points
+[2025-10-21 14:02:25.781] [NH] Realtime data point: Green=11156180, Red=8713544, IR=8905411, AccX=544, AccY=56, AccZ=112, GyroX=-2, GyroY=5, GyroZ=59, Temp0=3388, Temp1=3385, Temp2=3440
+[2025-10-21 14:02:25.783] [NH] Realtime data point: Green=11153372, Red=8711475, IR=8901785, AccX=487, AccY=39, AccZ=142, GyroX=-54, GyroY=10, GyroZ=-7, Temp0=3388, Temp1=3385, Temp2=3440
+[2025-10-21 14:02:25.785] [NH] Realtime data point: Green=11150958, Red=8709894, IR=8899542, AccX=498, AccY=44, AccZ=129, GyroX=-54, GyroY=10, GyroZ=-7, Temp0=3388, Temp1=3385, Temp2=3440
+[2025-10-21 14:02:25.787] [NH] Realtime data point: Green=11150174, Red=8708783, IR=8898125, AccX=453, AccY=4, AccZ=149, GyroX=-58, GyroY=13, GyroZ=-2, Temp0=3388, Temp1=3385, Temp2=3440
+[2025-10-21 14:02:25.790] [NH] Realtime data point: Green=11149833, Red=8707159, IR=8895891, AccX=466, AccY=1, AccZ=148, GyroX=-58, GyroY=13, GyroZ=-2, Temp0=3388, Temp1=3385, Temp2=3440
+[2025-10-21 14:02:25.791] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:25.000
+Processed 5 standard waveform points
+[2025-10-21 14:02:26.017] [NH] Realtime data point: Green=11149328, Red=8707299, IR=8896411, AccX=500, AccY=43, AccZ=116, GyroX=-24, GyroY=0, GyroZ=18, Temp0=3388, Temp1=3385, Temp2=3440
+[2025-10-21 14:02:26.019] [NH] Realtime data point: Green=11148895, Red=8705474, IR=8894901, AccX=543, AccY=81, AccZ=93, GyroX=-24, GyroY=0, GyroZ=18, Temp0=3388, Temp1=3385, Temp2=3440
+[2025-10-21 14:02:26.022] [NH] Realtime data point: Green=11148382, Red=8701247, IR=8890346, AccX=453, AccY=38, AccZ=187, GyroX=-125, GyroY=14, GyroZ=-81, Temp0=3388, Temp1=3385, Temp2=3440
+[2025-10-21 14:02:26.024] [NH] Realtime data point: Green=11147852, Red=8700699, IR=8889124, AccX=434, AccY=28, AccZ=180, GyroX=-125, GyroY=14, GyroZ=-81, Temp0=3388, Temp1=3385, Temp2=3440
+[2025-10-21 14:02:26.026] [NH] Realtime data point: Green=11147623, Red=8702536, IR=8889876, AccX=443, AccY=37, AccZ=156, GyroX=-24, GyroY=24, GyroZ=49, Temp0=3388, Temp1=3385, Temp2=3440
+[2025-10-21 14:02:26.027] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:25.002
+Processed 5 standard waveform points
+[2025-10-21 14:02:26.185] [NH] Realtime data point: Green=11148375, Red=8707373, IR=8895200, AccX=439, AccY=4, AccZ=168, GyroX=-24, GyroY=24, GyroZ=49, Temp0=3388, Temp1=3387, Temp2=3442
+[2025-10-21 14:02:26.187] [NH] Realtime data point: Green=11149712, Red=8708795, IR=8897009, AccX=516, AccY=34, AccZ=110, GyroX=45, GyroY=-35, GyroZ=76, Temp0=3388, Temp1=3387, Temp2=3442
+[2025-10-21 14:02:26.189] [NH] Realtime data point: Green=11151034, Red=8709225, IR=8898228, AccX=542, AccY=64, AccZ=122, GyroX=45, GyroY=-35, GyroZ=76, Temp0=3388, Temp1=3387, Temp2=3442
+[2025-10-21 14:02:26.192] [NH] Realtime data point: Green=11152085, Red=8709808, IR=8899485, AccX=458, AccY=15, AccZ=161, GyroX=-69, GyroY=15, GyroZ=-18, Temp0=3388, Temp1=3387, Temp2=3442
+[2025-10-21 14:02:26.194] [NH] Realtime data point: Green=11153142, Red=8711013, IR=8901570, AccX=479, AccY=30, AccZ=147, GyroX=-69, GyroY=15, GyroZ=-18, Temp0=3388, Temp1=3387, Temp2=3442
+[2025-10-21 14:02:26.195] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:25.003
+Processed 5 standard waveform points
+[2025-10-21 14:02:26.375] [NH] Realtime data point: Green=11154593, Red=8710972, IR=8901606, AccX=470, AccY=14, AccZ=143, GyroX=-38, GyroY=4, GyroZ=12, Temp0=3388, Temp1=3387, Temp2=3442
+[2025-10-21 14:02:26.378] [NH] Realtime data point: Green=11155983, Red=8708608, IR=8897557, AccX=452, AccY=-3, AccZ=159, GyroX=-38, GyroY=4, GyroZ=12, Temp0=3388, Temp1=3387, Temp2=3442
+[2025-10-21 14:02:26.380] [NH] Realtime data point: Green=11155650, Red=8707944, IR=8896010, AccX=514, AccY=20, AccZ=119, GyroX=15, GyroY=-6, GyroZ=66, Temp0=3388, Temp1=3387, Temp2=3442
+[2025-10-21 14:02:26.383] [NH] Realtime data point: Green=11155940, Red=8710568, IR=8900930, AccX=555, AccY=73, AccZ=93, GyroX=15, GyroY=-6, GyroZ=66, Temp0=3388, Temp1=3387, Temp2=3442
+[2025-10-21 14:02:26.385] [NH] Realtime data point: Green=11156803, Red=8711726, IR=8903454, AccX=438, AccY=-7, AccZ=182, GyroX=-90, GyroY=26, GyroZ=-38, Temp0=3388, Temp1=3387, Temp2=3442
+[2025-10-21 14:02:26.386] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:25.005
+Processed 5 standard waveform points
+[2025-10-21 14:02:26.600] [NH] Realtime data point: Green=11157707, Red=8711947, IR=8904327, AccX=462, AccY=12, AccZ=153, GyroX=-90, GyroY=26, GyroZ=-38, Temp0=3388, Temp1=3387, Temp2=3442
+[2025-10-21 14:02:26.602] [NH] Realtime data point: Green=11158815, Red=8712560, IR=8906026, AccX=463, AccY=16, AccZ=151, GyroX=-54, GyroY=7, GyroZ=-8, Temp0=3388, Temp1=3387, Temp2=3442
+[2025-10-21 14:02:26.605] [NH] Realtime data point: Green=11159104, Red=8708453, IR=8899844, AccX=439, AccY=-16, AccZ=172, GyroX=-54, GyroY=7, GyroZ=-8, Temp0=3388, Temp1=3387, Temp2=3442
+[2025-10-21 14:02:26.607] [NH] Realtime data point: Green=11154754, Red=8702541, IR=8889874, AccX=484, AccY=30, AccZ=149, GyroX=-1, GyroY=-15, GyroZ=40, Temp0=3388, Temp1=3387, Temp2=3442
+[2025-10-21 14:02:26.609] [NH] Realtime data point: Green=11150771, Red=8702232, IR=8888836, AccX=503, AccY=47, AccZ=124, GyroX=-1, GyroY=-15, GyroZ=40, Temp0=3388, Temp1=3387, Temp2=3442
+[2025-10-21 14:02:26.610] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:25.006
+Processed 5 standard waveform points
+[2025-10-21 14:02:26.778] [NH] Realtime data point: Green=11148911, Red=8703532, IR=8891157, AccX=505, AccY=46, AccZ=132, GyroX=-50, GyroY=-2, GyroZ=-9, Temp0=3388, Temp1=3387, Temp2=3442
+[2025-10-21 14:02:26.781] [NH] Realtime data point: Green=11148340, Red=8704256, IR=8892589, AccX=488, AccY=29, AccZ=142, GyroX=-50, GyroY=-2, GyroZ=-9, Temp0=3388, Temp1=3387, Temp2=3442
+[2025-10-21 14:02:26.783] [NH] Realtime data point: Green=11148688, Red=8704457, IR=8893363, AccX=490, AccY=33, AccZ=128, GyroX=-67, GyroY=1, GyroZ=-24, Temp0=3388, Temp1=3387, Temp2=3442
+[2025-10-21 14:02:26.786] [NH] Realtime data point: Green=11149440, Red=8705143, IR=8894977, AccX=460, AccY=19, AccZ=147, GyroX=-67, GyroY=1, GyroZ=-24, Temp0=3388, Temp1=3387, Temp2=3442
+[2025-10-21 14:02:26.788] [NH] Realtime data point: Green=11149535, Red=8704511, IR=8893811, AccX=453, AccY=20, AccZ=144, GyroX=-30, GyroY=6, GyroZ=18, Temp0=3388, Temp1=3387, Temp2=3442
+[2025-10-21 14:02:26.789] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:26.000
+Processed 5 standard waveform points
+[2025-10-21 14:02:27.015] [NH] Realtime data point: Green=11148655, Red=8702235, IR=8889765, AccX=466, AccY=28, AccZ=142, GyroX=-30, GyroY=6, GyroZ=18, Temp0=3388, Temp1=3387, Temp2=3442
+[2025-10-21 14:02:27.017] [NH] Realtime data point: Green=11147223, Red=8701122, IR=8887850, AccX=514, AccY=74, AccZ=91, GyroX=-33, GyroY=0, GyroZ=27, Temp0=3388, Temp1=3387, Temp2=3442
+[2025-10-21 14:02:27.019] [NH] Realtime data point: Green=11147053, Red=8699990, IR=8887306, AccX=501, AccY=61, AccZ=129, GyroX=-33, GyroY=0, GyroZ=27, Temp0=3388, Temp1=3387, Temp2=3442
+[2025-10-21 14:02:27.022] [NH] Realtime data point: Green=11147359, Red=8698010, IR=8885267, AccX=484, AccY=41, AccZ=139, GyroX=-69, GyroY=-6, GyroZ=-20, Temp0=3388, Temp1=3387, Temp2=3442
+[2025-10-21 14:02:27.024] [NH] Realtime data point: Green=11148151, Red=8697067, IR=8884544, AccX=469, AccY=22, AccZ=139, GyroX=-69, GyroY=-6, GyroZ=-20, Temp0=3388, Temp1=3387, Temp2=3442
+[2025-10-21 14:02:27.025] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:26.002
+Processed 5 standard waveform points
+[2025-10-21 14:02:27.183] [NH] Realtime data point: Green=11148817, Red=8696035, IR=8883196, AccX=460, AccY=16, AccZ=137, GyroX=-28, GyroY=17, GyroZ=32, Temp0=3388, Temp1=3386, Temp2=3442
+[2025-10-21 14:02:27.186] [NH] Realtime data point: Green=11147921, Red=8694518, IR=8880889, AccX=460, AccY=16, AccZ=137, GyroX=-28, GyroY=17, GyroZ=32, Temp0=3388, Temp1=3386, Temp2=3442
+[2025-10-21 14:02:27.188] [NH] Realtime data point: Green=11147239, Red=8696002, IR=8882520, AccX=483, AccY=54, AccZ=115, GyroX=-28, GyroY=17, GyroZ=32, Temp0=3388, Temp1=3386, Temp2=3442
+[2025-10-21 14:02:27.190] [NH] Realtime data point: Green=11147248, Red=8696483, IR=8883739, AccX=513, AccY=80, AccZ=102, GyroX=-15, GyroY=3, GyroZ=32, Temp0=3388, Temp1=3386, Temp2=3442
+[2025-10-21 14:02:27.192] [NH] Realtime data point: Green=11147630, Red=8695901, IR=8883934, AccX=514, AccY=79, AccZ=117, GyroX=-15, GyroY=3, GyroZ=32, Temp0=3388, Temp1=3386, Temp2=3442
+[2025-10-21 14:02:27.193] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:26.003
+Processed 5 standard waveform points
+[2025-10-21 14:02:27.370] [NH] Realtime data point: Green=11149399, Red=8695254, IR=8884207, AccX=534, AccY=86, AccZ=91, GyroX=-100, GyroY=-12, GyroZ=-68, Temp0=3388, Temp1=3386, Temp2=3442
+[2025-10-21 14:02:27.373] [NH] Realtime data point: Green=11151301, Red=8695114, IR=8884010, AccX=420, AccY=13, AccZ=151, GyroX=-100, GyroY=-12, GyroZ=-68, Temp0=3388, Temp1=3386, Temp2=3442
+[2025-10-21 14:02:27.375] [NH] Realtime data point: Green=11152315, Red=8695360, IR=8883291, AccX=446, AccY=28, AccZ=138, GyroX=-30, GyroY=14, GyroZ=31, Temp0=3388, Temp1=3386, Temp2=3442
+[2025-10-21 14:02:27.377] [NH] Realtime data point: Green=11149670, Red=8698905, IR=8886429, AccX=466, AccY=52, AccZ=118, GyroX=-30, GyroY=14, GyroZ=31, Temp0=3388, Temp1=3386, Temp2=3442
+[2025-10-21 14:02:27.380] [NH] Realtime data point: Green=11145771, Red=8699259, IR=8886678, AccX=505, AccY=61, AccZ=101, GyroX=6, GyroY=10, GyroZ=66, Temp0=3388, Temp1=3386, Temp2=3442
+[2025-10-21 14:02:27.380] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:26.005
+Processed 5 standard waveform points
+[2025-10-21 14:02:27.622] [NH] Realtime data point: Green=11143613, Red=8699748, IR=8887578, AccX=530, AccY=87, AccZ=113, GyroX=6, GyroY=10, GyroZ=66, Temp0=3388, Temp1=3386, Temp2=3442
+[2025-10-21 14:02:27.624] [NH] Realtime data point: Green=11143502, Red=8700730, IR=8889414, AccX=496, AccY=60, AccZ=121, GyroX=-55, GyroY=7, GyroZ=-4, Temp0=3388, Temp1=3386, Temp2=3442
+[2025-10-21 14:02:27.627] [NH] Realtime data point: Green=11143680, Red=8700841, IR=8889360, AccX=456, AccY=33, AccZ=134, GyroX=-55, GyroY=7, GyroZ=-4, Temp0=3388, Temp1=3386, Temp2=3442
+[2025-10-21 14:02:27.629] [NH] Realtime data point: Green=11143751, Red=8700468, IR=8888572, AccX=455, AccY=31, AccZ=122, GyroX=-34, GyroY=10, GyroZ=22, Temp0=3388, Temp1=3386, Temp2=3442
+[2025-10-21 14:02:27.631] [NH] Realtime data point: Green=11143589, Red=8701890, IR=8889711, AccX=481, AccY=45, AccZ=115, GyroX=-34, GyroY=10, GyroZ=22, Temp0=3388, Temp1=3386, Temp2=3442
+[2025-10-21 14:02:27.633] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:26.006
+Processed 5 standard waveform points
+[2025-10-21 14:02:27.776] [NH] Realtime data point: Green=11142539, Red=8702529, IR=8890986, AccX=492, AccY=37, AccZ=124, GyroX=-10, GyroY=8, GyroZ=47, Temp0=3388, Temp1=3386, Temp2=3442
+[2025-10-21 14:02:27.778] [NH] Realtime data point: Green=11141549, Red=8702203, IR=8891833, AccX=557, AccY=85, AccZ=71, GyroX=-10, GyroY=8, GyroZ=47, Temp0=3388, Temp1=3386, Temp2=3442
+[2025-10-21 14:02:27.781] [NH] Realtime data point: Green=11141402, Red=8701884, IR=8892310, AccX=469, AccY=42, AccZ=144, GyroX=-94, GyroY=24, GyroZ=-46, Temp0=3388, Temp1=3386, Temp2=3442
+[2025-10-21 14:02:27.783] [NH] Realtime data point: Green=11142589, Red=8702593, IR=8895217, AccX=501, AccY=64, AccZ=131, GyroX=-94, GyroY=24, GyroZ=-46, Temp0=3388, Temp1=3386, Temp2=3442
+[2025-10-21 14:02:27.785] [NH] Realtime data point: Green=11144535, Red=8703257, IR=8897375, AccX=464, AccY=49, AccZ=136, GyroX=-73, GyroY=13, GyroZ=-21, Temp0=3388, Temp1=3386, Temp2=3442
+[2025-10-21 14:02:27.786] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:27.000
+Processed 5 standard waveform points
+[2025-10-21 14:02:27.943] [NH] [Measurement Time Reached] Preset 30 seconds completed, measurement continues
+[2025-10-21 14:02:27.945] [NH] You can manually click 'Stop Collection' button to end measurement
+[2025-10-21 14:02:28.021] [NH] Realtime data point: Green=11146804, Red=8704229, IR=8899747, AccX=456, AccY=48, AccZ=157, GyroX=-73, GyroY=13, GyroZ=-21, Temp0=3388, Temp1=3386, Temp2=3442
+[2025-10-21 14:02:28.024] [NH] Realtime data point: Green=11148800, Red=8703913, IR=8898936, AccX=458, AccY=58, AccZ=149, GyroX=-37, GyroY=16, GyroZ=24, Temp0=3388, Temp1=3386, Temp2=3442
+[2025-10-21 14:02:28.027] [NH] Realtime data point: Green=11150720, Red=8704310, IR=8899558, AccX=499, AccY=80, AccZ=127, GyroX=-37, GyroY=16, GyroZ=24, Temp0=3388, Temp1=3386, Temp2=3442
+[2025-10-21 14:02:28.029] [NH] Realtime data point: Green=11152521, Red=8703801, IR=8898667, AccX=474, AccY=61, AccZ=150, GyroX=-37, GyroY=7, GyroZ=10, Temp0=3388, Temp1=3386, Temp2=3442
+[2025-10-21 14:02:28.032] [NH] Realtime data point: Green=11153304, Red=8700811, IR=8894125, AccX=452, AccY=41, AccZ=153, GyroX=-37, GyroY=7, GyroZ=10, Temp0=3388, Temp1=3386, Temp2=3442
+[2025-10-21 14:02:28.033] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:27.002
+Processed 5 standard waveform points
+[2025-10-21 14:02:28.179] [NH] Realtime data point: Green=11153774, Red=8699044, IR=8891977, AccX=534, AccY=107, AccZ=98, GyroX=-49, GyroY=-10, GyroZ=-5, Temp0=3389, Temp1=3385, Temp2=3442
+[2025-10-21 14:02:28.182] [NH] Realtime data point: Green=11154277, Red=8698924, IR=8891695, AccX=455, AccY=49, AccZ=151, GyroX=-49, GyroY=-10, GyroZ=-5, Temp0=3389, Temp1=3385, Temp2=3442
+[2025-10-21 14:02:28.184] [NH] Realtime data point: Green=11154875, Red=8698063, IR=8890054, AccX=481, AccY=37, AccZ=156, GyroX=-30, GyroY=4, GyroZ=25, Temp0=3389, Temp1=3385, Temp2=3442
+[2025-10-21 14:02:28.186] [NH] Realtime data point: Green=11154984, Red=8697236, IR=8887716, AccX=445, AccY=15, AccZ=164, GyroX=-30, GyroY=4, GyroZ=25, Temp0=3389, Temp1=3385, Temp2=3442
+[2025-10-21 14:02:28.189] [NH] Realtime data point: Green=11153807, Red=8699311, IR=8889495, AccX=516, AccY=74, AccZ=94, GyroX=14, GyroY=0, GyroZ=65, Temp0=3389, Temp1=3385, Temp2=3442
+[2025-10-21 14:02:28.190] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:27.003
+Processed 5 standard waveform points
+[2025-10-21 14:02:28.370] [NH] Realtime data point: Green=11149772, Red=8699752, IR=8889892, AccX=529, AccY=86, AccZ=94, GyroX=14, GyroY=0, GyroZ=65, Temp0=3389, Temp1=3385, Temp2=3442
+[2025-10-21 14:02:28.373] [NH] Realtime data point: Green=11145781, Red=8700010, IR=8889998, AccX=472, AccY=35, AccZ=163, GyroX=-66, GyroY=10, GyroZ=-12, Temp0=3389, Temp1=3385, Temp2=3442
+[2025-10-21 14:02:28.375] [NH] Realtime data point: Green=11144117, Red=8701488, IR=8892898, AccX=499, AccY=45, AccZ=139, GyroX=-66, GyroY=10, GyroZ=-12, Temp0=3389, Temp1=3385, Temp2=3442
+[2025-10-21 14:02:28.378] [NH] Realtime data point: Green=11143937, Red=8701503, IR=8892973, AccX=459, AccY=25, AccZ=148, GyroX=-60, GyroY=16, GyroZ=-7, Temp0=3389, Temp1=3385, Temp2=3442
+[2025-10-21 14:02:28.380] [NH] Realtime data point: Green=11143409, Red=8698315, IR=8888224, AccX=428, AccY=7, AccZ=160, GyroX=-60, GyroY=16, GyroZ=-7, Temp0=3389, Temp1=3385, Temp2=3442
+[2025-10-21 14:02:28.381] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:27.005
+Processed 5 standard waveform points
+[2025-10-21 14:02:28.595] [NH] Realtime data point: Green=11142290, Red=8696047, IR=8884553, AccX=469, AccY=36, AccZ=128, GyroX=-2, GyroY=-11, GyroZ=45, Temp0=3389, Temp1=3385, Temp2=3442
+[2025-10-21 14:02:28.598] [NH] Realtime data point: Green=11140610, Red=8696933, IR=8885742, AccX=536, AccY=65, AccZ=106, GyroX=-2, GyroY=-11, GyroZ=45, Temp0=3389, Temp1=3385, Temp2=3442
+[2025-10-21 14:02:28.600] [NH] Realtime data point: Green=11139902, Red=8698399, IR=8888530, AccX=522, AccY=61, AccZ=127, GyroX=-68, GyroY=6, GyroZ=-26, Temp0=3389, Temp1=3385, Temp2=3442
+[2025-10-21 14:02:28.602] [NH] Realtime data point: Green=11140021, Red=8700147, IR=8891839, AccX=475, AccY=32, AccZ=154, GyroX=-68, GyroY=6, GyroZ=-26, Temp0=3389, Temp1=3385, Temp2=3442
+[2025-10-21 14:02:28.605] [NH] Realtime data point: Green=11141156, Red=8702247, IR=8896263, AccX=486, AccY=58, AccZ=133, GyroX=-88, GyroY=28, GyroZ=-30, Temp0=3389, Temp1=3385, Temp2=3442
+[2025-10-21 14:02:28.605] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:27.006
+Processed 5 standard waveform points
+[2025-10-21 14:02:28.772] [NH] Realtime data point: Green=11143604, Red=8703721, IR=8898783, AccX=427, AccY=11, AccZ=167, GyroX=-88, GyroY=28, GyroZ=-30, Temp0=3389, Temp1=3385, Temp2=3442
+[2025-10-21 14:02:28.774] [NH] Realtime data point: Green=11146249, Red=8702713, IR=8896714, AccX=457, AccY=36, AccZ=143, GyroX=-16, GyroY=-5, GyroZ=28, Temp0=3389, Temp1=3385, Temp2=3442
+[2025-10-21 14:02:28.777] [NH] Realtime data point: Green=11147811, Red=8702119, IR=8894949, AccX=497, AccY=52, AccZ=141, GyroX=-16, GyroY=-5, GyroZ=28, Temp0=3389, Temp1=3385, Temp2=3442
+[2025-10-21 14:02:28.779] [NH] Realtime data point: Green=11148578, Red=8701805, IR=8893437, AccX=482, AccY=35, AccZ=142, GyroX=-16, GyroY=2, GyroZ=36, Temp0=3389, Temp1=3385, Temp2=3442
+[2025-10-21 14:02:28.781] [NH] Realtime data point: Green=11148484, Red=8703003, IR=8894482, AccX=498, AccY=30, AccZ=131, GyroX=-16, GyroY=2, GyroZ=36, Temp0=3389, Temp1=3385, Temp2=3442
+[2025-10-21 14:02:28.782] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:28.000
+Processed 5 standard waveform points
+[2025-10-21 14:02:28.987] [NH] Realtime data point: Green=11149193, Red=8704793, IR=8897557, AccX=509, AccY=46, AccZ=110, GyroX=-49, GyroY=8, GyroZ=1, Temp0=3389, Temp1=3385, Temp2=3442
+[2025-10-21 14:02:28.990] [NH] Realtime data point: Green=11150122, Red=8705840, IR=8899344, AccX=457, AccY=16, AccZ=161, GyroX=-49, GyroY=8, GyroZ=1, Temp0=3389, Temp1=3385, Temp2=3442
+[2025-10-21 14:02:28.992] [NH] Realtime data point: Green=11151437, Red=8705425, IR=8898733, AccX=466, AccY=14, AccZ=161, GyroX=-50, GyroY=9, GyroZ=4, Temp0=3389, Temp1=3385, Temp2=3442
+[2025-10-21 14:02:28.994] [NH] Realtime data point: Green=11152521, Red=8704758, IR=8897388, AccX=475, AccY=24, AccZ=133, GyroX=-50, GyroY=9, GyroZ=4, Temp0=3389, Temp1=3385, Temp2=3442
+[2025-10-21 14:02:28.997] [NH] Realtime data point: Green=11153211, Red=8703543, IR=8894989, AccX=461, AccY=20, AccZ=129, GyroX=-19, GyroY=-11, GyroZ=17, Temp0=3389, Temp1=3385, Temp2=3442
+[2025-10-21 14:02:28.997] Received data: Standard Waveform (Frame ID: 27):
+Sequence: 0, Data Count: 5
+Frame Time: 2025.10.21.14:02:28.002
+Processed 5 standard waveform points
+[2025-10-21 14:02:29.076] Received data: Progress (Frame ID: 27): 100%
+[2025-10-21 14:02:29.078] Received data: Time Response (Frame ID: 27):
+UNIX Timestamp: 1761026548002 ms
+Formatted Time: 2025.10.21.14:02:28.002
+Timezone: 8
+[2025-10-21 14:02:33.538] [Stop Online Measurement]
+[2025-10-21 14:02:33.539] [NH] Build stop collection command: 001C3C04
+[2025-10-21 14:02:33.540] Send device command: 001C3C04
+[2025-10-21 14:02:33.541] [Measurement Stopped]
+[2025-10-21 14:02:33.541] [NH] [Manual Stop Measurement] Send stop collection command
+[2025-10-21 14:02:34.041] [Measurement Stopped]
+[2025-10-21 14:02:34.042] [NH] [Stop Collection Response] Measurement successfully stopped
+[2025-10-21 14:02:34.043] Received data: Stop Collection Response (Frame ID: 28): Measurement stopped successfully
+[2025-10-21 14:02:34.044] Received custom command response: 001C3C04
+[2025-10-21 14:02:34.045] Response parsing: FrameType=0x00, FrameID=0x1C, Cmd=0x3C, Subcmd=0x04
+[2025-10-21 14:02:34.864] [Manual Sync] Start manual cloud sync
